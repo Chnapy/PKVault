@@ -65,8 +65,8 @@ export const UIHeaderItem: React.FC<UIHeaderItemProps> = ({
       }}
       name={id}
       controlLabel={label}
-      variant='filled'
-      color={selected ? 'primary.6' : 'primary.7'}
+      variant={selected ? 'filled' : 'subtle'}
+      color={selected ? 'primary.6' : 'gray.0'}
       size='compact-sm'
       h={24}
       {...focusProps}

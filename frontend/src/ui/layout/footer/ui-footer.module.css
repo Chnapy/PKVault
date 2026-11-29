@@ -1,8 +1,10 @@
 .ui-footer {
-    color-scheme: light;
+    color-scheme: dark;
+    background: var(--iris-chrome-bg);
+    backdrop-filter: var(--iris-blur);
+    border-top: 1px solid rgb(255 255 255 / 14%);
     flex-shrink: 0;
     z-index: 10;
-    box-shadow: 0 -2px 0 rgb(0 0 0 / 20%);
     overflow: hidden;
     min-height: var(--frame-border-width);
 }

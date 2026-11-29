@@ -11,9 +11,10 @@ import { cssVariablesResolver, theme } from './theme';
 export const AppTheme: React.FC<Omit<MantineProviderProps, 'theme' | 'cssVariablesResolver'>> = ({ children, ...props }) => <MantineProvider
   theme={theme}
   cssVariablesResolver={cssVariablesResolver}
+  defaultColorScheme='dark'
   {...props}
 >
-  <ColorSchemeScript />
+  <ColorSchemeScript defaultColorScheme='dark' />
 
   <LucideProvider>
     <ScrollbarWidthStyle />

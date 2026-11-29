@@ -1,5 +1,8 @@
 .ui-header {
-    color-scheme: light;
+    color-scheme: dark;
+    background: var(--iris-chrome-bg);
+    backdrop-filter: var(--iris-blur);
+    border-bottom: 1px solid rgb(255 255 255 / 14%);
     margin-bottom: 0;
     align-items: flex-start;
     position: sticky;
@@ -7,9 +10,9 @@
     z-index: 10;
 
     --focus-width: 2px;
-    --mantine-color-disabled: var(--mantine-color-primary-8);
-    --mantine-color-disabled-color: var(--mantine-color-primary-4);
-    --mantine-color-primary-filled-hover: var(--mantine-color-primary-8);
+    --mantine-color-disabled: transparent;
+    --mantine-color-disabled-color: var(--mantine-color-dark-3);
+    --mantine-color-primary-filled-hover: var(--mantine-color-primary-7);
 }
 
 .ui-header .left {
@@ -19,6 +22,7 @@
     padding-left: 6px;
     gap: 16px;
     z-index: 2;
+    background: transparent;
 }
 
 .ui-header .logo {
@@ -26,7 +30,8 @@
     width: 48px;
     border-radius: 99px;
     padding: 2px;
-    background-color: var(--mantine-color-primary-7);
+    background: conic-gradient(from 200deg, var(--iris-cyan), var(--iris-lilac), var(--iris-pink), var(--iris-cyan));
+    box-shadow: 0 0 18px var(--iris-glow);
 }
 
 .ui-header .bubble {
@@ -53,14 +58,13 @@
     transform: rotate(-45deg);
     transform-origin: bottom left;
     pointer-events: none;
+    background: transparent;
+    box-shadow: none;
 }
 
 .ui-header .main {
     flex-grow: 1;
     padding-left: 150px;
-    box-shadow:
-        0 2px 0 rgb(0 0 0 / 20%),
-        inset rgb(0 0 0 / 20%) -2px 2px 0;
 }
 
 .ui-header .first-line {
@@ -68,7 +72,6 @@
     padding-left: 60px;
     padding-top: 2px;
     padding-right: 2px;
-    box-shadow: 0 2px 0 rgb(0 0 0 / 20%);
     white-space: nowrap;
     z-index: 1;
     overflow-x: auto;
@@ -82,7 +85,7 @@
 }
 
 .ui-header [data-variant="pills"] {
-    --tab-hover-color: var(--mantine-color-primary-8);
+    --tab-hover-color: rgb(255 255 255 / 10%);
 }
 
 @media only screen and (max-width: em(1024px)) {

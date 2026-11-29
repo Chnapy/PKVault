@@ -26,9 +26,8 @@ export const UIHeader: React.FC<{
 
     return (
         <WithControlsIcons placement='in' icons={controlIcons('open')}
-            data-mantine-color-scheme="light"
+            data-mantine-color-scheme="dark"
             c='white'
-            bg='primary.7'
             {...panelProps}
             className={clsx(classes.uiHeader, panelProps.className)}
         >
@@ -41,9 +40,7 @@ export const UIHeader: React.FC<{
                             top: 0,
                         }}>
                             <Paper
-                                bg='primary.6'
                                 radius={0}
-                                shadow='sm'
                                 className={classes.left}
                             >
                                 <img
@@ -70,8 +67,6 @@ export const UIHeader: React.FC<{
                                 className={classes.artifactWrapper}
                             >
                                 <Paper
-                                    bg='primary.6'
-                                    shadow='md'
                                     radius={0}
                                     className={classes.artifact}
                                 />
@@ -89,7 +84,6 @@ export const UIHeader: React.FC<{
 
                             <Group
                                 className={classes.secondLine}
-                                bg='primary.7'
                                 c='inherit'
                                 miw={0}
                                 align='flex-start'

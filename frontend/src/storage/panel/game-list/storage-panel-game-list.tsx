@@ -195,6 +195,7 @@ export const StoragePanelGameList: React.FC = () => {
                             },
                             label: {
                                 height: 'auto',
+                                whiteSpace: 'normal',
                             },
                         }}
                     >
@@ -221,6 +222,7 @@ export const StoragePanelGameList: React.FC = () => {
                             },
                             label: {
                                 height: 'auto',
+                                whiteSpace: 'normal',
                             },
                         }}
                     >
@@ -239,6 +241,7 @@ export const StoragePanelGameList: React.FC = () => {
                             },
                             label: {
                                 height: 'auto',
+                                whiteSpace: 'normal',
                             },
                         }}
                     />

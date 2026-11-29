@@ -5,7 +5,7 @@
     height: 100%;
     border-width: var(--frame-border-width);
     border-style: solid;
-    border-color: var(--mantine-color-primary-6);
+    border-color: transparent;
     border-bottom-width: 0;
 }
 
@@ -13,8 +13,6 @@
     content: "";
     position: fixed;
     inset: var(--frame-border-width) var(--frame-border-width) var(--frame-border-width) var(--frame-border-width);
-    border: 2px solid rgb(0 0 0 / 20%);
-    border-bottom-width: 0;
     z-index: 10;
     pointer-events: none;
 }

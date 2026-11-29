@@ -6,7 +6,8 @@ export const UISplash: React.FC<{
     loading?: boolean;
     children?: React.ReactNode;
 }> = ({ loading, children }) => <Stack
-    bg='primary'
+    bg='dark.9'
+    c='white'
     h='100vh'
     align='center'
     justify='center'

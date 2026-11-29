@@ -67,49 +67,61 @@ declare module '@mantine/core' {
 }
 
 export const baseTheme = {
-  fontFamily: "'Pixel Operator', sans-serif",
+  fontFamily: "'Inter Variable', Inter, system-ui, 'Segoe UI', sans-serif",
+  headings: { fontFamily: "'Space Grotesk Variable', 'Space Grotesk', 'Inter Variable', Inter, system-ui, sans-serif" },
   primaryShade: { light: 6, dark: 6 },
   primaryColor: 'primary',
-  white: '#f4eae0', // --mantine-color-white, card/body bg (light) #f0e9e0 '#fef4ea',
-  black: '#3a1e08', // --mantine-color-text, text color (dark)
+  white: '#f6f4ff', // --mantine-color-white, card/body bg (light)
+  black: '#1b1636', // --mantine-color-text, text color (light)
   // autoContrast: true,
   colors: {
     white: [
-      '#f4f4f4',
-      '#f5f4f2',
-      '#f8f3ee',
-      '#fbf3eb',
-      '#faf6f0',  // --mantine-color-white-4, --mantine-color-body (light)
-      '#f4eae0',  // --mantine-color-white-5
-      '#f0e9e0',  // --mantine-color-white-6
-      '#e4dbd0',
-      '#874605',
-      '#190c00'
+      '#f7f6fc',
+      '#f5f3fc',
+      '#f1effb',
+      '#f6f4ff',
+      '#faf9ff',
+      '#eeecf8',
+      '#e9e6f5',
+      '#ddd9ee',
+      '#5b4fa8',
+      '#0f0b22',
     ],
     gray: [
-      '#ede2d8',  // Button hover
-      '#e4d9d0',
-      '#ded9cf',  // Progress bg
-      '#cfc4b8',  // --mantine-color-gray-3, card border
-      '#bfb4a8',
-      '#9c9587',
-      '#7b7467',
-      '#565249',
-      '#322f2b',
-      '#0d0d0d'
+      '#eceaf6',
+      '#e3e0f1',
+      '#dbd8ea',
+      '#cbc7de',
+      '#bab6cf',
+      '#9794ad',
+      '#706c8c',
+      '#514d6d',
+      '#2f2c47',
+      '#0d0c18',
     ],
-    // #B6634E / #934E3D
     primary: [
-      '#f5e5e4',
-      '#f0e8e2',
-      '#ecdeda',
-      '#d5a89d',
-      '#cd9688',
-      '#cd9688',
-      '#B6634E',
-      '#934E3D',
-      '#814435',
-      '#150905'
+      '#f0ecff',
+      '#e4dcff',
+      '#cfc2ff',
+      '#b7a4ff',
+      '#a08cf5',
+      '#8a73ea',
+      '#6a55d8',
+      '#5843bd',
+      '#453497',
+      '#120f26',
+    ],
+    dark: [
+      '#f3f1ff',
+      '#d9d6f2',
+      '#b4afd8',
+      '#7d78a8',
+      '#4a4575',
+      '#37325c',
+      '#272348',
+      '#1c1938',
+      '#141229',
+      '#0b0a17',
     ],
     red: [
       "#ffeeea",
@@ -144,11 +156,11 @@ export const baseTheme = {
     xl: rem(24),
   },
   shadows: {
-    xs: `0 ${rem(1)} 0 rgba(0, 0, 0, 0.05)`,
-    sm: `0 ${rem(2)} 0 rgba(0, 0, 0, 0.05)`,
-    md: `0 ${rem(3)} 0 rgba(0, 0, 0, 0.05)`,
-    lg: `0 ${rem(4)} 0 rgba(0, 0, 0, 0.05)`,
-    xl: `0 ${rem(5)} 0 rgba(0, 0, 0, 0.05)`,
+    xs: `0 ${rem(1)} ${rem(2)} rgba(5, 3, 20, 0.16)`,
+    sm: `0 ${rem(2)} ${rem(8)} rgba(5, 3, 20, 0.18)`,
+    md: `0 ${rem(6)} ${rem(18)} rgba(5, 3, 20, 0.24)`,
+    lg: `0 ${rem(10)} ${rem(30)} rgba(5, 3, 20, 0.3)`,
+    xl: `0 ${rem(16)} ${rem(48)} rgba(5, 3, 20, 0.36)`,
   },
   spacing: {
     xs: rem(2),
@@ -158,11 +170,11 @@ export const baseTheme = {
     xl: rem(32)
   },
   radius: {
-    xs: rem(2),
-    sm: rem(4),
-    md: rem(6),
-    lg: rem(10),
-    xl: rem(20),
+    xs: rem(4),
+    sm: rem(8),
+    md: rem(12),
+    lg: rem(16),
+    xl: rem(24),
   },
   breakpoints: {
     xs: '36rem', // rem(576),
@@ -176,12 +188,27 @@ export const baseTheme = {
 
 export const cssVariablesResolver: CSSVariablesResolver = (theme) => ({
   variables: {
+    '--iris-cyan': '#7de3ff',
+    '--iris-lilac': '#b7a4ff',
+    '--iris-pink': '#ff9fd6',
+    '--iris-gradient': 'linear-gradient(110deg, #7de3ff, #b7a4ff 50%, #ff9fd6)',
+    '--iris-blur': 'blur(24px)',
   },
   light: {
+    '--iris-aurora': 'radial-gradient(70% 70% at 10% 0%, #d9d0ff, transparent 70%), radial-gradient(60% 70% at 100% 100%, #ffd6ee, transparent 70%)',
+    '--iris-chrome-bg': 'rgba(36, 29, 78, 0.92)',
+    '--iris-glass-border': 'rgba(70, 52, 151, 0.18)',
+    '--iris-slot-bg': 'rgba(255, 255, 255, 0.6)',
+    '--iris-glow': 'rgba(106, 85, 216, 0.35)',
     '--button-hover': 'var(--mantine-color-gray-0)',
     '--mantine-color-disabled': 'var(--mantine-color-white-5)',
   },
   dark: {
+    '--iris-aurora': 'radial-gradient(70% 70% at 10% 0%, #2b2468, transparent 70%), radial-gradient(60% 70% at 100% 100%, #4a1d52, transparent 70%)',
+    '--iris-chrome-bg': 'rgba(11, 10, 23, 0.55)',
+    '--iris-glass-border': 'rgba(255, 255, 255, 0.14)',
+    '--iris-slot-bg': 'rgba(255, 255, 255, 0.06)',
+    '--iris-glow': 'rgba(125, 227, 255, 0.45)',
     '--mantine-color-disabled-color': 'var(--mantine-color-dark-1)',
   },
 });

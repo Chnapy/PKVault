@@ -21,23 +21,10 @@ body,
   height: 100%;
 }
 
-:root,
-button {
-  text-shadow: 1px 1px 0 light-dark(#0002, #fff2);
-}
-
-:root strong,
-:root b,
-:root th,
-:root h1,
-:root h2,
-:root h3,
-:root h4,
-:root h5,
-:root h6,
-:root .mantine-Badge-label,
-:root .mantine-SegmentedControl-label {
-  text-shadow: none;
+body {
+  background-color: var(--mantine-color-body);
+  background-image: var(--iris-aurora);
+  background-attachment: fixed;
 }
 
 :root strong,
@@ -53,8 +40,8 @@ svg.lucide {
 
 :root {
   --focus-width: 4px;
-  --focus-color-1: var(--mantine-color-primary-6);
-  --focus-color-2: var(--mantine-color-primary-3);
+  --focus-color-1: light-dark(var(--mantine-color-primary-7), var(--iris-cyan));
+  --focus-color-2: light-dark(var(--mantine-color-primary-4), var(--iris-lilac));
 }
 
 [data-focus-key] {

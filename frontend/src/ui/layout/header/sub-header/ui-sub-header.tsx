@@ -21,7 +21,7 @@ export function UISubHeader<D extends UISubHeaderTabsData = UISubHeaderTabsData>
         variant="pills"
         grow={false}
         __vars={{
-            '--mantine-color-body': 'var(--mantine-color-primary-7)',
+            '--mantine-color-body': 'var(--mantine-color-dark-8)',
         }}
         renderTab={({ item }) => <UISubHeaderTab
             key={item.id}
