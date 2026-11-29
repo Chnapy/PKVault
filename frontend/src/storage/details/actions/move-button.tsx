@@ -4,6 +4,7 @@ import { useTranslate } from '../../../translate/i18n';
 import { UIButton, type UIButtonProps } from '../../../ui/form/button/ui-button';
 import { useControlsCurrentType } from '../../../ui/interaction/controls/use-controls-current-type';
 import { type UseDraggingReturn } from '../../../ui/interaction/move/hooks/use-dragging';
+import { useOpenDestinationOnPickup } from '../../move/hooks/use-move-destination';
 
 export type MoveButtonProps = Pick<UIButtonProps, 'focusOnMount'>
     & Pick<UseDraggingReturn, 'ref' | 'useDrag'>;
@@ -15,9 +16,16 @@ export const MoveButton: React.FC<MoveButtonProps> = ({ ref, useDrag, focusOnMou
 
     const controlsType = useControlsCurrentType();
 
-    const onClickMove: UIButtonProps[ 'onClick' ] = controlsType === 'mouse'
+    const openDestination = useOpenDestinationOnPickup();
+
+    const toggleMove = controlsType === 'mouse'
         ? draggingMove.toggleDragByClick
         : draggingMove.toggleDragByFocus;
+
+    const onClickMove: UIButtonProps[ 'onClick' ] = toggleMove && (e => {
+        toggleMove(e);
+        openDestination();
+    });
 
     return <UIButton
         ref={ref}

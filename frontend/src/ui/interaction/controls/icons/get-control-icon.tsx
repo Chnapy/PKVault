@@ -42,6 +42,7 @@ export const getControlIcon = <T extends ControlTriggerType>(trigger: T, values:
                     case 'Escape': return inputIconResources.keyboard.escape;
                     case 'Space': return inputIconResources.keyboard.space;
                     case 'KeyX': return inputIconResources.keyboard.x;
+                    case 'KeyG': return inputIconResources.keyboard.g;
                 }
             })
                 .forEach(icon => icon && kbIcons.push(icon));

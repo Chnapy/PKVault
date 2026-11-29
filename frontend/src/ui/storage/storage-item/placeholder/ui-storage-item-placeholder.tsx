@@ -49,6 +49,7 @@ export const UIStorageItemPlaceholder: React.FC<UIStorageItemPlaceholderProps> =
         order: globalOrder,
         onFocus: ({ node }) => {
             droppable.focusNode(node);
+            droppable.showPreview();
 
             panel.normalizeCurrentPanel();
         },
@@ -66,6 +67,8 @@ export const UIStorageItemPlaceholder: React.FC<UIStorageItemPlaceholderProps> =
         <UIStorageItemBase
             label={droppable.helpText}
             loading={loading}
+            data-move-preview={droppable.isPreview || undefined}
+            onPointerEnter={droppable.showPreview}
             {...focusProps}
             {...controlProps('drop')}
             {...buttonProps}

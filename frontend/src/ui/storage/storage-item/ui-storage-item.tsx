@@ -77,6 +77,7 @@ export const UIStorageItem: React.FC<UIStorageItemProps> = ({
         order: globalOrder,
         onFocus: ({ node }) => {
             dragging.focusNode(node);
+            droppable.showPreview();
 
             panel.normalizeCurrentPanel();
         },
@@ -154,6 +155,8 @@ export const UIStorageItem: React.FC<UIStorageItemProps> = ({
                 </>}
                 selected={selected}
                 loading={pkmLoading}
+                data-move-preview={droppable.isPreview || undefined}
+                onPointerEnter={droppable.showPreview}
                 {...focusProps}
                 {...controlProps('open', 'drag', 'drag-attached', 'drop')}
                 {...buttonProps}

@@ -2,7 +2,6 @@ import { Group } from '@mantine/core';
 import { useLocalStorage } from '@mantine/hooks';
 import { ArrowDown01Icon, FolderSearchIcon, SortDescIcon } from 'lucide-react';
 import type React from 'react';
-import type { SaveInfosDTO } from '../../../data/sdk/model';
 import { useSaveInfosGetAll } from '../../../data/sdk/save-infos/save-infos.gen';
 import { useSettingsGet } from '../../../data/sdk/settings/settings.gen';
 import { useStaticData } from '../../../hooks/use-static-data';
@@ -19,21 +18,9 @@ import { useFilteredBoxes } from '../hooks/use-filtered-boxes';
 import { useCurrentStorage, useOtherStorage } from '../storage-panel-context';
 import { GameExpanded } from './game-expanded';
 import { GamePkvaultExpanded } from './game-pkvault-expanded';
-
-type SavesSort = 'last-modified' | 'generation' | 'play-time';
+import { savesSortDefault, savesSortFns, savesSortKey, type SavesSort } from './utils/saves-sort';
 
 const pkvaultStorageId = 'pkvault';
-
-const sortFns: Record<SavesSort, (a: SaveInfosDTO, b: SaveInfosDTO) => number> = {
-    'last-modified': (a, b) => a.lastWriteTime > b.lastWriteTime ? -1 : 1,
-    'generation': (a, b) => {
-        if (a.generation !== b.generation)
-            return a.generation - b.generation;
-
-        return a.displayedVersion - b.displayedVersion;
-    },
-    'play-time': (a, b) => b.playTimeInSeconds - a.playTimeInSeconds,
-};
 
 export const StoragePanelGameList: React.FC = () => {
     const { t } = useTranslate();
@@ -84,8 +71,8 @@ export const StoragePanelGameList: React.FC = () => {
     ];
 
     const [ savesSort, setSavesSort ] = useLocalStorage<SavesSort>({
-        key: 'saves-sort',
-        defaultValue: 'last-modified',
+        key: savesSortKey,
+        defaultValue: savesSortDefault,
     });
 
     if (!saveInfosQuery.data) {
@@ -94,7 +81,7 @@ export const StoragePanelGameList: React.FC = () => {
 
     const saveInfos = Object.values(saveInfosQuery.data.data)
         .filter(filterIsDefined)
-        .sort(sortFns[ savesSort ]);
+        .sort(savesSortFns[ savesSort ]);
 
     const onChange = (id: string) => {
         const saveId = id === pkvaultStorageId ? null : Number(id);

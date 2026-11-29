@@ -21,6 +21,36 @@ export const moveReducer = <P>(state: MoveState<P>, action: MoveAction): MoveSta
                 trigger: 'focus',
             };
 
+        // a held mouse drag becomes a "click to drop" move, to survive the button release
+        case 'HOLD':
+            if (state.status !== 'dragging' || state.trigger !== 'drag') return state;
+
+            return {
+                ...state,
+                trigger: 'click',
+            };
+
+        case 'UPDATE_SLOTS':
+            if (state.status !== 'dragging') return state;
+
+            return {
+                ...state,
+                slotsStates: action.slotsStates,
+                preview: undefined,
+            };
+
+        case 'PREVIEW':
+            if (state.status !== 'dragging') return state;
+
+            if (state.preview?.containerId === action.preview.containerId
+                && state.preview.slots.join() === action.preview.slots.join()
+            ) return state;
+
+            return {
+                ...state,
+                preview: action.preview,
+            };
+
         case 'DROP':
             if (state.status !== 'dragging') return state;
             return { status: 'loading', source: state.source, target: { ...action.target } };

@@ -1,5 +1,6 @@
 import keyboard from '../../../assets/input_icons/KeyboardMouse/keyboard.svg?raw';
 import keyArrows from '../../../assets/input_icons/KeyboardMouse/keyboard_arrows.svg?raw';
+import keyG from '../../../assets/input_icons/KeyboardMouse/keyboard_g.svg?raw';
 import keyEscape from '../../../assets/input_icons/KeyboardMouse/keyboard_escape.svg?raw';
 import keySpace from '../../../assets/input_icons/KeyboardMouse/keyboard_space.svg?raw';
 import keyX from '../../../assets/input_icons/KeyboardMouse/keyboard_x.svg?raw';
@@ -17,6 +18,7 @@ import gpL1 from '../../../assets/input_icons/SteamDeck/steamdeck_button_l1.svg?
 import gpL2 from '../../../assets/input_icons/SteamDeck/steamdeck_button_l2.svg?raw';
 import gpR1 from '../../../assets/input_icons/SteamDeck/steamdeck_button_r1.svg?raw';
 import gpR2 from '../../../assets/input_icons/SteamDeck/steamdeck_button_r2.svg?raw';
+import gpSelect from '../../../assets/input_icons/SteamDeck/steamdeck_button_select.svg?raw';
 import gpX from '../../../assets/input_icons/SteamDeck/steamdeck_button_x.svg?raw';
 import gpY from '../../../assets/input_icons/SteamDeck/steamdeck_button_y.svg?raw';
 import gpDPad from '../../../assets/input_icons/SteamDeck/steamdeck_dpad.svg?raw';
@@ -47,12 +49,14 @@ export const inputIconResources = {
         space: keySpace,
         arrows: keyArrows,
         x: keyX,
+        g: keyG,
     },
     gamepad: {
         A: gpA,
         B: gpB,
         X: gpX,
         Y: gpY,
+        SELECT: gpSelect,
         LB: gpL1,
         RB: gpR1,
         LT: gpL2,

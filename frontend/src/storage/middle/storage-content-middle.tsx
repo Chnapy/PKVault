@@ -1,4 +1,9 @@
+import { Tooltip } from '@mantine/core';
+import { XIcon } from 'lucide-react';
 import type React from 'react';
+import { useTranslate } from '../../translate/i18n';
+import { UIActionIcon } from '../../ui/form/button/ui-action-icon';
+import { useStorageRailVisible } from '../../ui/storage/storage-rail/use-storage-rail-visible';
 import { UISplitButton } from '../../ui/storage/storage-content/middle/ui-split-button';
 import { UIStorageContentMiddle } from '../../ui/storage/storage-content/middle/ui-storage-content-middle';
 import { useCurrentStorage } from '../panel/storage-panel-context';
@@ -35,7 +40,33 @@ export const StorageContentMiddle: React.FC = () => {
 
     const navigate = Route.useNavigate();
 
+    const railVisible = useStorageRailVisible();
+    const { t } = useTranslate();
+
     return <UIStorageContentMiddle>
+        {railVisible && <Tooltip label={t('storage.rail.close-destination')}>
+            <UIActionIcon
+                name='close-destination'
+                controlLabel={t('storage.rail.close-destination')}
+                aria-label={t('storage.rail.close-destination')}
+                variant='default'
+                size='sm'
+                onClick={() => navigate({
+                    search: search => {
+                        const left = leftStorage.getStorage(search.storages);
+
+                        return {
+                            ...search,
+                            storages: left ? [ left ] : [],
+                            selected: search.selected?.storage === 1 ? undefined : search.selected,
+                        };
+                    },
+                })}
+            >
+                <XIcon />
+            </UIActionIcon>
+        </Tooltip>}
+
         <UISplitButton
             direction='right'
             position='top'

@@ -1,0 +1,5 @@
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- "view" button: two overlapping windows -->
+  <rect x="12" y="18" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M24 46 H49 Q52 46 52 43 V27 H40 V37 Q40 40 37 40 H24 Z" fill="#FFFFFF"/>
+</svg>

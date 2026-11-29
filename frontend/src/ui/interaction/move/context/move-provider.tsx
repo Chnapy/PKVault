@@ -80,7 +80,27 @@ export const MoveProvider = function <C, P>({
                 });
         };
 
+        const preview = (target: MoveTargetInput<C>) => {
+            const { state } = useMoveStore.getState();
+            if (state.status !== 'dragging')
+                return;
+
+            const containerId = getContainerHash(target.targetContainer);
+            const canDrop = state.slotsStates.items[ containerId ]?.[ target.targetPosition ]?.canDrop;
+
+            innerDispatch({
+                type: 'PREVIEW',
+                preview: {
+                    containerId,
+                    slots: canDrop
+                        ? Object.values(getTargetAllPositions(state.source, target))
+                        : [],
+                },
+            });
+        };
+
         return {
+            preview,
             moveContainerId,
             getContainerHash,
             getContainerValue,
@@ -104,7 +124,11 @@ export const MoveProvider = function <C, P>({
 
             // positionsRef.current.scroll = [ window.scrollX, window.scrollY ];
         },
-        onClick: () => {
+        onClick: ({ event }) => {
+            // elements used to choose a destination must not cancel the move
+            if (event.target instanceof Element && event.target.closest('[data-keep-move]'))
+                return;
+
             dispatch({ type: 'CANCEL' });
         },
         onTouchEnd: ({ event }) => {

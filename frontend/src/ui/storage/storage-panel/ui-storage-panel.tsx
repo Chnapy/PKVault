@@ -26,11 +26,11 @@ export const UIStoragePanel: React.FC<UIStoragePanelProps> = ({ gameTabs, header
         }}
         {...rest}
     >
-        <Card.Section component={UICardSectionControl} mah='100%' style={{ flexShrink: 1, overflowY: 'auto' }}>
+        {gameTabs && <Card.Section component={UICardSectionControl} mah='100%' style={{ flexShrink: 1, overflowY: 'auto' }}>
             {gameTabs}
-        </Card.Section>
+        </Card.Section>}
 
-        {header && <Box my='sm' mah='100%' style={{ flexShrink: 0, overflowY: 'auto' }}>
+        {header && <Box data-keep-move my='sm' mah='100%' style={{ flexShrink: 0, overflowY: 'auto' }}>
             {header}
         </Box>}
 

@@ -31,6 +31,13 @@ export type MoveStateDragging<P> = {
     trigger: DraggingTrigger;
     source: MoveSource<P>;
     slotsStates: DraggingSlotsStates;
+    /** Slots where entities would land if dropped on the hovered or focused one. */
+    preview?: MovePreview;
+};
+
+type MovePreview = {
+    containerId: string;
+    slots: number[];
 };
 
 export type MoveStateLoading<P> = {
@@ -52,6 +59,9 @@ export type MoveAction =
         slotsStates: DraggingSlotsStates;
     }
     | { type: 'UPDATE_FOCUS' }
+    | { type: 'HOLD' }
+    | { type: 'UPDATE_SLOTS'; slotsStates: DraggingSlotsStates }
+    | { type: 'PREVIEW'; preview: MovePreview }
     | {
         type: 'DROP';
         target: {

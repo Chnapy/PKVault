@@ -4,6 +4,7 @@ import { useStorageGetBoxes } from '../../data/sdk/storage/storage.gen';
 import { Route } from '../../routes/storage';
 import type { PopoverTargetChildProps } from '../../ui/popover/target-open-popover';
 import { UIStoragePanel } from '../../ui/storage/storage-panel/ui-storage-panel';
+import { useStorageRailVisible } from '../../ui/storage/storage-rail/use-storage-rail-visible';
 import { StorageBoxBackgroundsPrefetch } from '../box/storage-box-backgrounds-prefetch';
 import { getBoxBackgroundUrl } from '../box/util/get-box-background-url';
 import { StoragePanelBoxList } from './box-list/storage-panel-box-list';
@@ -19,6 +20,8 @@ export const StoragePanel: React.FC<PopoverTargetChildProps> = (popoverProps) =>
     const hasStorage = saveId !== undefined;
 
     const navigate = Route.useNavigate();
+
+    const railVisible = useStorageRailVisible();
 
     const boxesQuery = useStorageGetBoxes({ saveId });
     const box = boxesQuery.data?.data.find(box => box.idInt === boxId);
@@ -44,7 +47,8 @@ export const StoragePanel: React.FC<PopoverTargetChildProps> = (popoverProps) =>
     // console.log('render panel')
 
     return <UIStoragePanel
-        gameTabs={<StoragePanelGameList
+        // the rail already chooses the main storage
+        gameTabs={!(railVisible && storage.storageIndex === 0) && <StoragePanelGameList
         />}
         header={hasStorage && <>
             <StoragePanelBoxList />

@@ -1,0 +1,31 @@
+.ui-storage-rail {
+    width: 224px;
+    height: 100%;
+    flex-shrink: 0;
+}
+
+.list {
+    flex-grow: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+}
+
+.item {
+    border: 1px solid transparent;
+    border-radius: var(--mantine-radius-md);
+}
+
+.item[data-moving='true'] {
+    border: 1px dashed color-mix(in srgb, var(--iris-pink), transparent 45%);
+}
+
+.item[data-main='true'] {
+    border-color: var(--focus-color-1);
+    background-color: color-mix(in srgb, var(--mantine-color-primary-6), transparent 78%);
+}
+
+.item[data-destination='true'] {
+    border-color: var(--iris-pink);
+    background-color: color-mix(in srgb, var(--iris-pink), transparent 86%);
+}

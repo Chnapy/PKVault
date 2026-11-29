@@ -1,0 +1,46 @@
+.ui-storage-atlas {
+    width: 100%;
+    height: 100%;
+}
+
+/* the wrapper is a flex container, the card would otherwise take its content width */
+.ui-storage-atlas > * {
+    flex: 1;
+    min-width: 0;
+}
+
+.grid {
+    flex-grow: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: max-content;
+    gap: var(--mantine-spacing-md);
+
+    /* room for the focus outline */
+    padding: var(--mantine-spacing-sm);
+}
+
+.box-slots {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--mantine-spacing-xs);
+    width: 100%;
+}
+
+.slot {
+    aspect-ratio: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: var(--mantine-radius-sm);
+    background: var(--iris-slot-bg);
+}
+
+.slot[data-dimmed='true'] > * {
+    opacity: 0.15;
+}

@@ -7,6 +7,12 @@
   background: var(--iris-slot-bg);
 }
 
+.ui-storage-item-base[data-move-preview="true"] {
+  outline: 3px dashed light-dark(#b8257f, var(--iris-pink));
+  outline-offset: -3px;
+  background: color-mix(in srgb, var(--iris-pink), transparent 76%);
+}
+
 .ui-storage-item-base[data-disabled="true"] {
   opacity: 0.5;
   cursor: default;

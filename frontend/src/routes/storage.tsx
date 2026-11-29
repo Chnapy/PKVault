@@ -19,6 +19,7 @@ const searchSchema = z.object({
     })
     .optional(),
   selectedContext: z.number().optional(),
+  atlas: z.boolean().optional(),
   selectExpanded: z.enum([ 'none', 'expanded' ] as const satisfies DetailsExpandedState[]).optional(),
   storages: z.array(z
     .object({

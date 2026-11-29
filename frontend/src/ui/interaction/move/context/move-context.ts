@@ -33,6 +33,7 @@ export type MoveContext<C, P = unknown> = {
     useMoveStore: ReturnType<typeof createMoveStore<P>>;
     dragStartComputeSlotStates: (source: MoveSource<P>) => DraggingSlotsStates;
     drop: (target: MoveTargetInput<C>) => Promise<unknown>;
+    preview: (target: MoveTargetInput<C>) => void;
     useFilterStartDragIds: (container: C, sourceIds: string[]) => (params?: P) => Set<string>;
 };
 

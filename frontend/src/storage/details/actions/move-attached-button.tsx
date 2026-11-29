@@ -13,6 +13,7 @@ import { UIPokedexIcons } from '../../../ui/pokedex/icons/ui-pokedex-icons';
 import { filterIsDefined } from '../../../util/filter-is-defined';
 import { pick } from '../../../util/pick';
 import { useSelectCallback } from '../../../util/use-select-callback';
+import { useOpenDestinationOnPickup } from '../../move/hooks/use-move-destination';
 import type { MoveParams } from '../../move/move-container-fns';
 import type { ActionButtonDefaultProps } from './edit-pkm-button';
 
@@ -54,9 +55,16 @@ export const MoveAttachedButton: React.FC<
 
     const hasDuplicate = pkms.some(pkm => pkm.isDuplicate);
 
-    const onClickMoveAttached: UIButtonProps[ 'onClick' ] = controlsType === 'mouse'
+    const openDestination = useOpenDestinationOnPickup();
+
+    const toggleMoveAttached = controlsType === 'mouse'
         ? draggingMoveAttached.toggleDragByClick
         : draggingMoveAttached.toggleDragByFocus;
+
+    const onClickMoveAttached: UIButtonProps[ 'onClick' ] = toggleMoveAttached && (e => {
+        toggleMoveAttached(e);
+        openDestination();
+    });
 
     const renderCount = (count: number) => {
         if (count < 2)

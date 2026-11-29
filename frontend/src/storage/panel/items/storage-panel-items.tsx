@@ -1,4 +1,5 @@
 import { EmptyState, Group } from '@mantine/core';
+import { setFocus } from '@noriginmedia/norigin-spatial-navigation-core';
 import { PackageOpenIcon } from 'lucide-react';
 import React from 'react';
 import { usePkmIndex } from '../../../data/hooks/use-pkm-index';
@@ -10,6 +11,7 @@ import { useSelectCallback } from '../../../util/use-select-callback';
 import { StorageMainItem } from '../../item/main/storage-main-item';
 import { StorageSaveItem } from '../../item/save/storage-save-item';
 import { StorageItemPlaceholder } from '../../item/storage-item-placeholder';
+import { consumeBoxFocusRequest } from '../../atlas/util/box-focus';
 import type { MoveContainerValue } from '../../move/move-container-fns';
 import { useCurrentStorageWithFallback } from '../hooks/use-current-storage-with-fallback';
 import { useCurrentStorage } from '../storage-panel-context';
@@ -102,6 +104,19 @@ export const StoragePanelItems: React.FC = () => {
     }, [ boxId, pkmsQuery.data, saveId, selectCtx, selectCtxAddIds ]);
 
     const isPending = [ storage, pkmsQuery ].some(query => query.isPending);
+
+    React.useEffect(() => {
+        if (isPending)
+            return;
+
+        // wait for the previous focus scope to be released.
+        // The request is consumed late, so an effect run twice does not lose it.
+        const timeout = setTimeout(() => {
+            if (consumeBoxFocusRequest())
+                setFocus(`storage-content_storage-item-${storageIndex}-0`);
+        }, 100);
+        return () => clearTimeout(timeout);
+    }, [ isPending, storageIndex ]);
 
     // eslint-disable-next-line react-hooks/refs
     const pkmIds = pkmsQuery.data ?? new Array<string>(getSlotCount()).fill('');
