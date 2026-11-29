@@ -154,7 +154,7 @@ export const UIFileExplorerPopover: React.FC<UIFileExplorerPopoverProps> = ({
                         leftSection={<img src='/logo.svg' height={16} />}
                         ml='auto'
                     >
-                        PKVault
+                        Iris Vault
                     </UIButton>
 
                     <UIButton

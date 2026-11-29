@@ -1,8 +1,8 @@
 # 0 - Considérations techniques
 
-PKVault fonctionne sur Windows & Linux pour sa version desktop. Une version Steamdeck existe (flatpak).
+Iris Vault fonctionne sur Windows & Linux pour sa version desktop. Une version Steamdeck existe (flatpak).
 
-A l'instar de PKHeX, PKVault dépend de .NET 10 pour fonctionner. L'application étant multi-plateforme et basée sur des technologies web, PKVault dépend également de controles web dépendant de l'OS utilisé:
+A l'instar de PKHeX, Iris Vault dépend de .NET 10 pour fonctionner. L'application étant multi-plateforme et basée sur des technologies web, Iris Vault dépend également de controles web dépendant de l'OS utilisé:
 
 - WebView2 pour Windows,
 - WebKitGTK+2 pour Linux,
@@ -12,8 +12,8 @@ L'app est conçue pour une utilisation sur un écran avec taille minimum de 1280
 
 ## Fichiers manipulés
 
-Sur Windows, PKVault manipule ses propres fichiers et dossiers, à son niveau.
-Il est d'ailleurs recommandé de placer l'executable PKVault.exe dans un dossier dédié.
+Sur Windows, Iris Vault manipule ses propres fichiers et dossiers, à son niveau.
+Il est d'ailleurs recommandé de placer l'executable Iris Vault.exe dans un dossier dédié.
 
 Sur Linux, le dossier utilisé est l'un d'eux:
 
@@ -22,9 +22,9 @@ Sur Linux, le dossier utilisé est l'un d'eux:
 
 Vous trouverez les fichiers suivant:
 
-- `config/pkvault.json` - Le fichier de configuration de PKVault
+- `config/pkvault.json` - Le fichier de configuration de Iris Vault
 - `storage/` - Dossier pour les fichiers PK des pokémons stockés (exemple: `storage/3/0132 - DITTO - xxxxx.pk3`)
-- `db/` - Dossier pour les données PKVault
+- `db/` - Dossier pour les données Iris Vault
 - `backup/` - Dossier pour les backups (format `.zip` standard)
 - `logs/` - Dossier pour les logs, utiles pour le débugguage
 

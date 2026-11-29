@@ -59,7 +59,7 @@ export const StorageRail: React.FC = () => {
     const items: UIStorageRailItem[] = [
         {
             id: pkvaultStorageId,
-            label: 'PKVault',
+            label: 'Iris Vault',
             imgSrc: '/logo.svg',
             ...getState(null),
             disabled: mainSaveId !== null && destinationSaveId === null && pkvaultHasSingleBox,

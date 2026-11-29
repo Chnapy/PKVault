@@ -1,6 +1,6 @@
 # 3 - Storage
 
-The main PKVault page manages storage at the PKVault level and/or backups.
+The main Iris Vault page manages storage at the Iris Vault level and/or backups.
 
 Pokémons can be viewed in detail, moved or modified.
 Banks and boxes can also be created, modified or deleted.
@@ -40,7 +40,7 @@ Deletes a bank and all its boxes (and their pokémons).
 
 </details>
 
-Boxes are displayed at the level of each storage (PKVault and saves).
+Boxes are displayed at the level of each storage (Iris Vault and saves).
 
 They represent a container for pokémon, like in Pokémon games.
 
@@ -69,9 +69,9 @@ Deletes the box and all its pokémons.
 
 </details>
 
-## PKVault storage and pokémons variants
+## Iris Vault storage and pokémons variants
 
-PKVault storage (also called main storage) stores a set of pokémons.
+Iris Vault storage (also called main storage) stores a set of pokémons.
 
 To be able to use a pokémon in a different generation than the one it came from, a variant-per-generation system is used.
 
@@ -91,13 +91,13 @@ Pokémons displayed can be moved, modified or deleted.
 
 ## Attached pokémons
 
-It is possible to move a pokémon in an attached manner (PKVault -> save, or vice versa).
+It is possible to move a pokémon in an attached manner (Iris Vault -> save, or vice versa).
 Thus a clone attached to the pokémon is made on the target storage.
 
 The purpose behind this is to synchronize the pokémon with its attached clone, a few examples:
 
-- save->PKVault: the pokémon in the save gained a level => synchronizes with the attached variant
-- PKVault->save: the variant evolves => synchronizes the pokémon in the save
+- save->Iris Vault: the pokémon in the save gained a level => synchronizes with the attached variant
+- Iris Vault->save: the variant evolves => synchronizes the pokémon in the save
 
 This system is useful with the use of variants: when synchronization occurs, all variants receive the changes.
 
@@ -107,16 +107,16 @@ A pokémon can be attached to a single save at once.
 
 ## External pokémons
 
-External pokémon files (`.pk3`, `.pa9`, etc) can be used from outside PKVault environment.
+External pokémon files (`.pk3`, `.pa9`, etc) can be used from outside Iris Vault environment.
 
-These specific variants cannot be edited or deleted from PKVault, and available actions are quite limited.
+These specific variants cannot be edited or deleted from Iris Vault, and available actions are quite limited.
 
 ## Actions on pokémons
 
 <details> 
 <summary>Create a pokémon variant</summary>
 
-In PKVault storage, creates a variant for a given pokémon and generation.
+In Iris Vault storage, creates a variant for a given pokémon and generation.
 The characteristics of the base pokémon are taken and converted for the target generation.
 
 The conversion of the created pokémon may be imperfect, and involuntarily create an illegal pokémon.
@@ -166,8 +166,8 @@ Moves a pokémon, with several possible cases:
 
 - within the current box
 - from one box to another
-- from PKVault storage to a save
-- from a save to PKVault storage
+- from Iris Vault storage to a save
+- from a save to Iris Vault storage
 - from one save to another save
 
 Moving a variant to a save may create a variant of the correct generation if required. In this case the move will be done as attached.

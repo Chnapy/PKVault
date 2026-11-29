@@ -104,7 +104,7 @@ export const Primary: Story = {
         gameTabs: <UIStoragePanelGameList
             value='pkvault'
             data={[
-                { id: 'pkvault', imgSrc: '/logo.svg', label: 'PKVault' },
+                { id: 'pkvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
                 { id: 'x1', imgSrc: gameXImg, label: 'Pokemon X' },
                 { id: 'x2', imgSrc: gameXImg, label: 'Pokemon X' },
                 { id: 'x3', imgSrc: gameXImg, label: 'Pokemon X' },
@@ -217,7 +217,7 @@ export const EmptyData: Story = {
         gameTabs: <UIStoragePanelGameList
             value='pkvault'
             data={[
-                { id: 'pkvault', imgSrc: '/logo.svg', label: 'PKVault' },
+                { id: 'pkvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
             ]}
             onChange={console.log}
             createActions={null}

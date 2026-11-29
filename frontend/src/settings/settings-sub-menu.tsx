@@ -19,6 +19,7 @@ export const SettingsSubMenu: React.FC = () => {
                 },
             });
         }}
+        // the "about" sub menu is hidden, credits are shown in the main one
         data={[
             {
                 id: 'main' satisfies typeof currentValue,
@@ -31,10 +32,6 @@ export const SettingsSubMenu: React.FC = () => {
             {
                 id: 'backups' satisfies typeof currentValue,
                 label: t('settings.sub.backups'),
-            },
-            {
-                id: 'about' satisfies typeof currentValue,
-                label: t('settings.sub.about'),
             },
         ]}
     />;

@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleName</key>
-	<string>PKVault</string>
+	<string>Iris Vault</string>
 	<key>CFBundleDisplayName</key>
-	<string>PKVault</string>
+	<string>Iris Vault</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.chnapy.pkvault</string>
 	<key>CFBundleVersion</key>

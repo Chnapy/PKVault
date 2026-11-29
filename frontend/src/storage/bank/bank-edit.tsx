@@ -34,7 +34,7 @@ export const BankEdit: React.FC<{ bankId: string; }> = ({ bankId }) => {
 
     const getViewName = (storage: StorageSearchStorage) => {
         if (!storage.saveId)
-            return 'PKVault';
+            return 'Iris Vault';
 
         const save = saveInfosQuery.data?.data[ storage.saveId ];
         if (!save)

@@ -1,4 +1,4 @@
-import { Card, SimpleGrid } from '@mantine/core';
+import { Anchor, Card, SimpleGrid, Text } from '@mantine/core';
 import { FileIcon, FolderIcon, Gamepad2Icon, GlobeIcon, PenOffIcon, ShieldOffIcon } from 'lucide-react';
 import React from "react";
 import { useFormContext, useWatch } from 'react-hook-form';
@@ -10,7 +10,6 @@ import { UIPathButton } from '../../ui/form/globs-input/ui-path-button';
 import { UISelect } from '../../ui/form/select/ui-select';
 import { UISwitch } from '../../ui/form/switch/ui-switch';
 import { UIInputLabel } from '../../ui/form/ui-input-label';
-import { UIBallIcon } from '../../ui/icon/ui-ball-icon';
 import { useControlsContext } from '../../ui/interaction/controls/provider/use-controls-context';
 import { UIPathLine } from '../../ui/path/ui-path-line';
 import { UIPopover } from '../../ui/popover/ui-popover';
@@ -32,9 +31,19 @@ export const SettingsMainLeft: React.FC = () => {
     const appDirectory = settings?.appDirectory ?? '-';
 
     return <>
+        {/* GPLv3 notice and credits, kept visible while the "about" page is hidden */}
+        <Card>
+            <Text size='sm'>
+                {t('settings.credits')}{' '}
+                <Anchor href='https://github.com/Chnapy/PKVault' target='_blank' inherit>PKVault</Anchor>
+                {' · '}
+                <Anchor href='https://github.com/KaoreSactra/Iris-Vault/blob/main/LICENSE' target='_blank' inherit>GPLv3</Anchor>
+            </Text>
+        </Card>
+
         <Card>
             <SimpleGrid cols={2}>
-                <UIInputLabel leftSection={<UIBallIcon />} label='PKVault' />
+                <UIInputLabel leftSection={<img src='/logo.svg' alt='' width={16} height={16} />} label='Iris Vault' />
                 <div>v{settings?.version} - {switchUtil(settings?.runtimeSystem ?? 0, {
                     [ RuntimeSystem.UNKNOWN ]: t('settings.system.unknown'),
                     [ RuntimeSystem.DOCKER ]: 'Docker',

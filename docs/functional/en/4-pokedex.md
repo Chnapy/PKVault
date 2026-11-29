@@ -1,6 +1,6 @@
 # 4 - Pokédex
 
-The Pokédex page centralizes the Pokédex of all saves, as well as the PKVault Pokédex.
+The Pokédex page centralizes the Pokédex of all saves, as well as the Iris Vault Pokédex.
 The display takes into account species, forms, genders and shiny.
 
 Several filters allow you to get aggregated information about your saves and storage.

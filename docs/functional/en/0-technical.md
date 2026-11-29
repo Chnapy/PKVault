@@ -1,8 +1,8 @@
 # 0 - Technical considerations
 
-PKVault runs on Windows, Linux & macOS for its desktop version. A Steamdeck version exists (flatpak).
+Iris Vault runs on Windows, Linux & macOS for its desktop version. A Steamdeck version exists (flatpak).
 
-Like PKHeX, PKVault depends on .NET 10 to run. Since the application is multi-platform and based on web technologies, PKVault also depends on web controls depending on current OS:
+Like PKHeX, Iris Vault depends on .NET 10 to run. Since the application is multi-platform and based on web technologies, Iris Vault also depends on web controls depending on current OS:
 
 - WebView2 for Windows,
 - WebKitGTK+2 for Linux,
@@ -12,8 +12,8 @@ The app is designed to be used on screen with minimal size of 1280x800 (resoluti
 
 ## Files Manipulated
 
-On Windows, PKVault manipulates its own files and folders at its level by default.
-It is recommended to place the PKVault.exe executable in a dedicated folder.
+On Windows, Iris Vault manipulates its own files and folders at its level by default.
+It is recommended to place the Iris Vault.exe executable in a dedicated folder.
 
 On Linux, folder used is one of:
 
@@ -24,9 +24,9 @@ On macOS, folder used is `/Users/$USER/Documents/pkvault`.
 
 You will find the following files:
 
-- `config/pkvault.json` - The PKVault configuration file
+- `config/pkvault.json` - The Iris Vault configuration file
 - `storage/` - Folder for PK files of stored pokémon (ex: `storage/3/0132 - DITTO - xxxxx.pk3`)
-- `db/` - Folder for PKVault data
+- `db/` - Folder for Iris Vault data
 - `backup/` - Folder for backups (standard `.zip` format)
 - `logs/` - Folder for logs, useful for debugging
 

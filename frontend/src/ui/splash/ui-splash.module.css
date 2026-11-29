@@ -1,6 +1,5 @@
 
 .ui-splash-logo {
     border-radius: 99px;
-    padding: 1px;
-    background: var(--iris-gradient);
+    box-shadow: 0 0 32px var(--iris-glow);
 }

@@ -102,7 +102,7 @@ export const StoragePanelGameList: React.FC = () => {
             {
                 id: pkvaultStorageId,
                 imgSrc: '/logo.svg',
-                label: 'PKVault',
+                label: 'Iris Vault',
                 disabled: disabledPkvault,
             },
             ...saveInfos.map(({ id, displayedVersion, duplicates }): UIGameData => ({

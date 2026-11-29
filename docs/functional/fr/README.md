@@ -1,8 +1,8 @@
-# PKVault - Feature showcase
+# Iris Vault - Feature showcase
 <br/>
 
 <div align="center">
-    <img src="../img/centralized-storage.png" alt="PKVault storage" />
+    <img src="../img/centralized-storage.png" alt="Iris Vault storage" />
     <p align="center">
         <b>Stockage centralisé</b> où vous pouvez déposer chaque pokémon de chaque génération.
     </p>
@@ -25,7 +25,7 @@ Accédez aux stockages de vos **fichiers de sauvegardes**.
 
 <img align="right" src="../img/banks-boxes.png" alt="Banks & boxes" />
 
-Le stockage PKVault est découpé par **banques & boîtes**.
+Le stockage Iris Vault est découpé par **banques & boîtes**.
 
 
 <br/>
@@ -48,7 +48,7 @@ Le stockage PKVault est découpé par **banques & boîtes**.
 
 <img align="right" src="../img/move-attached.png" alt="Move attached" />
 
-**Déplacez rattaché**, créant une copie synchronisée entre le stockage PKVault et la sauvegarde après le moindre changement (level up, changement de capacité, etc)
+**Déplacez rattaché**, créant une copie synchronisée entre le stockage Iris Vault et la sauvegarde après le moindre changement (level up, changement de capacité, etc)
 
 <br/>
 <br/>

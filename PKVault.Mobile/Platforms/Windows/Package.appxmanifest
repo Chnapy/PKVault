@@ -11,7 +11,7 @@
   <mp:PhoneIdentity PhoneProductId="372E125F-0FBD-4A5E-9E1F-776A34BA9F4B" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>PKVault</DisplayName>
+    <DisplayName>Iris Vault</DisplayName>
     <PublisherDisplayName>Richard Haddad</PublisherDisplayName>
     <Logo>Resources\Images\Windows\logo.png</Logo>
   </Properties>
@@ -28,7 +28,7 @@
   <Applications>
     <Application Id="App" Executable="$targetnametoken$.exe" EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="PKVault"
+        DisplayName="Iris Vault"
         Description="Centralize all your Pokémon games in one place."
         Square150x150Logo="Resources\Images\Windows\medium.png"
         Square44x44Logo="Resources\Images\Windows\icon.png"

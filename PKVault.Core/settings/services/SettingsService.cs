@@ -279,9 +279,7 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
         var isDesktop = RuntimeSystem != RuntimeSystem.DOCKER;
 
         var updateUrl = sourceProvider == SourceProvider.GithubRelease
-            ? RuntimeSystem == RuntimeSystem.WINDOWS
-                ? "https://projectpokemon.org/home/files/file/5766-pkvault"
-                : "https://github.com/Chnapy/PKVault/releases/latest"
+            ? "https://github.com/KaoreSactra/Iris-Vault/releases/latest"
             : null;
 
         var canUploadSaves = !isDesktop;

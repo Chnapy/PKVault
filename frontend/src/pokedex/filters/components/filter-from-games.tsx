@@ -53,7 +53,7 @@ export const FilterFromGames: React.FC = () => {
         />
         {save
           ? <>{name} - {save.trainerName}</>
-          : 'PKVault'}
+          : 'Iris Vault'}
       </Group>;
     }}
     renderPill={({ value }) => {

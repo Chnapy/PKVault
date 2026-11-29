@@ -210,7 +210,7 @@ export const Primary: Story = {
         header: closeBtn => <UIDetailsSaves
             value='5'
             data={[
-                // { id: '1', imgSrc: '/logo.svg', label: 'PKVault' },
+                // { id: '1', imgSrc: '/logo.svg', label: 'Iris Vault' },
                 { id: '5', imgSrc: getGameInfos(GameVersion.X).img, label: 'G1' },
                 { id: '6', imgSrc: getGameInfos(GameVersion.X).img, label: 'G5' },
                 { id: '2', imgSrc: getGameInfos(GameVersion.X).img, label: 'G6' },

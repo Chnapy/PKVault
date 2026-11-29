@@ -28,7 +28,7 @@ export const useCheckUpdate = (): string | undefined => {
     const settingsQuery = useSettingsGet();
     const updateQuery = useQuery({
         queryKey: [ 'check-update' ],
-        queryFn: () => fetch('https://api.github.com/repos/chnapy/PKVault/releases/latest')
+        queryFn: () => fetch('https://api.github.com/repos/KaoreSactra/Iris-Vault/releases/latest')
             .then<Partial<{
                 name: string;
                 draft: boolean;

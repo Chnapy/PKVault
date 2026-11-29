@@ -46,8 +46,8 @@ export const SettingsAndroidDirectory: React.FC = () => {
             await savesScanMutation.mutateAsync();
         }}
         icon={<UIBallIcon />}
-        title='Change PKVault directory'
-        description='Allowing PKVault files to be accessed by other apps'
+        title='Change Iris Vault directory'
+        description='Allowing Iris Vault files to be accessed by other apps'
         disabled={nextPath === settings.appDirectory || !settings.canScanSaves}
     >
         <Stack align='center'>
@@ -56,7 +56,7 @@ export const SettingsAndroidDirectory: React.FC = () => {
             </Alert>}
 
             <Input.Wrapper
-                label='PKVault directory'
+                label='Iris Vault directory'
                 description='Select a directory where to move files'
             >
                 <UIPathButton
@@ -104,7 +104,7 @@ export const SettingsAndroidDirectory: React.FC = () => {
             <Text lh={1.2}>
                 Most files will be copied to target directory.
                 <br />Source files won't be deleted.
-                <br />Once submitted, consider restarting PKVault.
+                <br />Once submitted, consider restarting Iris Vault.
             </Text>
         </Stack>
     </UIFormCard>;

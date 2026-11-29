@@ -1,8 +1,8 @@
-# PKVault - Feature showcase
+# Iris Vault - Feature showcase
 <br/>
 
 <div align="center">
-    <img src="../img/centralized-storage.png" alt="PKVault storage" />
+    <img src="../img/centralized-storage.png" alt="Iris Vault storage" />
     <p align="center">
         <b>Centralized storage</b> where you can put any pokémon from any generation.
     </p>
@@ -25,7 +25,7 @@ Access storages from your own **save files**.
 
 <img align="right" src="../img/banks-boxes.png" alt="Banks & boxes" />
 
-PKVault storage is scoped by **banks & boxes**.
+Iris Vault storage is scoped by **banks & boxes**.
 
 
 <br/>
@@ -48,7 +48,7 @@ PKVault storage is scoped by **banks & boxes**.
 
 <img align="right" src="../img/move-attached.png" alt="Move attached" />
 
-**Move as attached**, making a copy synchronizing between PKVault storage and save after any change (level up, move changes, etc).
+**Move as attached**, making a copy synchronizing between Iris Vault storage and save after any change (level up, move changes, etc).
 
 <br/>
 <br/>

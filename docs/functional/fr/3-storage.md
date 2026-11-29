@@ -1,6 +1,6 @@
 # 3 - Stockage
 
-La page principale de PKVault gère le stockage, au niveau PKVault et/ou des sauvegardes.
+La page principale de Iris Vault gère le stockage, au niveau Iris Vault et/ou des sauvegardes.
 
 Les pokémons peuvent y être vu en détail, déplacés ou modifiés.
 Les banques et boites peuvent également être créées, modifiées ou supprimées.
@@ -43,7 +43,7 @@ Supprime une banque ainsi que toutes ses boîtes (et leurs pokémons).
 
 ---
 
-Les boîtes sont affichées au niveau de chaque stockage (PKVault et sauvegardes).
+Les boîtes sont affichées au niveau de chaque stockage (Iris Vault et sauvegardes).
 
 Elles représentent un conteneur pour des pokémons, comme dans les jeux Pokémon.
 
@@ -72,9 +72,9 @@ Supprime la boîte et tous ses pokémons.
 
 </details>
 
-## Stockage PKVault et variantes de pokémons
+## Stockage Iris Vault et variantes de pokémons
 
-Le stockage PKVault (aussi dit stockage principal) stocke un ensemble de pokémons.
+Le stockage Iris Vault (aussi dit stockage principal) stocke un ensemble de pokémons.
 
 Afin de pouvoir utiliser un pokémon dans une autre génération que celle d'où il provient, un système de variant par génération est utilisé.
 
@@ -94,13 +94,13 @@ Les pokémons affichés peuvent être déplacés, modifiés ou supprimés.
 
 ## Pokémons attachés
 
-Il est possible de déplacer un pokémon de manière attaché (PKVault -> sauvegarde, ou inverse).
+Il est possible de déplacer un pokémon de manière attaché (Iris Vault -> sauvegarde, ou inverse).
 Ainsi un clone attaché au pokémon est faite sur le stockage ciblé.
 
 Le but derrière est de synchroniser le pokémon avec son clone attaché, quelques exemples:
 
-- sauvegarde->PKVault: le pokémon dans la sauvegarde a gagné en niveau => synchronise avec la variante attachée
-- PKVault->sauvegarde: la variante évolue => synchronise le pokémon dans la sauvegarde
+- sauvegarde->Iris Vault: le pokémon dans la sauvegarde a gagné en niveau => synchronise avec la variante attachée
+- Iris Vault->sauvegarde: la variante évolue => synchronise le pokémon dans la sauvegarde
 
 Ce système trouve son intérêt avec l'utilisation de variantes: lorsqu'une synchronisation se produit, toutes les variantes recoivent les changements.
 
@@ -110,16 +110,16 @@ Un pokémon ne peut être attaché qu'à une sauvegarde à la fois.
 
 ## Pokémons externes
 
-Des fichiers pokémon externes (`.pk3`, `.pa9`, etc) peuvent être utilisés depuis l'extérieur de PKVault.
+Des fichiers pokémon externes (`.pk3`, `.pa9`, etc) peuvent être utilisés depuis l'extérieur de Iris Vault.
 
-Ces variants particuliers ne peuvent pas être édités ni supprimés depuis PKVault, et les actions possibles sont limitées.
+Ces variants particuliers ne peuvent pas être édités ni supprimés depuis Iris Vault, et les actions possibles sont limitées.
 
 ## Actions sur les pokémons
 
 <details>
 <summary>Créer une variante de pokémon</summary>
 
-Dans le stockage PKVault, créé une variante pour un pokémon et une génération donnés.
+Dans le stockage Iris Vault, créé une variante pour un pokémon et une génération donnés.
 Les caractéristiques du pokémon de base sont reprises et converties pour la génération ciblée.
 
 La convertion du pokémon créé peut être imparfaite, et créer involontairement un pokémon illégal.
@@ -169,8 +169,8 @@ Déplace un pokémon, avec plusieurs cas possibles:
 
 - dans la boîte actuelle
 - d'une boîte à l'autre
-- du stockage PKVault à une sauvegarde
-- d'une sauvegarde au stockage PKVault
+- du stockage Iris Vault à une sauvegarde
+- d'une sauvegarde au stockage Iris Vault
 - d'une sauvegarde à une autre sauvegarde
 
 Le déplacement d'une variante vers une sauvegarde peut créer dans le même temps une variante compatible avec la sauvegarde, si besoin.

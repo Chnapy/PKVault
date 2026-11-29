@@ -29,8 +29,6 @@
     height: 48px;
     width: 48px;
     border-radius: 99px;
-    padding: 2px;
-    background: conic-gradient(from 200deg, var(--iris-cyan), var(--iris-lilac), var(--iris-pink), var(--iris-cyan));
     box-shadow: 0 0 18px var(--iris-glow);
 }
 

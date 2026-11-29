@@ -57,7 +57,7 @@ dotnet run -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirect
 		<MauiXamlInflator>SourceGen</MauiXamlInflator>
 
 		<!-- Display name -->
-		<ApplicationTitle>PKVault</ApplicationTitle>
+		<ApplicationTitle>Iris Vault</ApplicationTitle>
 
 		<!-- App Identifier -->
 		<ApplicationId>io.github.chnapy.pkvault</ApplicationId>
@@ -94,7 +94,7 @@ dotnet run -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirect
 		<MauiIcon Include="Resources\Raw\wwwroot\logo.svg" />
 
 		<!-- Splash Screen -->
-		<MauiSplashScreen Include="Resources\Raw\wwwroot\logo.svg" Color="#934E3D" BaseSize="96,96" />
+		<MauiSplashScreen Include="Resources\Raw\wwwroot\logo.svg" Color="#0B0A17" BaseSize="96,96" />
 
 		<!-- Images -->
 		<!-- <MauiImage Include="Resources\Images\*" /> -->

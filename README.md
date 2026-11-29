@@ -1,8 +1,10 @@
 <p align="center">
-    <img height="200" src="frontend\public\logo.svg" alt="PKVault logo" />
+    <img height="200" src="frontend/public/logo.svg" alt="Iris Vault logo" />
 </p>
 
-<h1 align="center">PKVault</h1>
+<h1 align="center">Iris Vault</h1>
+
+> **Iris Vault is a modified version of [PKVault](https://github.com/Chnapy/PKVault), by Richard Haddad (Chnapy), under the GPLv3.** Changes started in November 2026: new look, new storage screen and new name. The rest of this page still describes the original project: its downloads, images and links are PKVault's.
 
 <h4 align="center">
     <a href="https://pkvault-demo.chnapy.dev"><b>DEMO</b></a>

@@ -1,6 +1,6 @@
 # 4 - Pokédex
 
-A página da Pokédex centraliza as informações da Pokédex de todos os seus arquivos de salvamento, bem como da Pokédex do armazenamento (PKVault).
+A página da Pokédex centraliza as informações da Pokédex de todos os seus arquivos de salvamento, bem como da Pokédex do armazenamento (Iris Vault).
 A exibição leva em conta espécies, formas, gêneros e variações *shiny*.
 
 Diversos filtros permitem obter informações consolidadas sobre seus arquivos de salvamento e o armazenamento.

@@ -1,8 +1,8 @@
-# PKVault - Apresentação de Recursos
+# Iris Vault - Apresentação de Recursos
 <br/>
 
 <div align="center">
-    <img src="../img/centralized-storage.png" alt="Armazenamento do PKVault" />
+    <img src="../img/centralized-storage.png" alt="Armazenamento do Iris Vault" />
     <p align="center">
         <b>Armazenamento centralizado</b> onde você pode colocar qualquer pokémon de qualquer geração.
     </p>
@@ -25,7 +25,7 @@ Acesse os armazenamentos a partir dos seus próprios **arquivos de save**.
 
 <img align="right" src="../img/banks-boxes.png" alt="Bancos e boxes" />
 
-O armazenamento do PKVault é organizado por **bancos e boxes**.
+O armazenamento do Iris Vault é organizado por **bancos e boxes**.
 
 
 <br/>
@@ -48,7 +48,7 @@ O armazenamento do PKVault é organizado por **bancos e boxes**.
 
 <img align="right" src="../img/move-attached.png" alt="Mover anexado" />
 
-**Mova como anexado**, criando uma cópia que sincroniza entre o armazenamento do PKVault e o save após qualquer alteração (subir de nível, mudança de movimentos, etc).
+**Mova como anexado**, criando uma cópia que sincroniza entre o armazenamento do Iris Vault e o save após qualquer alteração (subir de nível, mudança de movimentos, etc).
 
 <br/>
 <br/>

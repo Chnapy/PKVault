@@ -72,7 +72,7 @@ export const DetailsAttachedButton: React.FC = () => {
         ? <>{staticData.versions[ attachedSave.displayedVersion ]?.name} ({attachedSave.trainerName})</>
         : pkmVariantAttachedSaveId
             ? undefined
-            : 'PKVault';
+            : 'Iris Vault';
 
     const onClick = () => {
         navigate({

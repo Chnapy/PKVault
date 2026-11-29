@@ -144,7 +144,7 @@ export const StorageAtlas: React.FC = () => {
     const slotWidth = ((viewport.width - 340) / 3 - 40) / 6;
 
     return <UIStorageAtlas
-        storageName={save ? staticData.versions[ save.displayedVersion ]?.name ?? '' : 'PKVault'}
+        storageName={save ? staticData.versions[ save.displayedVersion ]?.name ?? '' : 'Iris Vault'}
         search={search}
         onSearchChange={setSearch}
         filters={Object.entries(filterLabels).map(([ id, label ]) => ({ id, label }))}

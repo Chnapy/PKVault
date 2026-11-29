@@ -77,7 +77,7 @@ export const Primary: Story = {
             left={<>
                 <Card>
                     <SimpleGrid cols={2}>
-                        <UIInputLabel leftSection={<UIBallIcon />} label='PKVault' />
+                        <UIInputLabel leftSection={<UIBallIcon />} label='Iris Vault' />
                         <div>v2.0.0 - SteamDeck - Flatpak</div>
                         <UIInputLabel leftSection={<img src="https://projectpokemon.org/favicon.ico" />} label='PKHeX' />
                         <div>26.02.26</div>

@@ -28,7 +28,7 @@ type Story = StoryObj<typeof meta>;
 
 export const Primary: Story = {
     args: {
-        storageName: 'PKVault',
+        storageName: 'Iris Vault',
         search: '',
         onSearchChange: () => void 0,
         filters: [

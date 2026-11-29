@@ -66,7 +66,7 @@ export const DexSyncAdvancedAction: React.FC<{
       data={[
         {
           value: '0',
-          label: 'PKVault',
+          label: 'Iris Vault',
           disabled: saveId === 0,
         },
         ...Object.values(saveInfos).map((save): ComboboxItem => ({
@@ -92,7 +92,7 @@ export const DexSyncAdvancedAction: React.FC<{
           />
           {save
             ? <>{name} - {save.trainerName}</>
-            : 'PKVault'}
+            : 'Iris Vault'}
         </Group>;
       }}
       renderPill={({ value }) => {

@@ -1,8 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg height="128px" viewBox="0 0 128 128" width="128px" xmlns="http://www.w3.org/2000/svg">
-    <path d="m 124 69 c 0 19.648438 -11.4375 37.804688 -30 47.632812 c -18.5625 9.824219 -41.4375 9.824219 -60 0 c -18.5625 -9.828124 -30 -27.984374 -30 -47.632812 z m 0 0" fill="#9c9c9c"/>
-    <path d="m 124 69 c 0 18.21875 -11.4375 35.058594 -30 44.167969 s -41.4375 9.109375 -60 0 s -30 -25.949219 -30 -44.167969 z m 0 0" fill="#f6f5f4"/>
-    <path d="m 124 59 c 0 -19.648438 -11.4375 -37.804688 -30 -47.632812 c -18.5625 -9.824219 -41.4375 -9.824219 -60 0 c -18.5625 9.828124 -30 27.984374 -30 47.632812 z m 0 0" fill="#b6634e"/>
-    <path d="m 4 59 h 120 v 10 h -120 z m 0 0" fill="#393b43"/>
-    <path d="m 80 64 c 0 8.835938 -7.164063 16 -16 16 c -8.835938 0 -16 -7.164062 -16 -16 c 0 -8.835937 7.164062 -16 16 -16 c 8.835937 0 16 7.164063 16 16 z m 0 0" fill="#ffffff" stroke="#393b43" stroke-width="8"/>
+    <defs>
+        <linearGradient id="ring" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7de3ff"/>
+            <stop offset="0.5" stop-color="#b7a4ff"/>
+            <stop offset="1" stop-color="#ff9fd6"/>
+        </linearGradient>
+        <linearGradient id="petal" x1="64" y1="22" x2="64" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#7de3ff"/>
+            <stop offset="1" stop-color="#8a73ea"/>
+        </linearGradient>
+        <linearGradient id="petal-alt" x1="64" y1="22" x2="64" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ff9fd6"/>
+            <stop offset="1" stop-color="#8a73ea"/>
+        </linearGradient>
+    </defs>
+    <circle cx="64" cy="64" r="60" fill="#14122a"/>
+    <circle cx="64" cy="64" r="55" fill="none" stroke="url(#ring)" stroke-width="10"/>
+    <g>
+        <path id="p" d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)"/>
+        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(60 64 64)"/>
+        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)" transform="rotate(120 64 64)"/>
+        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(180 64 64)"/>
+        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)" transform="rotate(240 64 64)"/>
+        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(300 64 64)"/>
+    </g>
+    <circle cx="64" cy="64" r="13" fill="#f6f4ff"/>
+    <circle cx="64" cy="64" r="6" fill="#14122a"/>
 </svg>

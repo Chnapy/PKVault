@@ -75,7 +75,7 @@ class Program
 
                 if (!emptyActionList)
                 {
-                    var result = window.ShowMessage("PKVault", "You have unsaved changes. Are you sure ?", PhotinoDialogButtons.OkCancel);
+                    var result = window.ShowMessage("Iris Vault", "You have unsaved changes. Are you sure ?", PhotinoDialogButtons.OkCancel);
                     if (result == PhotinoDialogResult.Cancel)
                     {
                         return true;
@@ -237,7 +237,7 @@ class Program
         var tmpIconFilepath = LoadAppIcon();
 
         window
-            .SetTitle("PKVault")
+            .SetTitle("Iris Vault")
             // Windows only: resize to a percentage of the main monitor work area
             .SetUseOsDefaultSize(WindowsOS)
             // Linux only: static initial size

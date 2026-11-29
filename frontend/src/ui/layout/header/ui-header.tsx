@@ -55,7 +55,7 @@ export const UIHeader: React.FC<{
                                         <div className={classes.bubble} style={{ backgroundColor: baseTheme.other.game.emerald }} />
                                     </Flex>
                                     <Title order={2} lh={1} mt='sm'>
-                                        PKVault
+                                        Iris Vault
                                     </Title>
                                     {demoMode && <Group justify='center' h={0}>
                                         <Badge mx='auto' mt={-5}>DEMO</Badge>

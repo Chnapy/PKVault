@@ -63,7 +63,7 @@ public class Program
         + "\nThis program comes with ABSOLUTELY NO WARRANTY."
         + "\nThis is free software, and you are welcome to redistribute it under certain conditions."
         + "\nFull license can be accessed here: https://github.com/Chnapy/PKVault/blob/main/LICENSE"
-        + $"\nPKVault v{Version} BuildID = {BuildID}"
+        + $"\nIris Vault (based on PKVault) v{Version} BuildID = {BuildID}"
         + $"\nCurrent time UTC = {DateTime.UtcNow}\n");
     }
 

@@ -1,6 +1,6 @@
 # 4 - Pokédex
 
-La page Pokédex centralise les Pokédex de l'ensemble des sauvegardes, ainsi que le Pokédex de PKVault.
+La page Pokédex centralise les Pokédex de l'ensemble des sauvegardes, ainsi que le Pokédex de Iris Vault.
 L'affichage prend en compte les espèces, formes, genres et shiny.
 
 Plusieurs filtres permettent d'obtenir des informations agrégées sur vos sauvegardes et votre stockage.

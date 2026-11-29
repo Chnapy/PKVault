@@ -149,7 +149,7 @@ export const Primary: Story = {
                     label='Storages'
                     placeholder='Filter by game'
                     data={[
-                        'PKVault',
+                        'Iris Vault',
                         'Pokemon Blue',
                     ]}
                     onChange={console.log}
