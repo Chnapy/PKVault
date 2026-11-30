@@ -30,6 +30,10 @@ export const SettingsSubMenu: React.FC = () => {
                 label: t('settings.sub.external'),
             },
             {
+                id: 'ftp' satisfies typeof currentValue,
+                label: t('settings.sub.ftp'),
+            },
+            {
                 id: 'backups' satisfies typeof currentValue,
                 label: t('settings.sub.backups'),
             },

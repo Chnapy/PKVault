@@ -3,6 +3,7 @@ import { SaveIcon } from 'lucide-react';
 import React from "react";
 import { FormProvider, useForm } from 'react-hook-form';
 import type { SettingsMutableDTO } from '../data/sdk/model';
+import { useFtpSync } from '../data/sdk/ftp/ftp.gen';
 import { useSettingsEdit, useSettingsGet } from '../data/sdk/settings/settings.gen';
 import { withErrorCatcher } from '../error/with-error-catcher';
 import { Route } from '../routes/settings';
@@ -12,6 +13,8 @@ import { SettingsBackupLeft } from '../settings/backup/settings-backup-left';
 import { SettingsBackupRight } from '../settings/backup/settings-backup-right';
 import { SettingsExternalLeft } from '../settings/external/settings-external-left';
 import { SettingsExternalRight } from '../settings/external/settings-external-right';
+import { SettingsFtpLeft } from '../settings/ftp/settings-ftp-left';
+import { SettingsFtpRight } from '../settings/ftp/settings-ftp-right';
 import { SettingsMainLeft } from '../settings/main/settings-main-left';
 import { SettingsMainRight } from '../settings/main/settings-main-right';
 import { useTranslate } from '../translate/i18n';
@@ -19,15 +22,17 @@ import { UIButton } from '../ui/form/button/ui-button';
 import { UISettingsContent } from '../ui/settings/ui-settings-content';
 import { switchUtil } from '../util/switch-util';
 
-export type SettingsFormData = Omit<SettingsMutableDTO, 'savE_GLOBS' | 'pkM_EXTERNAL_GLOBS'> & {
+export type SettingsFormData = Omit<SettingsMutableDTO, 'savE_GLOBS' | 'pkM_EXTERNAL_GLOBS' | 'ftP_CONSOLES'> & {
   savE_GLOBS: string;
   pkM_EXTERNAL_GLOBS: string;
+  ftP_CONSOLES: NonNullable<SettingsMutableDTO[ 'ftP_CONSOLES' ]>;
 };
 
-const settingsToFormData = (settingsMutable: SettingsMutableDTO) => ({
+const settingsToFormData = (settingsMutable: SettingsMutableDTO): SettingsFormData => ({
   ...settingsMutable,
   savE_GLOBS: settingsMutable.savE_GLOBS.join('\n'),
-  pkM_EXTERNAL_GLOBS: settingsMutable.pkM_EXTERNAL_GLOBS?.join('\n') ?? ''
+  pkM_EXTERNAL_GLOBS: settingsMutable.pkM_EXTERNAL_GLOBS?.join('\n') ?? '',
+  ftP_CONSOLES: settingsMutable.ftP_CONSOLES ?? [],
 });
 
 export const SettingsPage: React.FC = withErrorCatcher('default', () => {
@@ -43,6 +48,7 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
 
   const settingsQuery = useSettingsGet();
   const settingsMutation = useSettingsEdit();
+  const ftpSyncMutation = useFtpSync();
 
   const settings = settingsQuery.data?.data;
   const settingsMutable = settings?.settingsMutable;
@@ -63,9 +69,28 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
       data: {
         ...data,
         savE_GLOBS: data.savE_GLOBS.split('\n').map(value => value.trim()).filter(Boolean),
-        pkM_EXTERNAL_GLOBS: data.pkM_EXTERNAL_GLOBS.split('\n').map(value => value.trim()).filter(Boolean)
+        pkM_EXTERNAL_GLOBS: data.pkM_EXTERNAL_GLOBS.split('\n').map(value => value.trim()).filter(Boolean),
+        ftP_CONSOLES: data.ftP_CONSOLES.map(console => ({
+          ...console,
+          host: console.host.trim(),
+          port: Number.isFinite(console.port) ? console.port : 21,
+          syncIntervalMinutes: Number.isFinite(console.syncIntervalMinutes) ? Math.max(0, console.syncIntervalMinutes) : 0,
+          saves: console.saves.map(save => ({
+            ...save,
+            remoteDirectory: save.remoteDirectory.trim() || '/',
+            remotePattern: save.remotePattern.trim(),
+            zipEntryPattern: save.zipEntryPattern?.trim() || undefined,
+            localDirectory: save.localDirectory.trim(),
+            localFileName: save.localFileName.trim(),
+          })),
+        })),
       },
     });
+
+    // fetch the console saves right away when the FTP setup changed
+    const ftpChanged = JSON.stringify(defaultValue?.ftP_CONSOLES ?? []) !== JSON.stringify(data.ftP_CONSOLES);
+    if (ftpChanged && data.ftP_CONSOLES.length > 0)
+      await ftpSyncMutation.mutateAsync({ params: { force: true } });
 
     const nextSettingsMutable = result.data.settings?.settingsMutable;
     if (nextSettingsMutable)
@@ -80,6 +105,10 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
     "external-pkms": () => ({
       left: <SettingsExternalLeft />,
       right: <SettingsExternalRight />,
+    }),
+    ftp: () => ({
+      left: <SettingsFtpLeft />,
+      right: <SettingsFtpRight />,
     }),
     backups: () => ({
       left: <SettingsBackupLeft />,
@@ -114,7 +143,7 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
                 type='submit'
                 variant='filled'
                 leftSection={<SaveIcon />}
-                loading={settingsMutation.isPending}
+                loading={settingsMutation.isPending || ftpSyncMutation.isPending}
                 disabled={settings?.demoMode || !form.formState.isDirty}
               >
                 {t('action.submit')}

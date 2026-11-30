@@ -10,6 +10,7 @@ using Microsoft.Extensions.Primitives;
 using NSwag;
 using IrisVault.Core.backup.routes;
 using IrisVault.Core.dex.routes;
+using IrisVault.Core.ftp.routes;
 using IrisVault.Core.saveinfos.routes;
 using IrisVault.Core.settings.routes;
 using IrisVault.Core.storage.routes;
@@ -34,6 +35,7 @@ public partial class CoreRouter
         typeof(SettingsController),
         typeof(WarningsController),
         typeof(StaticDataController),
+        typeof(FtpController),
     ];
 
     // "GET", "api/static-data/spritesheet/{sheetName}", MethodInfo, (ParameterInfo, Kind)[], "StaticData", "GetSpritesheetImg"

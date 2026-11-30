@@ -1,0 +1,30 @@
+import React from 'react';
+import { useFtpSync } from '../../data/sdk/ftp/ftp.gen';
+import { useSettingsGet } from '../../data/sdk/settings/settings.gen';
+
+const CHECK_EVERY_MS = 60_000;
+
+/**
+ * While the app is open, asks the backend every minute to fetch the console saves that are due
+ * (each console has its own interval, checked by the backend).
+ * The saves are also fetched by the backend when the app opens.
+ */
+export const useFtpAutoSync = () => {
+    const settingsQuery = useSettingsGet();
+    // no overlap guard needed: the backend runs one synchronization at a time
+    const { mutate } = useFtpSync();
+
+    const hasPeriodicConsole = !!settingsQuery.data?.data.settingsMutable.ftP_CONSOLES
+        ?.some(console => console.enabled && console.syncIntervalMinutes > 0 && console.saves.length > 0);
+
+    React.useEffect(() => {
+        if (!hasPeriodicConsole)
+            return;
+
+        const interval = setInterval(() => {
+            mutate({ params: { force: false } });
+        }, CHECK_EVERY_MS);
+
+        return () => clearInterval(interval);
+    }, [ hasPeriodicConsole, mutate ]);
+};

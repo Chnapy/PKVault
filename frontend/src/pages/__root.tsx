@@ -7,6 +7,7 @@ import { FlatpakMigrateDialog } from '../help/flatpak-migrate-dialog';
 import { HelpDialog } from '../help/help-dialog';
 import { WelcomeDialog } from '../help/welcome-dialog';
 import { useStaticData } from '../hooks/use-static-data';
+import { useFtpAutoSync } from '../settings/ftp/use-ftp-auto-sync';
 import { ActionsPanel } from '../storage/actions/actions-panel';
 import { MoveSelectImplProvider } from '../storage/move/move-select-impl-provider';
 import type { IsItemCompatibleFn } from '../storage/move/validation/rules/validate-common';
@@ -19,6 +20,8 @@ export const RootPage: React.FC = () => {
   const { t } = useTranslate();
 
   const staticData = useStaticData();
+
+  useFtpAutoSync();
 
   const isItemCompatible = React.useCallback<IsItemCompatibleFn>((sourceHeldItem, sourceVersion, targetVersion) => {
     const itemKey = staticData.getItemKey(sourceVersion, sourceHeldItem);

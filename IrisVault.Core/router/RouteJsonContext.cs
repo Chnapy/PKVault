@@ -7,6 +7,7 @@ using PKHeX.Core;
 namespace IrisVault.Core;
 
 [JsonSerializable(typeof(SettingsDTO))]
+[JsonSerializable(typeof(List<FtpSyncStatusDTO>))]
 [JsonSerializable(typeof(DirectoryContent))]
 [JsonSerializable(typeof(WarningsDTO))]
 [JsonSerializable(typeof(List<BankDTO>))]

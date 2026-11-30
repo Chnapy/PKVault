@@ -1,3 +1,4 @@
+using Microsoft.Extensions.DependencyInjection;
 using System.Collections.Concurrent;
 using PKHeX.Core;
 using Serilog;
@@ -152,6 +153,9 @@ public class SavesLoadersService(
         SimpleUpdateLoadersWithSave(Loaders, save, evolves);
 
         Log.Information($"Writed save {save.Id} to {path}");
+
+        // send it back to its console when it comes from FTP
+        sp.GetService<FtpSyncService>()?.OnLocalSaveWritten(path);
     }
 
     public void Clear()
@@ -183,7 +187,9 @@ public class SavesLoadersService(
 
         string[] globs = [
             settings.SavesUploadsPath,
-            ..settings.SettingsMutable.SAVE_GLOBS
+            ..settings.SettingsMutable.SAVE_GLOBS,
+            // saves downloaded from consoles through FTP
+            ..(sp.GetService<FtpSyncService>()?.GetLocalPaths() ?? [])
         ];
         var searchPaths = fileIOService.Matcher.SearchPaths(globs);
 

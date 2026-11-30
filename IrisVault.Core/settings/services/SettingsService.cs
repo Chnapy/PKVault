@@ -152,6 +152,19 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
             scanSaves = true;
         }
 
+        // FTP saves are scanned too: a new local path means a save to load
+        static string GetFtpLocalPathsChecksum(FtpConsoleDTO[]? consoles) => GetArrayChecksum([
+            ..(consoles ?? []).Where(c => c.Enabled).SelectMany(c => c.Saves).Select(s => s.GetLocalPath()),
+        ]);
+
+        var hasFtpLocalPathsChange = GetFtpLocalPathsChecksum(currentSettingsMutable.FTP_CONSOLES)
+            != GetFtpLocalPathsChecksum(updatedSettingsMutable.FTP_CONSOLES);
+
+        if (hasFtpLocalPathsChange)
+        {
+            scanSaves = true;
+        }
+
         return (restartSession, scanSaves);
     }
 

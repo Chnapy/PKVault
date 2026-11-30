@@ -3,6 +3,7 @@ using System.Runtime.InteropServices;
 using Microsoft.Extensions.DependencyInjection;
 using IrisVault.Core.backup.routes;
 using IrisVault.Core.dex.routes;
+using IrisVault.Core.ftp.routes;
 using IrisVault.Core.saveinfos.routes;
 using IrisVault.Core.settings.routes;
 using IrisVault.Core.storage.routes;
@@ -93,6 +94,7 @@ public class Program
         services.AddSingleton<IPkmSharePropertiesService, PkmSharePropertiesService>();
         services.AddSingleton<PkmUpdateService>();
         services.AddSingleton<PkmLegalityService>();
+        services.AddSingleton<FtpSyncService>();
 
         Log.Information($"Setup services - Actions");
         services.AddScoped<DataNormalizeAction>();
@@ -140,6 +142,7 @@ public class Program
         services.AddScoped<SettingsController>();
         services.AddScoped<WarningsController>();
         services.AddScoped<StaticDataController>();
+        services.AddScoped<FtpController>();
 
         Log.Information($"Setup services - Finished");
     }
@@ -161,9 +164,28 @@ public class Program
     public static async Task SetupData(IServiceProvider sp)
     {
         await SetupSampleSaveFile(sp);
+        await SetupFtpSaves(sp);
 
         var sessionService = sp.GetRequiredService<ISessionServiceMinimal>();
         await sessionService.EnsureSessionCreated();
+    }
+
+    // fetch console saves before they are loaded, so the app opens with the latest ones
+    private static async Task SetupFtpSaves(IServiceProvider sp)
+    {
+        try
+        {
+            var ftpSyncService = sp.GetService<FtpSyncService>();
+            if (ftpSyncService == null || ftpSyncService.GetConsoles().Length == 0)
+                return;
+
+            using var _ = Log.Logger.Time($"FTP saves download at startup");
+            await ftpSyncService.DownloadAll(force: true, startup: true);
+        }
+        catch (Exception ex)
+        {
+            Log.Error(ex, "FTP saves download at startup failed");
+        }
     }
 
     private static async Task SetupSampleSaveFile(IServiceProvider sp)
