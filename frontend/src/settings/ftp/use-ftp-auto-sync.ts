@@ -14,8 +14,19 @@ export const useFtpAutoSync = () => {
     // no overlap guard needed: the backend runs one synchronization at a time
     const { mutate } = useFtpSync();
 
-    const hasPeriodicConsole = !!settingsQuery.data?.data.settingsMutable.ftP_CONSOLES
-        ?.some(console => console.enabled && console.syncIntervalMinutes > 0 && console.saves.length > 0);
+    const consoles = settingsQuery.data?.data.settingsMutable.ftP_CONSOLES ?? [];
+    const hasConsole = consoles.some(console => console.enabled && console.saves.length > 0);
+    const hasPeriodicConsole = consoles.some(console => console.enabled && console.syncIntervalMinutes > 0 && console.saves.length > 0);
+
+    // once when the app opens: reloads the saves when the backend startup download finished late
+    const startupSyncDone = React.useRef(false);
+    React.useEffect(() => {
+        if (!hasConsole || startupSyncDone.current)
+            return;
+
+        startupSyncDone.current = true;
+        mutate({ params: { force: false } });
+    }, [ hasConsole, mutate ]);
 
     React.useEffect(() => {
         if (!hasPeriodicConsole)

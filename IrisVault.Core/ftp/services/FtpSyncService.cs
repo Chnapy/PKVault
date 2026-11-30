@@ -26,6 +26,9 @@ public class FtpSyncService(IServiceProvider sp, IFileIOService fileIOService, I
     private readonly ConcurrentDictionary<string, DateTime> lastCheckByConsole = [];
     private readonly ConcurrentDictionary<string, FtpSyncStatusDTO> statusBySave = [];
 
+    // files changed by a download that could not reload the saves itself (startup), applied on next sync call
+    private volatile bool pendingReload;
+
     private ISessionService sessionService => sp.GetRequiredService<ISessionService>();
     private ISavesLoadersService savesLoadersService => sp.GetRequiredService<ISavesLoadersService>();
 
@@ -71,23 +74,54 @@ public class FtpSyncService(IServiceProvider sp, IFileIOService fileIOService, I
 
                 lastCheckByConsole[console.Id] = now;
 
-                var client = new FtpClient(console);
+                if (console.Saves.Length == 0)
+                    continue;
 
-                foreach (var save in console.Saves)
+                // one connection per console, all its saves one after the other
+                FtpClient client;
+                try
                 {
-                    try
-                    {
-                        changed |= await DownloadSave(client, console, save, state, startup);
-                    }
-                    catch (Exception ex)
-                    {
-                        Log.Error(ex, $"FTP download failed, console={console.Name} save={save.Label}");
+                    client = await FtpClient.Connect(console);
+                }
+                catch (Exception ex)
+                {
+                    Log.Error(ex, $"FTP connection failed, console={console.Name}");
+                    foreach (var save in console.Saves)
                         SetStatus(console, save, FtpSyncState.ERROR, null, ex.Message);
+                    continue;
+                }
+
+                await using (client)
+                {
+                    foreach (var save in console.Saves)
+                    {
+                        try
+                        {
+                            changed |= await DownloadSave(client, console, save, state, startup);
+                        }
+                        catch (Exception ex)
+                        {
+                            Log.Error(ex, $"FTP download failed, console={console.Name} save={save.Label}");
+                            SetStatus(console, save, FtpSyncState.ERROR, null, ex.Message);
+
+                            // the failure may leave the connection mid-command, the next save gets a clean one
+                            try
+                            {
+                                await client.Reset();
+                            }
+                            catch (Exception resetEx)
+                            {
+                                Log.Warning(resetEx, $"FTP reconnection failed, console={console.Name}");
+                            }
+                        }
                     }
                 }
             }
 
             await WriteState(state);
+
+            if (changed && startup)
+                pendingReload = true;
 
             return changed;
         }
@@ -160,7 +194,10 @@ public class FtpSyncService(IServiceProvider sp, IFileIOService fileIOService, I
         if (names.Count == 0)
             return null;
 
-        var dated = await Task.WhenAll(names.Select(async name => (Name: name, Date: await client.GetModifiedDate(save.RemoteDirectory, name))));
+        // one after the other: the server handles a single command at a time
+        List<(string Name, DateTime? Date)> dated = [];
+        foreach (var name in names)
+            dated.Add((name, await client.GetModifiedDate(save.RemoteDirectory, name)));
 
         // newest by date, then by name (backup names usually carry the date)
         return dated
@@ -214,8 +251,8 @@ public class FtpSyncService(IServiceProvider sp, IFileIOService fileIOService, I
         await semaphore.WaitAsync();
         try
         {
-            var client = new FtpClient(console);
             var data = await fileIOService.ReadBytes(save.GetLocalPath());
+            await using var client = await FtpClient.Connect(console);
 
             await client.Upload(save.RemoteDirectory, save.LocalFileName, data);
             Log.Information($"FTP uploaded {save.GetLocalPath()} to {console.Name}:{save.RemoteDirectory}/{save.LocalFileName}");
@@ -251,8 +288,9 @@ public class FtpSyncService(IServiceProvider sp, IFileIOService fileIOService, I
 
         var changed = await DownloadAll(force);
 
-        if (changed && sessionService.HasEmptyActionList())
+        if ((changed || pendingReload) && sessionService.HasEmptyActionList())
         {
+            pendingReload = false;
             settingsService.RefreshSettings(flags);
             savesLoadersService.Clear();
             await sessionService.StartNewSession(checkInitialActions: true, flags);

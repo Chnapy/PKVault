@@ -179,8 +179,16 @@ public class Program
             if (ftpSyncService == null || ftpSyncService.GetConsoles().Length == 0)
                 return;
 
-            using var _ = Log.Logger.Time($"FTP saves download at startup");
-            await ftpSyncService.DownloadAll(force: true, startup: true);
+            using var timer = Log.Logger.Time($"FTP saves download at startup");
+
+            // consoles can be slow (few data sockets), the app does not wait forever:
+            // what is not done in time goes on in background and the frontend reloads the saves after
+            var download = ftpSyncService.DownloadAll(force: true, startup: true);
+            if (await Task.WhenAny(download, Task.Delay(TimeSpan.FromSeconds(15))) != download)
+            {
+                Log.Warning("FTP saves download at startup still running, continuing in background");
+                _ = download.ContinueWith(t => Log.Error(t.Exception, "FTP saves download at startup failed"), TaskContinuationOptions.OnlyOnFaulted);
+            }
         }
         catch (Exception ex)
         {
