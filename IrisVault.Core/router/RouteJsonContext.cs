@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 using Microsoft.Extensions.Primitives;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 [JsonSerializable(typeof(SettingsDTO))]
 [JsonSerializable(typeof(DirectoryContent))]

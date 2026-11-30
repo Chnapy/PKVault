@@ -46,7 +46,7 @@ jobs:
 
       - name: Generate desktop sources
         run: |
-          python3 flatpak-dotnet-generator.py --dotnet 10 -f 25.08 --destdir nuget-sources-${{ matrix.platform }} desktop-nuget-sources.json PKVault.Desktop/PKVault.Desktop.csproj -r ${{ matrix.platform }}
+          python3 flatpak-dotnet-generator.py --dotnet 10 -f 25.08 --destdir nuget-sources-${{ matrix.platform }} desktop-nuget-sources.json IrisVault.Desktop/IrisVault.Desktop.csproj -r ${{ matrix.platform }}
 
           cat desktop-nuget-sources.json > json1
 

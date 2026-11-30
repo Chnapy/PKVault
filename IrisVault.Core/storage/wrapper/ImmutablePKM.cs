@@ -1,7 +1,7 @@
 using PKHeX.Core;
 using PKHeX.Core.Searching;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Immutable PKM wrapper, giving control and limit side-effects.

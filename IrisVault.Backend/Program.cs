@@ -4,10 +4,10 @@ using System.Text.Json;
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.ResponseCompression;
 using Microsoft.Extensions.Primitives;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
-namespace PKVault.Backend;
+namespace IrisVault.Backend;
 
 public class Program
 {
@@ -33,7 +33,7 @@ public class Program
             Core.OpenApi.OpenApiGenerator.GenerateOpenApiFile(
                 Path.Combine(
                     Core.Program.InitialCurrentDirectory,
-                    "../PKVault.Core",
+                    "../IrisVault.Core",
                     "swagger.json"
                 ),
                 coreRouter.Routes

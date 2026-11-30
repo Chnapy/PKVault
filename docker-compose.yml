@@ -1,14 +1,14 @@
 services:
-  pkvault:
-    image: ghcr.io/chnapy/pkvault:${TAG:-latest}
+  irisvault:
+    image: ghcr.io/kaoresactra/iris-vault:${TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: pkvault
+    container_name: irisvault
     ports:
       - "3000:3000"
     volumes:
-      - ./pkvault-data:/pkvault
+      - ./irisvault-data:/irisvault
 
-      # you must add in app settings save paths: /pkvault/saves/
-      - ./pkvault-saves:/pkvault/saves
+      # you must add in app settings save paths: /irisvault/saves/
+      - ./irisvault-saves:/irisvault/saves

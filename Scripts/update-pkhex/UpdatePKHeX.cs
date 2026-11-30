@@ -19,8 +19,8 @@ public class UpdatePKHeX
     );
 
     const string releaseListUrl = "https://api.github.com/repos/kwsch/PKHeX/releases";
-    const string pkhexVersionFilepath = "../PKVault.Core/PKHeX.version";
-    const string pkhexOutputPath = "../PKVault.Core";
+    const string pkhexVersionFilepath = "../IrisVault.Core/PKHeX.version";
+    const string pkhexOutputPath = "../IrisVault.Core";
     const string pkhexRepoFolder = "../tmp-pkhex";
 
     /**
@@ -35,7 +35,7 @@ public class UpdatePKHeX
         Log.Information($"Current PKHeX tag: {currentTag}");
 
         using var client = new HttpClient();
-        client.DefaultRequestHeaders.Add("User-Agent", "PKVault");
+        client.DefaultRequestHeaders.Add("User-Agent", "IrisVault");
         using var res = await client.GetAsync(releaseListUrl);
         using var content = res.Content;
         if ((int)res.StatusCode >= 400)
@@ -103,7 +103,7 @@ public class UpdatePKHeX
         Log.Information("Fetching PKHeX compressed source");
 
         using var client = new HttpClient();
-        client.DefaultRequestHeaders.Add("User-Agent", "PKVault");
+        client.DefaultRequestHeaders.Add("User-Agent", "IrisVault");
         using var res = await client.GetAsync(releaseZipUrl);
         using var content = res.Content;
         if ((int)res.StatusCode >= 400)

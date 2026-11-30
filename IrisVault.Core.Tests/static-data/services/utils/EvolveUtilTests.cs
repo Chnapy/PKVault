@@ -1,5 +1,5 @@
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 
 /**
  * GetBaseSpecies is already covered indirectly by ImmutablePKMTests.

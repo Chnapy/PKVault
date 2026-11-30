@@ -2,7 +2,7 @@
 
 ### DB migration
 
-Since PKVault.Desktop is using PublishTrimmed property, reflection is disabled all over the project.
+Since IrisVault.Desktop is using PublishTrimmed property, reflection is disabled all over the project.
 Because of this constraint, EF Core generated migrations cannot work by themselves.
 
 To avoid this issue migration should be generated using a script.

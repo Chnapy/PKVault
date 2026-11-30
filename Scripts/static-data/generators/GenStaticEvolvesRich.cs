@@ -1,5 +1,5 @@
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 using PokeApi.Models;
 
 public class GenStaticEvolvesRich(

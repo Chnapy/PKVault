@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public partial class SlugifyTransformer
 {

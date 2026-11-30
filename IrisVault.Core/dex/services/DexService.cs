@@ -1,10 +1,10 @@
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
- * Gives Pokedex data for PKVault and saves.
+ * Gives Pokedex data for Iris Vault and saves.
  */
 public class DexService(
     IServiceProvider sp,

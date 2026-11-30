@@ -4,7 +4,7 @@ import { useTranslate } from '../../../../translate/i18n';
 import { UIPokedexIcons } from '../../../pokedex/icons/ui-pokedex-icons';
 import { UIGameExpandedWrapper, type UIGameExpandedWrapperProps } from './ui-game-expanded-wrapper';
 
-export type UIGamePkvaultExpandedProps = Pick<UIGameExpandedWrapperProps, 'selected' | 'onSelect' | 'label' | 'imgSrc' | 'path'>
+export type UIGameIrisVaultExpandedProps = Pick<UIGameExpandedWrapperProps, 'selected' | 'onSelect' | 'label' | 'imgSrc' | 'path'>
     & {
         caughtCount: number;
         ownedCount: number;
@@ -15,7 +15,7 @@ const renderCount = (icon: React.ReactNode, count: number) => <Group component='
     {icon} <span>{count}</span>
 </Group>;
 
-export const UIGamePkvaultExpanded: React.FC<UIGamePkvaultExpandedProps> = ({
+export const UIGameIrisVaultExpanded: React.FC<UIGameIrisVaultExpandedProps> = ({
     caughtCount, ownedCount, shinyCount,
     ...rest
 }) => {
@@ -23,7 +23,7 @@ export const UIGamePkvaultExpanded: React.FC<UIGamePkvaultExpandedProps> = ({
 
     return <UIGameExpandedWrapper
         {...rest}
-        secondaryLine={t('pkvault.description')}
+        secondaryLine={t('irisvault.description')}
         tertiaryLine={<>
             {caughtCount !== undefined && renderCount(<UIPokedexIcons.Caught size='sm' />, caughtCount)}
             {ownedCount !== undefined && renderCount(<UIPokedexIcons.Owned size='sm' />, ownedCount)}

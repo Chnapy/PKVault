@@ -1,7 +1,7 @@
 ﻿using ObjCRuntime;
 using UIKit;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class Program
 {

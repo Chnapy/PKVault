@@ -3,11 +3,11 @@ import { usePkmVariantIndex } from '../../../data/hooks/use-pkm-variant-index';
 import { useDexGetAll } from '../../../data/sdk/dex/dex.gen';
 import { useSettingsGet } from '../../../data/sdk/settings/settings.gen';
 import { type UIGameExpandedProps } from '../../../ui/storage/storage-panel/game-list/ui-game-expanded';
-import { UIGamePkvaultExpanded } from '../../../ui/storage/storage-panel/game-list/ui-game-pkvault-expanded';
+import { UIGameIrisVaultExpanded } from '../../../ui/storage/storage-panel/game-list/ui-game-iris-vault-expanded';
 
-export type GamePkvaultExpandedProps = Pick<UIGameExpandedProps, 'label' | 'imgSrc' | 'selected' | 'onSelect'>;
+export type GameIrisVaultExpandedProps = Pick<UIGameExpandedProps, 'label' | 'imgSrc' | 'selected' | 'onSelect'>;
 
-export const GamePkvaultExpanded: React.FC<GamePkvaultExpandedProps> = ({ label, imgSrc, onSelect, selected }) => {
+export const GameIrisVaultExpanded: React.FC<GameIrisVaultExpandedProps> = ({ label, imgSrc, onSelect, selected }) => {
     const settingsQuery = useSettingsGet();
 
     const ownedCountQuery = usePkmVariantIndex(
@@ -35,7 +35,7 @@ export const GamePkvaultExpanded: React.FC<GamePkvaultExpandedProps> = ({ label,
     if (!settingsQuery.data)
         return null;
 
-    return <UIGamePkvaultExpanded
+    return <UIGameIrisVaultExpanded
         label={label}
         imgSrc={imgSrc}
         selected={selected}

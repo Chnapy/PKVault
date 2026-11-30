@@ -3,7 +3,7 @@ using PKHeX.Core;
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     /// <inheritdoc />
     public partial class UpdateToPKHeX260306 : Migration

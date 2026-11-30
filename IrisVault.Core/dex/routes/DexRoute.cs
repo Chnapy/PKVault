@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core.dex.routes;
+namespace IrisVault.Core.dex.routes;
 
 [Route("api/[controller]")]
 public class DexController(DexService dexService, DexDataService dexDataService)

@@ -80,7 +80,7 @@ export const Primary: Story = {
                     // loading
                     dataDirectoryPaths={[ './foo', './bar' ]}
                     dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                    pkvaultPath=''
+                    irisVaultPath=''
                     uploadPath=''
                     setDropdownOpened={console.log}
                 >
@@ -92,7 +92,7 @@ export const Primary: Story = {
                             props.onClick?.(e);
                             otherProps.onClick?.(e);
                         }}
-                        pkvaultPath=''
+                        irisVaultPath=''
                         uploadPath=''
                     />}
                 </UIFileExplorerPopover>}
@@ -113,7 +113,7 @@ export const Primary: Story = {
                     // loading
                     dataDirectoryPaths={[ './foo', './bar' ]}
                     dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                    pkvaultPath=''
+                    irisVaultPath=''
                     uploadPath=''
                     setDropdownOpened={console.log}
                 >
@@ -125,7 +125,7 @@ export const Primary: Story = {
                             props.onClick?.(e);
                             otherProps.onClick?.(e);
                         }}
-                        pkvaultPath=''
+                        irisVaultPath=''
                         uploadPath=''
                     />}
                 </UIFileExplorerPopover>}
@@ -146,7 +146,7 @@ export const Primary: Story = {
                     // loading
                     dataDirectoryPaths={[ './foo', './bar' ]}
                     dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                    pkvaultPath=''
+                    irisVaultPath=''
                     uploadPath=''
                     setDropdownOpened={console.log}
                 >
@@ -158,7 +158,7 @@ export const Primary: Story = {
                             props.onClick?.(e);
                             otherProps.onClick?.(e);
                         }}
-                        pkvaultPath=''
+                        irisVaultPath=''
                         uploadPath=''
                     />}
                 </UIFileExplorerPopover>}

@@ -1,6 +1,6 @@
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record DirectoryContent(
     string SourcePath,

@@ -2,7 +2,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Warnings checks in current session data.

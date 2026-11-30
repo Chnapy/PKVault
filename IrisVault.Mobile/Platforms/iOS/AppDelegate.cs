@@ -1,6 +1,6 @@
 ﻿using Foundation;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 [Register("AppDelegate")]
 public class AppDelegate : MauiUIApplicationDelegate

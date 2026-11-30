@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Gives static-data, including pokeapi data and spritesheets.

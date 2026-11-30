@@ -1,12 +1,12 @@
-# PKVault.Core
+# IrisVault.Core
 
 All the logic & data manipulation (including save) is done here. It's also where PKHeX & PokeApi data are used.
 
-Dependencies & versions can be found in [PKVault.Core.csproj](./PKVault.Core.csproj).
+Dependencies & versions can be found in [IrisVault.Core.csproj](./IrisVault.Core.csproj).
 
 ## Technical foundations
 
-PKVault is based on .NET 10, and is using C# 14.
+Iris Vault is based on .NET 10, and is using C# 14.
 
 Database is using EF Core with SQLite.
 

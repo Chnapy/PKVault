@@ -2,7 +2,7 @@
 
 Flatpak published as:
 
-- Bundle pkvault.flatpak (`build-flatpak.sh`)
+- Bundle irisvault.flatpak (`build-flatpak.sh`)
 - App in [Flathub store](https://flathub.org)
 
 ## Flathub
@@ -18,7 +18,7 @@ Generate `desktop-nuget-sources.json`:
 ```sh
 curl https://raw.githubusercontent.com/flatpak/flatpak-builder-tools/refs/heads/master/dotnet/flatpak-dotnet-generator.py -o flatpak-dotnet-generator.py
 
-python3 flatpak-dotnet-generator.py --dotnet 10 -f 25.08 desktop-nuget-sources.json PKVault.Desktop/PKVault.Desktop.csproj
+python3 flatpak-dotnet-generator.py --dotnet 10 -f 25.08 desktop-nuget-sources.json IrisVault.Desktop/IrisVault.Desktop.csproj
 ```
 
 Generate `frontend-npm-sources.json`:
@@ -36,13 +36,13 @@ Tools from https://github.com/flatpak/flatpak-builder-tools.
 Build flatpak from manifest:
 
 ```sh
-flatpak run --command=flathub-build org.flatpak.Builder --install ./io.github.chnapy.pkvault.yml
+flatpak run --command=flathub-build org.flatpak.Builder --install ./io.github.kaoresactra.irisvault.yml
 ```
 
 Run linter:
 
 ```sh
-flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest ./io.github.chnapy.pkvault.yml
+flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest ./io.github.kaoresactra.irisvault.yml
 
 flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo ./repo
 ```

@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record LegacyBankEntity(
     string Id,

@@ -2,7 +2,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 [JsonSerializable(typeof(SettingsMutableDTO))]
 [JsonSourceGenerationOptions(

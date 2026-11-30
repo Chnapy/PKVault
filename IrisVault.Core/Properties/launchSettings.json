@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "PKVault.Core": {
+    "IrisVault.Core": {
       "commandName": "Project"
     }
   }

@@ -1,5 +1,5 @@
 
-namespace PKVault.Core.storage.routes;
+namespace IrisVault.Core.storage.routes;
 
 [Route("api/[controller]")]
 public class StaticDataController(StaticDataService staticDataService)

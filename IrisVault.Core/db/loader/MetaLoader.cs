@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface IMetaLoader
 {

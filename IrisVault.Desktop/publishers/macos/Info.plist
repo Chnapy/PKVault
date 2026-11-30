@@ -7,7 +7,7 @@
 	<key>CFBundleDisplayName</key>
 	<string>Iris Vault</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.chnapy.pkvault</string>
+	<string>com.kaoresactra.irisvault</string>
 	<key>CFBundleVersion</key>
 	<string>(VERSION)</string>
 	<key>CFBundleShortVersionString</key>
@@ -15,9 +15,9 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleExecutable</key>
-	<string>pkvault</string>
+	<string>irisvault</string>
 	<key>CFBundleIconFile</key>
-	<string>pkvault.icns</string>
+	<string>irisvault.icns</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>NSHighResolutionCapable</key>

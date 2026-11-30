@@ -1,4 +1,4 @@
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 [AttributeUsage(AttributeTargets.Class, AllowMultiple = false)]
 public class RouteAttribute(string template) : Attribute

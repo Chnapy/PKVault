@@ -14,7 +14,7 @@ export type UIFileExplorerPopoverProps = {
     loading?: boolean;
     dataDirectoryPaths: string[];
     dataFilePaths: string[];
-    pkvaultPath: string;
+    irisVaultPath: string;
     uploadPath: string;
     reloadData: () => unknown;
     setDropdownOpened: (opened: boolean) => void;
@@ -22,7 +22,7 @@ export type UIFileExplorerPopoverProps = {
 };
 
 export const UIFileExplorerPopover: React.FC<UIFileExplorerPopoverProps> = ({
-    name, value, onChange, loading, dataDirectoryPaths, dataFilePaths, pkvaultPath, uploadPath, reloadData, setDropdownOpened, children
+    name, value, onChange, loading, dataDirectoryPaths, dataFilePaths, irisVaultPath, uploadPath, reloadData, setDropdownOpened, children
 }) => {
     const { t } = useTranslate();
 
@@ -136,20 +136,20 @@ export const UIFileExplorerPopover: React.FC<UIFileExplorerPopoverProps> = ({
                         value={directoryPath}
                         label={directoryName}
                         active={directoryPath === value}
-                        pkvaultPath={pkvaultPath}
+                        irisVaultPath={irisVaultPath}
                         uploadPath={uploadPath}
                         py={0.5}
                         style={{ flexGrow: 1 }}
                     />
 
                     <UIButton
-                        name={`${name}-pkvault`}
+                        name={`${name}-irisvault`}
                         controlLabel={t('action.select')}
                         onClick={() => {
                             onChange('./');
                             setSearch('');
                         }}
-                        disabled={PathUtil.combine(pkvaultPath, value) === pkvaultPath}
+                        disabled={PathUtil.combine(irisVaultPath, value) === irisVaultPath}
                         size='compact-sm'
                         leftSection={<img src='/logo.svg' height={16} />}
                         ml='auto'
@@ -184,7 +184,7 @@ export const UIFileExplorerPopover: React.FC<UIFileExplorerPopoverProps> = ({
                                     value={v}
                                     label={label}
                                     active={v === value}
-                                    pkvaultPath={pkvaultPath}
+                                    irisVaultPath={irisVaultPath}
                                     uploadPath={uploadPath}
                                 />
                             ))}
@@ -210,11 +210,11 @@ export const UIFileExplorerPopover: React.FC<UIFileExplorerPopoverProps> = ({
 type OptionProps = Combobox.Option.Props & {
     label: string;
     active?: boolean;
-    pkvaultPath: string;
+    irisVaultPath: string;
     uploadPath: string;
 };
 
-const Option: React.FC<OptionProps> = ({ active = false, value, label, pkvaultPath, uploadPath, ...rest }) => {
+const Option: React.FC<OptionProps> = ({ active = false, value, label, irisVaultPath, uploadPath, ...rest }) => {
     return <Combobox.Option
         {...rest}
         value={value}
@@ -228,7 +228,7 @@ const Option: React.FC<OptionProps> = ({ active = false, value, label, pkvaultPa
         }
     >
         <Group>
-            {getPathIcon(value as string, active, pkvaultPath, uploadPath)}
+            {getPathIcon(value as string, active, irisVaultPath, uploadPath)}
 
             {label}
         </Group>

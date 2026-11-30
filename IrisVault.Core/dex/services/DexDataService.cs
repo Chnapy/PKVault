@@ -3,7 +3,7 @@ using System.Buffers;
 using System.Text.Json;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class DexDataService(StaticDataService staticDataService, ISettingsService settingsService)
 {

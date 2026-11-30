@@ -17,7 +17,7 @@ public partial class GenerateMigration
         {
             FileName = "dotnet",
             Arguments = $"ef migrations add {filename} --json",
-            WorkingDirectory = "../PKVault.Core",
+            WorkingDirectory = "../IrisVault.Core",
             RedirectStandardError = true,
             RedirectStandardOutput = true,
         };

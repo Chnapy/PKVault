@@ -59,7 +59,7 @@ export const getGameInfos = (version: GameVersion | null, isEnabled: boolean = t
     };
   }
 
-  // pkvault
+  // irisvault
   if (!version) {
     return {
       img: '/logo.svg',

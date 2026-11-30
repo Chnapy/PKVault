@@ -3,7 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * SaveFile wrapper for control & conveniance.

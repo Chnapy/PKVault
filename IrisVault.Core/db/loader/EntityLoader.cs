@@ -1,7 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using Microsoft.EntityFrameworkCore;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public abstract class EntityLoader<
     DTO,

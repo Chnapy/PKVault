@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <RootNamespace>PKVault.Core.Tests</RootNamespace>
+    <RootNamespace>IrisVault.Core.Tests</RootNamespace>
 
     <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
   </PropertyGroup>
@@ -26,11 +26,11 @@
     <PackageReference Include="System.IO.Abstractions.TestingHelpers" Version="22.1.0" />
     <PackageReference Include="xunit.v3.mtp-v2" Version="3.2.2" />
 
-    <Reference Include="../PKVault.Core/PKHeX.Core.dll" />
+    <Reference Include="../IrisVault.Core/PKHeX.Core.dll" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
+    <ProjectReference Include="..\IrisVault.Core\IrisVault.Core.csproj" />
   </ItemGroup>
 
 </Project>

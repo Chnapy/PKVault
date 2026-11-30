@@ -10,8 +10,8 @@
     <PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" NoWarn="NU1902,NU1903" />
     <PackageReference Include="DiffPlex" Version="1.9.0" />
 
-    <ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
-    <Reference Include="../PKVault.Core/PKHeX.Core.dll" />
+    <ProjectReference Include="..\IrisVault.Core\IrisVault.Core.csproj" />
+    <Reference Include="../IrisVault.Core/PKHeX.Core.dll" />
 
     <Content Include="generate-convert-view/frontend/*.html" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
   </ItemGroup>

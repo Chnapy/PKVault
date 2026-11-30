@@ -2,7 +2,7 @@
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Pass (copy) properties from a PKM to another one.

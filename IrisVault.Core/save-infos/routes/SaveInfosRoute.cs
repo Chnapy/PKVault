@@ -1,7 +1,7 @@
 using System.Net.Mime;
 using HttpMultipartParser;
 
-namespace PKVault.Core.saveinfos.routes;
+namespace IrisVault.Core.saveinfos.routes;
 
 [Route("api/[controller]")]
 public class SaveInfosController(

@@ -4,7 +4,7 @@ using System.Text;
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record ConvertContext(
     PKM SourcePkm,

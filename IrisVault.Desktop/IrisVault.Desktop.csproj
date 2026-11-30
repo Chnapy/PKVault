@@ -26,13 +26,13 @@
       osx-arm64
     </RuntimeIdentifiers>
 
-    <AssemblyName>PKVault</AssemblyName>
-    <ApplicationTitle>PKVault</ApplicationTitle>
-    <ApplicationId>io.github.chnapy.pkvault</ApplicationId>
+    <AssemblyName>IrisVault</AssemblyName>
+    <ApplicationTitle>Iris Vault</ApplicationTitle>
+    <ApplicationId>io.github.kaoresactra.irisvault</ApplicationId>
     <ApplicationIcon>Resources/wwwroot/icon.ico</ApplicationIcon>
-    <Product>PKVault</Product>
-    <Description>PKVault is a Pokemon storage and save manipulation tool based on PKHeX.</Description>
-    <AssemblyDescription>PKVault is a Pokemon storage and save manipulation tool based on PKHeX.</AssemblyDescription>
+    <Product>Iris Vault</Product>
+    <Description>Iris Vault is a Pokemon storage and save manipulation tool based on PKHeX.</Description>
+    <AssemblyDescription>Iris Vault is a Pokemon storage and save manipulation tool based on PKHeX.</AssemblyDescription>
   </PropertyGroup>
 
   <PropertyGroup>
@@ -53,6 +53,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
+    <ProjectReference Include="..\IrisVault.Core\IrisVault.Core.csproj" />
   </ItemGroup>
 </Project>

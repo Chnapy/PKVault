@@ -37,7 +37,7 @@ export const usePokedexDetailsSelect = () => {
     const gameSaves: GameSave[] = speciesValues
         .filter((spec) => spec.forms.some(form => form.isSeen))
         .map((spec) => spec.saveId === 0
-            // pkvault storage
+            // irisvault storage
             ? {
                 id: 0,
                 context: EntityContext.Gen9a,

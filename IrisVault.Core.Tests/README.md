@@ -1,8 +1,8 @@
-# PKVault.Core.Tests
+# IrisVault.Core.Tests
 
-All PKVault.Core tests.
+All IrisVault.Core tests.
 
-Dependencies & versions can be found in [PKVault.Core.Tests.csproj](./PKVault.Core.Tests.csproj).
+Dependencies & versions can be found in [IrisVault.Core.Tests.csproj](./IrisVault.Core.Tests.csproj).
 
 ## Test
 

@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Moq;
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class BoxLoaderTests : IAsyncDisposable
 {

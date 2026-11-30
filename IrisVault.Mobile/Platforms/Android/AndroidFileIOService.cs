@@ -5,10 +5,10 @@ using System.Text.Json.Serialization.Metadata;
 using Android.Content;
 using Android.Provider;
 using Microsoft.Extensions.FileSystemGlobbing;
-using PKVault.Core;
+using IrisVault.Core;
 using Uri = Android.Net.Uri;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class AndroidFileIOService : IFileIOService
 {

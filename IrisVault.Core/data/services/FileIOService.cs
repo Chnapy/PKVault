@@ -7,7 +7,7 @@ using System.Collections.ObjectModel;
 using System.IO.Abstractions;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface IFileIOService
 {

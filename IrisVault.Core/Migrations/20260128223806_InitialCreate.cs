@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration

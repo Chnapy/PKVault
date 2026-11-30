@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record MainDeleteBoxActionInput(string boxId);
 

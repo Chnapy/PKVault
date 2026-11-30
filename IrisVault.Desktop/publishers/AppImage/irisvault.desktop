@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=PKVault
-Exec=pkvault
-Icon=pkvault
+Name=Iris Vault
+Exec=irisvault
+Icon=irisvault
 Categories=Utility;

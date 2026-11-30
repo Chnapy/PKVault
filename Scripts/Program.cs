@@ -1,5 +1,5 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
 FileIOService.IsScriptsContext = true;
@@ -12,10 +12,10 @@ Directory.SetCurrentDirectory(Path.Combine(
     "../../.."
 ));
 
-PKVault.Core.Program.Initialize();
+IrisVault.Core.Program.Initialize();
 
 var services = new ServiceCollection();
-PKVault.Core.Program.ConfigureServices(services);
+IrisVault.Core.Program.ConfigureServices(services);
 services.AddSingleton<PokeApiService>();
 services.AddSingleton<GenStaticDataService>();
 
@@ -57,4 +57,4 @@ else
     throw new ArgumentException($"No command in args: {string.Join(' ', args)}");
 }
 
-PKVault.Core.Program.Dispose();
+IrisVault.Core.Program.Dispose();

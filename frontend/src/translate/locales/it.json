@@ -184,7 +184,7 @@
   "notifications.warnings.pkm-variant": "Il Pokémon {{speciesName}} nel box {{boxId}} slot {{boxSlot}} non è stato trovato nel salvataggio collegato.",
   "notifications.warnings.save-changed": "Attenzione, il file di salvataggio {{saveName}} è stato aggiornato da un altro programma.\nSalvare le tue modifiche potrebbe cancellare queste modifiche esterne.\nFile: {{path}}",
   "notifications.warnings.update": "Nuovo aggiornamento di Iris Vault {{variant}}",
-  "pkvault.description": "Deposito centralizzato",
+  "irisvault.description": "Deposito centralizzato",
   "save.controls-label": "Cambia gioco",
   "save.controls-label-details": "Vedi tutti i giochi",
   "save.edit.duplicate.default": "Usa il file con il tempo di gioco maggiore",

@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     [DbContext(typeof(SessionDbContext))]
     [Migration("20260206121645_RemoveCascadeDelete")]

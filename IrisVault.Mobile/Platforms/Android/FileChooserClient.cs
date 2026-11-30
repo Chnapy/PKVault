@@ -1,7 +1,7 @@
 using Android.Content;
 using Android.Webkit;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class FileChooserClient : WebChromeClient
 {

@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class LegacyBoxLoader : LegacyEntityLoader<LegacyBoxEntity>
 {

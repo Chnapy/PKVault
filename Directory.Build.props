@@ -13,7 +13,7 @@
     <Copyright>Richard Haddad</Copyright>
     <SourceRevisionId>$([System.DateTime]::UtcNow.ToString("yyMMddHHmmss"))</SourceRevisionId>
     <RepositoryType>git</RepositoryType>
-    <RepositoryUrl>https://github.com/Chnapy/PKVault</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/Chnapy/PKVault</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/KaoreSactra/Iris-Vault</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/KaoreSactra/Iris-Vault</PackageProjectUrl>
   </PropertyGroup>
 </Project>

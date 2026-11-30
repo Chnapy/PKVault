@@ -1,5 +1,5 @@
 using System.IO.Abstractions.TestingHelpers;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class MatcherUtilTests
 {
@@ -30,7 +30,7 @@ public class MatcherUtilTests
 
         Assert.Single(
             // [
-            //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
+            //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
 
             // ],
             mockFileSystem.AllFiles
@@ -43,13 +43,13 @@ public class MatcherUtilTests
         //     //     "C:\\Users",
         //     //     "C:\\Users\\chnapy",
         //     //     "C:\\Users\\chnapy\\Projects",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin\\Debug",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin\\Debug\\net10.0",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin\\Debug",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin\\Debug\\net10.0",
         //     //     "C:\\temp",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
         //     // ],
         //     11,
         //     mockFileSystem.AllPaths.Count()
@@ -59,7 +59,7 @@ public class MatcherUtilTests
         // Assert.Equal(
         //     // [
         //     //     "C:\\temp",
-        //     //     "C:\\Users\\chnapy\\Projects\\pkvault\\PKVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
+        //     //     "C:\\Users\\chnapy\\Projects\\irisvault\\IrisVault.Core.Tests\\bin\\Debug\\net10.0\\foobar",
         //     // ],
         //     2,
         //     mockFileSystem.AllNodes.Count()

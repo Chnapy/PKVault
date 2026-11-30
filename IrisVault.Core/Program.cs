@@ -1,15 +1,15 @@
 ﻿using System.IO.Abstractions;
 using System.Runtime.InteropServices;
 using Microsoft.Extensions.DependencyInjection;
-using PKVault.Core.backup.routes;
-using PKVault.Core.dex.routes;
-using PKVault.Core.saveinfos.routes;
-using PKVault.Core.settings.routes;
-using PKVault.Core.storage.routes;
-using PKVault.Core.warnings.routes;
+using IrisVault.Core.backup.routes;
+using IrisVault.Core.dex.routes;
+using IrisVault.Core.saveinfos.routes;
+using IrisVault.Core.settings.routes;
+using IrisVault.Core.storage.routes;
+using IrisVault.Core.warnings.routes;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class Program
 {

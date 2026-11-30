@@ -1,4 +1,4 @@
-# PKVault.Core - Architecture
+# IrisVault.Core - Architecture
 
 ```mermaid
 

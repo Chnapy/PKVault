@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record MovePkmActionInput(string[] pkmIds, uint? sourceSaveId,
     uint? targetSaveId, string targetBoxId, int[] targetBoxSlots,

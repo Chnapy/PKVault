@@ -1,56 +1,56 @@
 
-# PKVault.Core
+# IrisVault.Core
 
 core-build:
-	dotnet build PKVault.Core
+	dotnet build IrisVault.Core
 
 core-test:
-	dotnet run --project PKVault.Core.Tests
+	dotnet run --project IrisVault.Core.Tests
 
 core-test-file:
-	dotnet run --project PKVault.Core.Tests -class $(NAME)
+	dotnet run --project IrisVault.Core.Tests -class $(NAME)
 
-# PKVault.Backend
+# IrisVault.Backend
 
 backend-build:
-	dotnet build PKVault.Backend
+	dotnet build IrisVault.Backend
 
 backend-run:
-	dotnet run --project PKVault.Backend
+	dotnet run --project IrisVault.Backend
 
 backend-publish:
-	dotnet publish PKVault.Backend
+	dotnet publish IrisVault.Backend
 
-# PKVault.Desktop
+# IrisVault.Desktop
 
 desktop-build:
-	dotnet build PKVault.Desktop
+	dotnet build IrisVault.Desktop
 
 desktop-run:
-	dotnet run --project PKVault.Desktop
+	dotnet run --project IrisVault.Desktop
 
 desktop-publish:
-	dotnet publish PKVault.Desktop
+	dotnet publish IrisVault.Desktop
 
-# PKVault.Mobile
+# IrisVault.Mobile
 
 mobile-build:
-	dotnet build PKVault.Mobile
+	dotnet build IrisVault.Mobile
 
 mobile-run:
-	dotnet run --project PKVault.Mobile
+	dotnet run --project IrisVault.Mobile
 
 mobile-publish:
-	dotnet publish PKVault.Mobile
+	dotnet publish IrisVault.Mobile
 
-# PKVault.Desktop & PKVault.Mobile
+# IrisVault.Desktop & IrisVault.Mobile
 
 apps-prepare:
 	npm run --prefix frontend build && \
-	rm -rf PKVault.Desktop/Resources/wwwroot && \
-	cp -r frontend/dist PKVault.Desktop/Resources/wwwroot && \
-	rm -rf PKVault.Mobile/Resources/Raw/wwwroot && \
-	cp -r frontend/dist PKVault.Mobile/Resources/Raw/wwwroot
+	rm -rf IrisVault.Desktop/Resources/wwwroot && \
+	cp -r frontend/dist IrisVault.Desktop/Resources/wwwroot && \
+	rm -rf IrisVault.Mobile/Resources/Raw/wwwroot && \
+	cp -r frontend/dist IrisVault.Mobile/Resources/Raw/wwwroot
 
 # frontend
 

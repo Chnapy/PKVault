@@ -1,5 +1,5 @@
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public interface IDirectoryPicker
 {

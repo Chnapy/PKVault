@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record MainUpdateBankActionInput(string bankId, string bankName, bool isDefault, int order, BankEntity.BankView view);
 

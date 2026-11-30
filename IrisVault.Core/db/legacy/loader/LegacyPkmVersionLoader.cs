@@ -1,6 +1,6 @@
 using System.Collections.Immutable;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class LegacyPkmVersionLoader : LegacyEntityLoader<LegacyPkmVersionEntity>
 {

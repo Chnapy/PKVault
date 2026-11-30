@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record DeletePkmVariantActionInput(string[] pkmVariantIds, bool deleteAllRelatedVariants);
 

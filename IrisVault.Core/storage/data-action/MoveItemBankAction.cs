@@ -1,4 +1,4 @@
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record MoveItemBankActionInput(
     uint? sourceSaveId,

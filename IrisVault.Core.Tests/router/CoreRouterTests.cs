@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
-using PKVault.Core;
-using PKVault.Core.OpenApi;
+using IrisVault.Core;
+using IrisVault.Core.OpenApi;
 
 public class CoreRouterTests
 {

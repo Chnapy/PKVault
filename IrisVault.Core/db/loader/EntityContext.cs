@@ -1,7 +1,7 @@
 
 using System.Text.Json.Serialization;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 [JsonSerializable(typeof(Dictionary<string, BankEntity>))]
 [JsonSerializable(typeof(Dictionary<string, BoxEntity>))]

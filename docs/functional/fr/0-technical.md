@@ -17,12 +17,12 @@ Il est d'ailleurs recommandé de placer l'executable Iris Vault.exe dans un doss
 
 Sur Linux, le dossier utilisé est l'un d'eux:
 
-- `/home/$USER/Documents/pkvault`
-- `/home/$USER/.var/app/io.github.chnapy.pkvault/data` - pour le fichier flatpak
+- `/home/$USER/Documents/irisvault`
+- `/home/$USER/.var/app/io.github.kaoresactra.irisvault/data` - pour le fichier flatpak
 
 Vous trouverez les fichiers suivant:
 
-- `config/pkvault.json` - Le fichier de configuration de Iris Vault
+- `config/irisvault.json` - Le fichier de configuration de Iris Vault
 - `storage/` - Dossier pour les fichiers PK des pokémons stockés (exemple: `storage/3/0132 - DITTO - xxxxx.pk3`)
 - `db/` - Dossier pour les données Iris Vault
 - `backup/` - Dossier pour les backups (format `.zip` standard)

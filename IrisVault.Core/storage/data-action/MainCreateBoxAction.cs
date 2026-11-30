@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record MainCreateBoxActionInput(
     string bankId, int? slotCount,

@@ -1,6 +1,6 @@
 using AndroidX.Activity;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class BackPressedCallback : OnBackPressedCallback
 {

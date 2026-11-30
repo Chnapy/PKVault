@@ -1,5 +1,5 @@
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class ImmutablePKMTests : IAsyncLifetime
 {

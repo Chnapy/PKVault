@@ -6,14 +6,14 @@ import { getPathIcon } from './util/get-path-icon';
 
 export type UIPathButtonProps = {
     value: string;
-    pkvaultPath: string;
+    irisVaultPath: string;
     uploadPath: string;
 }
     & Pick<WithControlsIconsProps, 'icons'>
     & Omit<React.ComponentProps<typeof Button<'button'>>, 'value'>;
 
-export const UIPathButton: React.FC<UIPathButtonProps> = ({ value, pkvaultPath, uploadPath, icons, ...btnProps }) => {
-    const icon = getPathIcon(value, false, pkvaultPath, uploadPath);
+export const UIPathButton: React.FC<UIPathButtonProps> = ({ value, irisVaultPath, uploadPath, icons, ...btnProps }) => {
+    const icon = getPathIcon(value, false, irisVaultPath, uploadPath);
 
     return <WithControlsIcons placement='out' icons={icons} style={{
         flexGrow: 1,

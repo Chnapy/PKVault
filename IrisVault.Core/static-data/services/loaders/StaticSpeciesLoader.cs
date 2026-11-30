@@ -1,4 +1,4 @@
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class StaticSpeciesData : Dictionary<ushort, StaticSpecies>;
 

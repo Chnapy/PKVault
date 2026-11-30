@@ -16,7 +16,7 @@ export const FileExplorerPopover: React.FC<FileExplorerPopoverProps> = ({ name, 
     const settingsQuery = useSettingsGet();
     const settings = settingsQuery.data?.data;
 
-    const pkvaultPath = settings && PathUtil.asDirectory(settings.appDirectory);
+    const irisVaultPath = settings && PathUtil.asDirectory(settings.appDirectory);
     const uploadPath = settings && PathUtil.asDirectory(settings.savesUploadsPath);
 
     const directoryPath = PathUtil.getValueDirectoryPath(value);
@@ -33,7 +33,7 @@ export const FileExplorerPopover: React.FC<FileExplorerPopoverProps> = ({ name, 
         loading={loading}
         dataDirectoryPaths={data?.directoryPaths ?? []}
         dataFilePaths={data?.filePaths ?? []}
-        pkvaultPath={pkvaultPath ?? ''}
+        irisVaultPath={irisVaultPath ?? ''}
         uploadPath={uploadPath ?? ''}
         reloadData={directoryLsQuery.refetch}
         setDropdownOpened={setDropdownOpened}
@@ -46,7 +46,7 @@ export const FileExplorerPopover: React.FC<FileExplorerPopoverProps> = ({ name, 
                 props.onClick?.(e);
                 btnProps.onClick?.(e);
             }}
-            pkvaultPath={pkvaultPath ?? ''}
+            irisVaultPath={irisVaultPath ?? ''}
             uploadPath={uploadPath ?? ''}
             style={{
                 ...props.style,

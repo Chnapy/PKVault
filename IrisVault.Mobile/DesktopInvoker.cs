@@ -2,10 +2,10 @@ using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Text.Json;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class DesktopInvoker(IServiceProvider ServiceProvider, Task SetupTask) : IDesktopInvoker
 {
@@ -208,8 +208,8 @@ public class DesktopInvoker(IServiceProvider ServiceProvider, Task SetupTask) : 
                         }
                         break;
                     }
-                case DesktopMessageType.ANDROID_PKVAULT_DIRECTORY:
-                    var targetPath = request.basePath == "/data/data/io.github.chnapy.pkvault"
+                case DesktopMessageType.ANDROID_IRISVAULT_DIRECTORY:
+                    var targetPath = request.basePath == "/data/data/io.github.kaoresactra.irisvault"
                         ? FileSystem.Current.AppDataDirectory
                         : MatcherUtil.NormalizePath(request.basePath ?? "");
                     ArgumentException.ThrowIfNullOrWhiteSpace(targetPath);
@@ -228,7 +228,7 @@ public class DesktopInvoker(IServiceProvider ServiceProvider, Task SetupTask) : 
                     foreach (var filePath in filesToMove)
                     {
                         if (filePath.StartsWith("./.__")
-                            || filePath.EndsWith("pkvault-session.db")
+                            || filePath.EndsWith("irisvault-session.db")
                         )
                             continue;
 
@@ -242,10 +242,10 @@ public class DesktopInvoker(IServiceProvider ServiceProvider, Task SetupTask) : 
                     Directory.SetCurrentDirectory(targetPath);
 
                     if (targetPath == FileSystem.Current.AppDataDirectory)
-                        Preferences.Default.Remove("pkvault-directory");
+                        Preferences.Default.Remove("irisvault-directory");
                     else
-                        Preferences.Default.Set("pkvault-directory", targetPath);
-                    Log.Debug($"Preferences[pkvault-directory] = {Preferences.Default.Get<string?>("pkvault-directory", null)}");
+                        Preferences.Default.Set("irisvault-directory", targetPath);
+                    Log.Debug($"Preferences[irisvault-directory] = {Preferences.Default.Get<string?>("irisvault-directory", null)}");
 
                     return new(
                         type: request.type,

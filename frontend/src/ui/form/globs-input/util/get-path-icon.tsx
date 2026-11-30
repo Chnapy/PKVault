@@ -5,7 +5,7 @@ import { PathUtil } from './path-util';
 const saveExts = new Set([ 'sav', 'dsv', 'dat', 'gci', 'srm', 'fla', 'bin' ]);
 const pkmExts = new Set([ 'pk', 'ck3', 'xk3', 'pb7', 'sk2', 'bk4', 'rk4', 'pa8', 'pb8', 'pa9' ]);
 
-export const getPathIcon = (path: string, active?: boolean, pkvaultPath?: string, uploadPath?: string) => {
+export const getPathIcon = (path: string, active?: boolean, irisVaultPath?: string, uploadPath?: string) => {
     const defaultColor = PathUtil.isExclude(path) ? 'var(--mantine-color-red-6)' : undefined;
     // if (PathUtil.isExclude(path))
     //     return PathUtil.isDirectory(path)
@@ -21,13 +21,13 @@ export const getPathIcon = (path: string, active?: boolean, pkvaultPath?: string
     if (PathUtil.isLAN(path))
         return <NetworkIcon color={defaultColor} />;
 
-    if (pkvaultPath && PathUtil.combine(pkvaultPath, path) === pkvaultPath)
+    if (irisVaultPath && PathUtil.combine(irisVaultPath, path) === irisVaultPath)
         return <img src='/logo.svg' height={16} color={defaultColor} />
 
     if (uploadPath && path === uploadPath)
         return <UploadIcon color={defaultColor} />
 
-    // console.log(path, pkvaultPath, PathUtil.combine(pkvaultPath, path));
+    // console.log(path, irisVaultPath, PathUtil.combine(irisVaultPath, path));
 
     if (PathUtil.isDirectory(path))
         return <FolderIcon color={active ? defaultColor : defaultColor ?? 'var(--mantine-color-yellow-9)'} />;

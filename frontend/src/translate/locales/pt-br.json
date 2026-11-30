@@ -184,7 +184,7 @@
   "notifications.warnings.pkm-variant": "Pokémon {{speciesName}} na box {{boxId}} slot {{boxSlot}} não encontrado no save anexado.",
   "notifications.warnings.save-changed": "Cuidado, o arquivo de save {{saveName}} foi atualizado por outro programa.\nSalvar suas alterações pode apagar essas mudanças externas.\nArquivo: {{path}}",
   "notifications.warnings.update": "Nova atualização do Iris Vault {{variant}}",
-  "pkvault.description": "Gerenciador centralizado de armazenamento e Pokédex.",
+  "irisvault.description": "Gerenciador centralizado de armazenamento e Pokédex.",
   "save.controls-label": "Controles do save",
   "save.controls-label-details": "Detalhes do save",
   "save.edit.duplicate.default": "Use o arquivo com o maior tempo de jogo",

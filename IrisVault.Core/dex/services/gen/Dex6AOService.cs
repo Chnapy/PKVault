@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class Dex6AOService(SAV6AO save) : DexGenService(save)
 {

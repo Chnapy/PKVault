@@ -25,7 +25,7 @@ export const GlobsInputItem: React.FC<GlobsInputItemProps> = ({ name, value, onC
     const settingsQuery = useSettingsGet();
     const settings = settingsQuery.data?.data;
 
-    const pkvaultPath = settings && PathUtil.asDirectory(settings.appDirectory);
+    const irisVaultPath = settings && PathUtil.asDirectory(settings.appDirectory);
     const uploadPath = settings && PathUtil.asDirectory(settings.savesUploadsPath);
 
     const globResultsQuery = useSettingsGetSaveGlobsResults({
@@ -64,7 +64,7 @@ export const GlobsInputItem: React.FC<GlobsInputItemProps> = ({ name, value, onC
                     {...props}
                     value={value}
                     disabled
-                    pkvaultPath={pkvaultPath ?? ''}
+                    irisVaultPath={irisVaultPath ?? ''}
                     uploadPath={uploadPath ?? ''}
                 />;
 
@@ -97,7 +97,7 @@ export const GlobsInputItem: React.FC<GlobsInputItemProps> = ({ name, value, onC
                         onChange(newValue);
                     }}
                     disabled={isExclude || disabled}
-                    pkvaultPath={pkvaultPath ?? ''}
+                    irisVaultPath={irisVaultPath ?? ''}
                     uploadPath={uploadPath ?? ''}
                 />;
 
@@ -106,7 +106,7 @@ export const GlobsInputItem: React.FC<GlobsInputItemProps> = ({ name, value, onC
                 name={`${name}-file-explore`}
                 value={value}
                 onChange={onChange}
-                pkvaultPath={pkvaultPath ?? ''}
+                irisVaultPath={irisVaultPath ?? ''}
                 uploadPath={uploadPath ?? ''}
                 {...rest}
             />;

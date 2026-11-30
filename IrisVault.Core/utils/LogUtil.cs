@@ -6,7 +6,7 @@ using System.Diagnostics;
 using Microsoft.Extensions.Logging;
 
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class LogUtil
 {
@@ -15,7 +15,7 @@ public class LogUtil
     public static void Initialize(LoggerConfiguration? config = null)
     {
         var logDirectoryPath = Path.Combine(Directory.GetCurrentDirectory(), "logs");
-        var logFilepath = Path.Combine(logDirectoryPath, $"pkvault-.log");
+        var logFilepath = Path.Combine(logDirectoryPath, $"irisvault-.log");
 
         Log.Logger = (config ?? new LoggerConfiguration())
             .MinimumLevel.Debug()

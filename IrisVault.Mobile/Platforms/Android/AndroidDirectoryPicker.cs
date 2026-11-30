@@ -1,7 +1,7 @@
 using Android.Content;
 using Uri = Android.Net.Uri;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class AndroidDirectoryPicker(SafTreeMapper safTreeMapper) : IDirectoryPicker
 {

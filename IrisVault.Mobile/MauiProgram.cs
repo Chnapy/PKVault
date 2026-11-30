@@ -3,10 +3,10 @@ using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Logging;
 using Microsoft.Maui.Handlers;
 using Microsoft.Maui.LifecycleEvents;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public static class MauiProgram
 {
@@ -36,8 +36,8 @@ public static class MauiProgram
 #endif
 
 #if ANDROID
-		var currentDirectory = Preferences.Default.Get<string?>("pkvault-directory", null);
-		Console.WriteLine($"Preferences[pkvault-directory] == {currentDirectory}");
+		var currentDirectory = Preferences.Default.Get<string?>("irisvault-directory", null);
+		Console.WriteLine($"Preferences[irisvault-directory] == {currentDirectory}");
 
 		if (currentDirectory != null)
 		{
@@ -51,7 +51,7 @@ public static class MauiProgram
 			{
 				Console.Error.WriteLine($"Android exception on Directory.SetCurrentDirectory", ex);
 
-				Preferences.Default.Remove("pkvault-directory");
+				Preferences.Default.Remove("irisvault-directory");
 				Directory.SetCurrentDirectory(FileSystem.Current.AppDataDirectory);
 			}
 		}

@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class StaticEvolvesRichData : Dictionary<ushort, Dictionary<int, StaticEvolveRich>>;
 

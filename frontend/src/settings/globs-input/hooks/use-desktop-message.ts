@@ -33,7 +33,7 @@ export const useDesktopMessage = () => {
         openFile: settings?.canOpenFolder
             ? requestDesktop
             : undefined,
-        androidPkvaultDirectory: settings?.runtimeSystem === RuntimeSystem.ANDROID
+        androidIrisVaultDirectory: settings?.runtimeSystem === RuntimeSystem.ANDROID
             ? requestDesktop
             : undefined,
     };

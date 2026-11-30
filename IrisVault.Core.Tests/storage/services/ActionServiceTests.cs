@@ -2,7 +2,7 @@ using System.IO.Abstractions.TestingHelpers;
 using System.Text;
 using Microsoft.Extensions.DependencyInjection;
 using Moq;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class ActionServiceTests
 {

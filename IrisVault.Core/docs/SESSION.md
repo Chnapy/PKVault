@@ -1,4 +1,4 @@
-# PKVault.Core - Session lifecycle
+# IrisVault.Core - Session lifecycle
 
 ```mermaid
 

@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
-Name=PKVault
+Name=Iris Vault
 Categories=Utility;
 Comment=Pokemon storage and save manipulation tool based on PKHeX.
-Exec=/usr/bin/pkvault
-Icon=pkvault
+Exec=/usr/bin/irisvault
+Icon=irisvault
 Terminal=false

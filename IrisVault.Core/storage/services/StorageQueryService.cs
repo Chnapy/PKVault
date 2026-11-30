@@ -2,7 +2,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Data queries related to storage.

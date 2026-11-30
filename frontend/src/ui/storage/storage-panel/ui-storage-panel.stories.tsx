@@ -102,9 +102,9 @@ export const getPanelChildren = (box: number) => new Array(30).fill(0).map((_, i
 export const Primary: Story = {
     args: {
         gameTabs: <UIStoragePanelGameList
-            value='pkvault'
+            value='irisvault'
             data={[
-                { id: 'pkvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
+                { id: 'irisvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
                 { id: 'x1', imgSrc: gameXImg, label: 'Pokemon X' },
                 { id: 'x2', imgSrc: gameXImg, label: 'Pokemon X' },
                 { id: 'x3', imgSrc: gameXImg, label: 'Pokemon X' },
@@ -215,9 +215,9 @@ export const Primary: Story = {
 export const EmptyData: Story = {
     args: {
         gameTabs: <UIStoragePanelGameList
-            value='pkvault'
+            value='irisvault'
             data={[
-                { id: 'pkvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
+                { id: 'irisvault', imgSrc: '/logo.svg', label: 'Iris Vault' },
             ]}
             onChange={console.log}
             createActions={null}

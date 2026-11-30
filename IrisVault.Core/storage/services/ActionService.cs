@@ -2,7 +2,7 @@ using Microsoft.Extensions.DependencyInjection;
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Action mutation for current session.

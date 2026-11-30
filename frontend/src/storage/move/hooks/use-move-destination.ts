@@ -40,7 +40,7 @@ export const useOpenDestinationOnPickup = () => {
         const source = getContainerValue(state.source.containerId);
         const sourceSaveId = 'saveId' in source ? source.saveId ?? null : null;
 
-        // from a save we suggest PKVault, from PKVault the first save of the rail
+        // from a save we suggest Iris Vault, from Iris Vault the first save of the rail
         const suggestedSaveId = sourceSaveId !== null
             ? null
             : Object.values(saveInfosQuery.data?.data ?? {})

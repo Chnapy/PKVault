@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public abstract class LegacyEntityLoader<E> where E : ILegacyEntity
 {

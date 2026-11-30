@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core.storage.routes;
+namespace IrisVault.Core.storage.routes;
 
 [Route("api/[controller]")]
 public class StorageController(DataService dataService, StorageQueryService storageQueryService, ActionService actionService, ISessionService sessionService)

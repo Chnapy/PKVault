@@ -5,8 +5,8 @@
 .vscode
 **/.DS_Store
 **/node_modules
-**/PKVault.*/bin
-**/PKVault.*/obj
+**/IrisVault.*/bin
+**/IrisVault.*/obj
 **/dist
 **/tmp
 **/.angular

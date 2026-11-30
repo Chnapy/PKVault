@@ -19,7 +19,7 @@ export type UIGlobsInputItemProps = {
     hasWarning?: boolean;
     hasError?: boolean;
     openFolder?: (path: string, isDirectory: boolean) => void;
-    children: (props: Omit<UIPathButtonProps, 'value' | 'pkvaultPath' | 'uploadPath'>) => React.ReactNode;
+    children: (props: Omit<UIPathButtonProps, 'value' | 'irisVaultPath' | 'uploadPath'>) => React.ReactNode;
 };
 
 export const UIGlobsInputItem: React.FC<UIGlobsInputItemProps> = ({

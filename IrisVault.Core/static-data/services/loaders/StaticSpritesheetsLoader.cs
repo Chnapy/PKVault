@@ -1,4 +1,4 @@
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record StaticSpritesheetsData(
     Dictionary<string, SpriteInfo> Species,

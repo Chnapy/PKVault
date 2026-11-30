@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface ISessionService : ISessionServiceMinimal
 {
@@ -38,12 +38,12 @@ public class SessionService(
         DataActionPayload Payload
     );
 
-    public string MainDbPath => Path.Combine(settingsService.GetSettings().GetDbPath(), "pkvault.db");
-    public string MainDbRelativePath => Path.Combine(settingsService.GetSettings().SettingsMutable.DB_PATH, "pkvault.db");
+    public string MainDbPath => Path.Combine(settingsService.GetSettings().GetDbPath(), "irisvault.db");
+    public string MainDbRelativePath => Path.Combine(settingsService.GetSettings().SettingsMutable.DB_PATH, "irisvault.db");
     public string SessionDbPath => Path.Combine(
         // in Android context, DB cannot be accessed outside /data/data/
         GetDbFolderPathIfAndroid() ?? settingsService.GetSettings().GetDbPath(),
-        "pkvault-session.db");
+        "irisvault-session.db");
 
     public DateTime? StartTime { get; private set; }
 

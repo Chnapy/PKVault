@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 using PokeApi.Models;
 using Serilog;
 

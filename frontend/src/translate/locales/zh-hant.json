@@ -184,7 +184,7 @@
   "notifications.warnings.pkm-variant": "在盒子 {{boxId}} 的欄位 {{boxSlot}} 中，找不到已連結存檔裡的寶可夢 {{speciesName}}。",
   "notifications.warnings.save-changed": "注意：存檔 {{saveName}} 已被其他程式更新。\n儲存你的變更可能會覆蓋這些外部變更。\n檔案：{{path}}",
   "notifications.warnings.update": "有新的 Iris Vault 更新 {{variant}}",
-  "pkvault.description": "集中式儲存空間",
+  "irisvault.description": "集中式儲存空間",
   "save.controls-label": "變更遊戲",
   "save.controls-label-details": "查看所有遊戲",
   "save.edit.duplicate.default": "使用遊玩時間最長的檔案",

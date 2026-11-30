@@ -24,7 +24,7 @@ export const Primary: Story = {
         title: 'Choose your storage',
         destinationLabel: 'Open as destination',
         items: [
-            { id: 'pkvault', label: 'Iris Vault', imgSrc: '/logo.svg', isMain: true },
+            { id: 'irisvault', label: 'Iris Vault', imgSrc: '/logo.svg', isMain: true },
             { id: '1', label: 'X', description: 'Calem', imgSrc: gameXImg, isDestination: true },
             { id: '2', label: 'Y', description: 'Serena', imgSrc: gameXImg, hasDuplicates: true },
         ],

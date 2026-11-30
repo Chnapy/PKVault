@@ -1,6 +1,6 @@
-# PKVault - Technical
+# Iris Vault - Technical
 
-PKVault project is composed as so:
+Iris Vault project is composed as so:
 
 - Core package in C# .NET10
 - Backend package
@@ -54,17 +54,17 @@ Checkout [Makefile](../../Makefile) for all quick commands !
 
 ### 2a - Web app (backend + frontend)
 
-- Run the dev part in [PKVault.Backend](../../PKVault.Backend/README.md#dev)
+- Run the dev part in [IrisVault.Backend](../../IrisVault.Backend/README.md#dev)
 - Same with dev part in [frontend](../../frontend/README.md#dev)
 
 ### 2b - Desktop app
 
 - From project root, run `make apps-prepare` (needs tool `make`)
-- Run the setup & dev parts in [PKVault.Desktop](../../PKVault.Desktop/README.md)
+- Run the setup & dev parts in [IrisVault.Desktop](../../IrisVault.Desktop/README.md)
 
 ## Add new language translations
 
-You can add new language to PKVault if you're willing to make the translations.
+You can add new language to Iris Vault if you're willing to make the translations.
 
 Before going further, some disclaimers:
 
@@ -79,7 +79,7 @@ For the following parts, we'll call it `xx`.
 
 - Core part
 
-  - In `PKVault.Core/settings/services/SettingsService.cs`, add your language code `xx` to `AllowedLanguages`.
+  - In `IrisVault.Core/settings/services/SettingsService.cs`, add your language code `xx` to `AllowedLanguages`.
 
   - Generate the StaticData files (as described in [Scripts README](../../Scripts/README.md)). TL;DR: `make static-data-generate`
   This operation can take a few minutes.

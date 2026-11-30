@@ -17,10 +17,10 @@ import { filterIsDefined } from '../../../util/filter-is-defined';
 import { useFilteredBoxes } from '../hooks/use-filtered-boxes';
 import { useCurrentStorage, useOtherStorage } from '../storage-panel-context';
 import { GameExpanded } from './game-expanded';
-import { GamePkvaultExpanded } from './game-pkvault-expanded';
+import { GameIrisVaultExpanded } from './game-iris-vault-expanded';
 import { savesSortDefault, savesSortFns, savesSortKey, type SavesSort } from './utils/saves-sort';
 
-const pkvaultStorageId = 'pkvault';
+const irisVaultStorageId = 'irisvault';
 
 export const StoragePanelGameList: React.FC = () => {
     const { t } = useTranslate();
@@ -36,19 +36,19 @@ export const StoragePanelGameList: React.FC = () => {
 
     const saveInfosQuery = useSaveInfosGetAll();
 
-    const pkvaultBoxesQuery = useFilteredBoxes(null);
+    const irisVaultBoxesQuery = useFilteredBoxes(null);
 
     const value = saveId !== undefined
-        ? saveId?.toString() ?? pkvaultStorageId
+        ? saveId?.toString() ?? irisVaultStorageId
         : '';
 
-    const disabledPkvault = Route.useSearch({
+    const disabledIrisVault = Route.useSearch({
         select: (search) => {
-            if (value === pkvaultStorageId)
+            if (value === irisVaultStorageId)
                 return false;
 
-            return pkvaultBoxesQuery.isPending
-                || (otherStorage.getStorage(search.storages)?.saveId === null && pkvaultBoxesQuery.data?.data.length === 1);
+            return irisVaultBoxesQuery.isPending
+                || (otherStorage.getStorage(search.storages)?.saveId === null && irisVaultBoxesQuery.data?.data.length === 1);
         }
     });
 
@@ -84,7 +84,7 @@ export const StoragePanelGameList: React.FC = () => {
         .sort(savesSortFns[ savesSort ]);
 
     const onChange = (id: string) => {
-        const saveId = id === pkvaultStorageId ? null : Number(id);
+        const saveId = id === irisVaultStorageId ? null : Number(id);
 
         navigate({
             search: (search) => {
@@ -100,10 +100,10 @@ export const StoragePanelGameList: React.FC = () => {
         value={value}
         data={[
             {
-                id: pkvaultStorageId,
+                id: irisVaultStorageId,
                 imgSrc: '/logo.svg',
                 label: 'Iris Vault',
-                disabled: disabledPkvault,
+                disabled: disabledIrisVault,
             },
             ...saveInfos.map(({ id, displayedVersion, duplicates }): UIGameData => ({
                 id: id.toString(),
@@ -117,8 +117,8 @@ export const StoragePanelGameList: React.FC = () => {
         sortValue={savesSort}
         sortData={sortData}
         onSortChange={(v: SavesSort) => setSavesSort(v)}
-        renderHoverCard={({ item, selected }, { reduce }) => item.id === pkvaultStorageId
-            ? <GamePkvaultExpanded
+        renderHoverCard={({ item, selected }, { reduce }) => item.id === irisVaultStorageId
+            ? <GameIrisVaultExpanded
                 {...item}
                 onSelect={() => {
                     if (!selected)
@@ -135,8 +135,8 @@ export const StoragePanelGameList: React.FC = () => {
                 }}
             />}
         renderExpanded={(data, { reduce }) => data.map(({ item, selected }) =>
-            item.id === pkvaultStorageId
-                ? <GamePkvaultExpanded
+            item.id === irisVaultStorageId
+                ? <GameIrisVaultExpanded
                     key={item.id}
                     {...item}
                     selected={selected}

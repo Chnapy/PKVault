@@ -1,6 +1,6 @@
 
 using Microsoft.Extensions.Logging;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
 /**
@@ -14,7 +14,7 @@ public class GenStaticDataService(PokeApiService pokeApiService, IFileIOService 
     {
         using var _ = Log.Logger.Time("-- Generate PokeApi static-data & spritesheets");
 
-        string[] rootParts = "../PKVault.Core/static-data/generated".Split('/');
+        string[] rootParts = "../IrisVault.Core/static-data/generated".Split('/');
 
         var evolvesRich = new GenStaticEvolvesRich(pokeApiService, fileIOService).GenerateFiles(rootParts);
 

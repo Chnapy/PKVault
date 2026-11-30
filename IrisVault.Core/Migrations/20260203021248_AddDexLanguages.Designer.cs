@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     [DbContext(typeof(SessionDbContext))]
     [Migration("20260203021248_AddDexLanguages")]

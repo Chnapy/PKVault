@@ -17,9 +17,9 @@ import { useCurrentStorage } from '../panel/storage-panel-context';
 import { StorageTray } from './storage-tray';
 import { savesSortDefault, savesSortFns, savesSortKey, type SavesSort } from '../panel/game-list/utils/saves-sort';
 
-const pkvaultStorageId = 'pkvault';
+const irisVaultStorageId = 'irisvault';
 
-const toSaveId = (id: string) => id === pkvaultStorageId ? null : Number(id);
+const toSaveId = (id: string) => id === irisVaultStorageId ? null : Number(id);
 
 export const StorageRail: React.FC = () => {
     const { t } = useTranslate();
@@ -37,15 +37,15 @@ export const StorageRail: React.FC = () => {
     const moving = useMoveStore(s => s.state.status === 'dragging');
 
     const saveInfosQuery = useSaveInfosGetAll();
-    const pkvaultBoxesQuery = useFilteredBoxes(null);
+    const irisVaultBoxesQuery = useFilteredBoxes(null);
 
     const [ savesSort ] = useLocalStorage<SavesSort>({
         key: savesSortKey,
         defaultValue: savesSortDefault,
     });
 
-    // PKVault can be shown twice only if it has two boxes to display
-    const pkvaultHasSingleBox = pkvaultBoxesQuery.isPending || pkvaultBoxesQuery.data?.data.length === 1;
+    // Iris Vault can be shown twice only if it has two boxes to display
+    const irisVaultHasSingleBox = irisVaultBoxesQuery.isPending || irisVaultBoxesQuery.data?.data.length === 1;
 
     const saves: SaveInfosDTO[] = Object.values(saveInfosQuery.data?.data ?? {})
         .filter(filterIsDefined)
@@ -58,12 +58,12 @@ export const StorageRail: React.FC = () => {
 
     const items: UIStorageRailItem[] = [
         {
-            id: pkvaultStorageId,
+            id: irisVaultStorageId,
             label: 'Iris Vault',
             imgSrc: '/logo.svg',
             ...getState(null),
-            disabled: mainSaveId !== null && destinationSaveId === null && pkvaultHasSingleBox,
-            destinationDisabled: mainSaveId === null && pkvaultHasSingleBox,
+            disabled: mainSaveId !== null && destinationSaveId === null && irisVaultHasSingleBox,
+            destinationDisabled: mainSaveId === null && irisVaultHasSingleBox,
         },
         ...saves.map(({ id, displayedVersion, duplicates, trainerName }): UIStorageRailItem => ({
             id: id.toString(),
@@ -75,7 +75,7 @@ export const StorageRail: React.FC = () => {
         })),
     ];
 
-    const canBeDestination = (saveId: number | null) => !(saveId === null && mainSaveId === null && pkvaultHasSingleBox);
+    const canBeDestination = (saveId: number | null) => !(saveId === null && mainSaveId === null && irisVaultHasSingleBox);
 
     const openDestination = (id: string) => navigate({
         search: search => ({

@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     /// <inheritdoc />
     public partial class UpdateToPKHeX261018 : Migration

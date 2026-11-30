@@ -413,7 +413,7 @@ TODO.md
 Toto/
 
 # from docker container
-pkvault-data/
-pkvault-saves/
+irisvault-data/
+irisvault-saves/
 
 tmp-pkhex/

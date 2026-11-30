@@ -81,10 +81,10 @@ export const Primary: Story = {
                         <div>v2.0.0 - SteamDeck - Flatpak</div>
                         <UIInputLabel leftSection={<img src="https://projectpokemon.org/favicon.ico" />} label='PKHeX' />
                         <div>26.02.26</div>
-                        <UIInputLabel leftSection={<FolderIcon />} label='PKVault path' />
-                        <div>/pkvault</div>
+                        <UIInputLabel leftSection={<FolderIcon />} label='Iris Vault path' />
+                        <div>/irisvault</div>
                         <UIInputLabel leftSection={<FileIcon />} label='Config path' />
-                        <div>/pkvault/config/pkvault.json</div>
+                        <div>/irisvault/config/irisvault.json</div>
                     </SimpleGrid>
                 </Card>
 
@@ -163,7 +163,7 @@ export const Primary: Story = {
                                 // loading
                                 dataDirectoryPaths={[ './foo', './bar' ]}
                                 dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                                pkvaultPath=''
+                                irisVaultPath=''
                                 uploadPath=''
                                 setDropdownOpened={console.log}
                             >
@@ -175,7 +175,7 @@ export const Primary: Story = {
                                         props.onClick?.(e);
                                         otherProps.onClick?.(e);
                                     }}
-                                    pkvaultPath=''
+                                    irisVaultPath=''
                                     uploadPath=''
                                 />}
                             </UIFileExplorerPopover>}
@@ -196,7 +196,7 @@ export const Primary: Story = {
                                 // loading
                                 dataDirectoryPaths={[ './foo', './bar' ]}
                                 dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                                pkvaultPath=''
+                                irisVaultPath=''
                                 uploadPath=''
                                 setDropdownOpened={console.log}
                             >
@@ -208,7 +208,7 @@ export const Primary: Story = {
                                         props.onClick?.(e);
                                         otherProps.onClick?.(e);
                                     }}
-                                    pkvaultPath=''
+                                    irisVaultPath=''
                                     uploadPath=''
                                 />}
                             </UIFileExplorerPopover>}
@@ -229,7 +229,7 @@ export const Primary: Story = {
                                 // loading
                                 dataDirectoryPaths={[ './foo', './bar' ]}
                                 dataFilePaths={[ './toto.txt', './tata.sav' ]}
-                                pkvaultPath=''
+                                irisVaultPath=''
                                 uploadPath=''
                                 setDropdownOpened={console.log}
                             >
@@ -241,7 +241,7 @@ export const Primary: Story = {
                                         props.onClick?.(e);
                                         otherProps.onClick?.(e);
                                     }}
-                                    pkvaultPath=''
+                                    irisVaultPath=''
                                     uploadPath=''
                                 />}
                             </UIFileExplorerPopover>}
@@ -323,7 +323,7 @@ export const Backups: Story = {
                 <Card>
                     <SimpleGrid cols={2}>
                         <UIInputLabel leftSection={<FolderArchiveIcon />} label='Backups directory' />
-                        <div>/pkvault/backups</div>
+                        <div>/irisvault/backups</div>
 
                         <UIInputLabel leftSection={<FolderTreeIcon />} label='Backup content' />
                         <div>All saves + all storage</div>
@@ -332,7 +332,7 @@ export const Backups: Story = {
                         <div>Before any file write (save)</div>
 
                         <UIInputLabel leftSection={<FileArchiveIcon />} label='Generic format' />
-                        <div>Can be opened from outside PKVault (.zip)</div>
+                        <div>Can be opened from outside Iris Vault (.zip)</div>
                     </SimpleGrid>
                 </Card>
             </>}

@@ -4,7 +4,7 @@ using System.Text.Json;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Backups creation, restore, remove and listing.

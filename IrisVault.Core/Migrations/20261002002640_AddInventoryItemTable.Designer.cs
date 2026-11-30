@@ -3,11 +3,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using PKVault.Core;
+using IrisVault.Core;
 
 #nullable disable
 
-namespace PKVault.Core.Migrations
+namespace IrisVault.Core.Migrations
 {
     [DbContext(typeof(SessionDbContext))]
     [Migration("20261002002640_AddInventoryItemTable")]
@@ -63,7 +63,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("Metas");
                 });
 
-            modelBuilder.Entity("PKVault.Core.BoxEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.BoxEntity", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("TEXT");
@@ -98,7 +98,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("Boxes");
                 });
 
-            modelBuilder.Entity("PKVault.Core.DexFormEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.DexFormEntity", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("TEXT");
@@ -142,7 +142,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("Pokedex");
                 });
 
-            modelBuilder.Entity("PKVault.Core.InventoryItemEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.InventoryItemEntity", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("TEXT");
@@ -178,7 +178,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("InventoryItems");
                 });
 
-            modelBuilder.Entity("PKVault.Core.PkmFileEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.PkmFileEntity", b =>
                 {
                     b.Property<string>("Filepath")
                         .HasColumnType("TEXT");
@@ -201,7 +201,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("PkmFiles");
                 });
 
-            modelBuilder.Entity("PKVault.Core.PkmVariantEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.PkmVariantEntity", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("TEXT");
@@ -276,7 +276,7 @@ namespace PKVault.Core.Migrations
                     b.ToTable("PkmVersions");
                 });
 
-            modelBuilder.Entity("PKVault.Core.BoxEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.BoxEntity", b =>
                 {
                     b.HasOne("BankEntity", null)
                         .WithMany()
@@ -285,17 +285,17 @@ namespace PKVault.Core.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("PKVault.Core.PkmVariantEntity", b =>
+            modelBuilder.Entity("IrisVault.Core.PkmVariantEntity", b =>
                 {
-                    b.HasOne("PKVault.Core.BoxEntity", null)
+                    b.HasOne("IrisVault.Core.BoxEntity", null)
                         .WithMany()
                         .HasForeignKey("BoxId")
                         .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
-                    b.HasOne("PKVault.Core.PkmFileEntity", "PkmFile")
+                    b.HasOne("IrisVault.Core.PkmFileEntity", "PkmFile")
                         .WithOne()
-                        .HasForeignKey("PKVault.Core.PkmVariantEntity", "Filepath")
+                        .HasForeignKey("IrisVault.Core.PkmVariantEntity", "Filepath")
                         .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 

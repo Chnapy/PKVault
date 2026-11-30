@@ -64,7 +64,7 @@ export const SettingsMainLeft: React.FC = () => {
                     >
                         <UIPathButton
                             value={appDirectory}
-                            pkvaultPath={appDirectory}
+                            irisVaultPath={appDirectory}
                             uploadPath={settings?.savesUploadsPath ?? '-'}
                             icons={null}
                         />

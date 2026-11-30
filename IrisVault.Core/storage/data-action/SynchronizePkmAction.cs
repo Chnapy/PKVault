@@ -1,7 +1,7 @@
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record SynchronizePkmActionInputItem(string PkmVariantId, string SavePkmIdBase, string? SavePkmId);
 

@@ -7,7 +7,7 @@ using NJsonSchema.Generation;
 using NSwag;
 using Serilog;
 
-namespace PKVault.Core.OpenApi;
+namespace IrisVault.Core.OpenApi;
 
 public class OpenApiGenerator
 {
@@ -38,7 +38,7 @@ public class OpenApiGenerator
             SchemaType = SchemaType.OpenApi3,
             Info = new OpenApiInfo
             {
-                Title = "PKVault API",
+                Title = "Iris Vault API",
                 Version = "1.0.0"
             },
         };

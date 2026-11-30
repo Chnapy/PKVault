@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class Dex5Service(SAV5 save) : DexGenService(save)
 {

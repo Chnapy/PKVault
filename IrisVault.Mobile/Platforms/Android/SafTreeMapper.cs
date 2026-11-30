@@ -1,10 +1,10 @@
 using Android.Content;
 using Android.OS.Storage;
 using Android.Provider;
-using PKVault.Core;
+using IrisVault.Core;
 using Uri = Android.Net.Uri;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class SafTreeMapper(Context appContext)
 {

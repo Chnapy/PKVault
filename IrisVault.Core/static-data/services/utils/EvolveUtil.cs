@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Helpers to walk an evolution chain using StaticEvolvesData.

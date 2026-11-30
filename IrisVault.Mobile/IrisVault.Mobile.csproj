@@ -29,7 +29,7 @@ dotnet run -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirect
 		<RuntimeIdentifiers Condition="'$(TargetFramework)' == 'net10.0-android'">android-arm64;android-x64</RuntimeIdentifiers>
 
 		<OutputType>Exe</OutputType>
-		<RootNamespace>PKVault.Mobile</RootNamespace>
+		<RootNamespace>IrisVault.Mobile</RootNamespace>
 		<UseMaui>true</UseMaui>
 		<SingleProject>true</SingleProject>
 
@@ -60,7 +60,7 @@ dotnet run -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirect
 		<ApplicationTitle>Iris Vault</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>io.github.chnapy.pkvault</ApplicationId>
+		<ApplicationId>io.github.kaoresactra.irisvault</ApplicationId>
 
 		<!-- Versions -->
 		<!-- Should be integer equivalent of current version (2.5.3) -->
@@ -115,6 +115,6 @@ dotnet run -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirect
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
+		<ProjectReference Include="..\IrisVault.Core\IrisVault.Core.csproj" />
 	</ItemGroup>
 </Project>

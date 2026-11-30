@@ -1,19 +1,19 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <!-- <OutputType>Exe</OutputType> -->
-    <RootNamespace>PKVault.Backend</RootNamespace>
+    <RootNamespace>IrisVault.Backend</RootNamespace>
     <!-- <PublishAot>true</PublishAot> -->
     <!-- <IsAotCompatible>true</IsAotCompatible> -->
     
     <!-- <PublishSingleFile>true</PublishSingleFile> -->
     <!-- <SelfContained>true</SelfContained> -->
 
-    <Product>PKVault</Product>
+    <Product>Iris Vault</Product>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Serilog" Version="4.3.1" />
     <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
-    <ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
+    <ProjectReference Include="..\IrisVault.Core\IrisVault.Core.csproj" />
   </ItemGroup>
 </Project>

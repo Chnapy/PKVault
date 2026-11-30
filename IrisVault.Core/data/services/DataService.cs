@@ -1,7 +1,7 @@
 
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * Data response after action, providing only data mutated.

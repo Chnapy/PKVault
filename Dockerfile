@@ -9,46 +9,46 @@ RUN apt-get update && apt-get install -y curl && rm -rf /var/lib/apt/lists/*
 
 COPY [".config", ".config"]
 COPY ["Directory.Build.props", "."]
-COPY ["PKVault.Core/PKVault.Core.csproj", "PKVault.Core/"]
+COPY ["IrisVault.Core/IrisVault.Core.csproj", "IrisVault.Core/"]
 
-RUN dotnet restore "PKVault.Core/PKVault.Core.csproj"
+RUN dotnet restore "IrisVault.Core/IrisVault.Core.csproj"
 
-COPY ./PKVault.Core ./PKVault.Core
+COPY ./IrisVault.Core ./IrisVault.Core
 
-RUN dotnet build "PKVault.Core/PKVault.Core.csproj"
+RUN dotnet build "IrisVault.Core/IrisVault.Core.csproj"
 
 # backend builder
 FROM core-builder AS backend-builder
 
 WORKDIR /src
 
-COPY ["PKVault.Backend/PKVault.Backend.csproj", "PKVault.Backend/"]
+COPY ["IrisVault.Backend/IrisVault.Backend.csproj", "IrisVault.Backend/"]
 
-RUN dotnet restore "PKVault.Backend/PKVault.Backend.csproj"
+RUN dotnet restore "IrisVault.Backend/IrisVault.Backend.csproj"
 
-COPY ./PKVault.Backend ./PKVault.Backend
+COPY ./IrisVault.Backend ./IrisVault.Backend
 
-RUN dotnet build "PKVault.Backend/PKVault.Backend.csproj"
+RUN dotnet build "IrisVault.Backend/IrisVault.Backend.csproj"
 
 # core test
 FROM core-builder AS core-test
 
-COPY ["PKVault.Core.Tests/PKVault.Core.Tests.csproj", "PKVault.Core.Tests/"]
+COPY ["IrisVault.Core.Tests/IrisVault.Core.Tests.csproj", "IrisVault.Core.Tests/"]
 
-RUN dotnet restore "PKVault.Core.Tests/PKVault.Core.Tests.csproj"
+RUN dotnet restore "IrisVault.Core.Tests/IrisVault.Core.Tests.csproj"
 
 COPY ./global.json ./global.json
-COPY ./PKVault.Core.Tests ./PKVault.Core.Tests
+COPY ./IrisVault.Core.Tests ./IrisVault.Core.Tests
 
-RUN dotnet build "PKVault.Core.Tests/PKVault.Core.Tests.csproj"
+RUN dotnet build "IrisVault.Core.Tests/IrisVault.Core.Tests.csproj"
 
 # tests
-RUN dotnet test --project "./PKVault.Core.Tests/PKVault.Core.Tests.csproj" --no-restore --no-build
+RUN dotnet test --project "./IrisVault.Core.Tests/IrisVault.Core.Tests.csproj" --no-restore --no-build
 
 # backend publish
 FROM backend-builder AS backend-publish
 
-RUN dotnet publish "PKVault.Backend/PKVault.Backend.csproj" -c Release -o /app/publish
+RUN dotnet publish "IrisVault.Backend/IrisVault.Backend.csproj" -c Release -o /app/publish
 
 # frontend builder
 FROM node:22-alpine AS frontend-builder
@@ -67,7 +67,7 @@ COPY frontend .
 
 RUN npm run gen:routes
 
-COPY PKVault.Core/swagger.json .
+COPY IrisVault.Core/swagger.json .
 
 # generate SDK
 ARG VITE_OPENAPI_PATH=swagger.json
@@ -105,14 +105,14 @@ FROM core-builder AS desktop-builder
 
 WORKDIR /src
 
-COPY ["PKVault.Desktop/PKVault.Desktop.csproj", "PKVault.Desktop/"]
+COPY ["IrisVault.Desktop/IrisVault.Desktop.csproj", "IrisVault.Desktop/"]
 
-RUN dotnet restore "PKVault.Desktop/PKVault.Desktop.csproj"
+RUN dotnet restore "IrisVault.Desktop/IrisVault.Desktop.csproj"
 
-COPY --exclude=publishers ./PKVault.Desktop ./PKVault.Desktop
-COPY --from=frontend-publish /app/dist ./PKVault.Desktop/Resources/wwwroot
+COPY --exclude=publishers ./IrisVault.Desktop ./IrisVault.Desktop
+COPY --from=frontend-publish /app/dist ./IrisVault.Desktop/Resources/wwwroot
 
-RUN dotnet build "PKVault.Desktop/PKVault.Desktop.csproj"
+RUN dotnet build "IrisVault.Desktop/IrisVault.Desktop.csproj"
 
 # desktop publish
 FROM desktop-builder AS desktop-publish
@@ -120,7 +120,7 @@ FROM desktop-builder AS desktop-publish
 ARG RID
 ENV RID=${RID:-linux-x64}
 
-RUN dotnet publish "PKVault.Desktop/PKVault.Desktop.csproj" -c Release -o /app/publish -r ${RID}
+RUN dotnet publish "IrisVault.Desktop/IrisVault.Desktop.csproj" -c Release -o /app/publish -r ${RID}
 
 RUN ls -la /app/publish
 
@@ -135,8 +135,8 @@ FROM desktop-publish AS desktop-publish-macos-app
 ARG VERSION
 ENV VERSION=${VERSION}
 
-COPY ./PKVault.Desktop/publishers/common ./PKVault.Desktop/publishers/common
-COPY ./PKVault.Desktop/publishers/macos ./PKVault.Desktop/publishers/macos
+COPY ./IrisVault.Desktop/publishers/common ./IrisVault.Desktop/publishers/common
+COPY ./IrisVault.Desktop/publishers/macos ./IrisVault.Desktop/publishers/macos
 
 RUN apt-get update && \
   apt-get install -y --no-install-recommends \
@@ -162,16 +162,16 @@ RUN ARCH=$(dpkg --print-architecture) && \
 
 RUN mkdir -p /app/publish-final
 
-WORKDIR /src/PKVault.Desktop/publishers/macos
+WORKDIR /src/IrisVault.Desktop/publishers/macos
 
 RUN chmod +x build-app.sh && \
   ./build-app.sh ${RID} ${VERSION} /app/publish /app/publish-final-app && \
   cd /app/publish-final-app && \
-  zip -r -y /app/publish-final/pkvault-${VERSION}-${RID}.app.zip PKVault.app
+  zip -r -y /app/publish-final/irisvault-${VERSION}-${RID}.app.zip IrisVault.app
 
 FROM desktop-publish AS desktop-publish-linux-base
 
-COPY ./PKVault.Desktop/publishers/common ./PKVault.Desktop/publishers/common
+COPY ./IrisVault.Desktop/publishers/common ./IrisVault.Desktop/publishers/common
 
 RUN apt-get update && \
   apt-get install -y --no-install-recommends \
@@ -187,9 +187,9 @@ FROM desktop-publish-linux-base AS desktop-publish-linux-appimage
 ARG VERSION
 ENV VERSION=${VERSION}
 
-COPY ./PKVault.Desktop/publishers/AppImage ./PKVault.Desktop/publishers/AppImage
+COPY ./IrisVault.Desktop/publishers/AppImage ./IrisVault.Desktop/publishers/AppImage
 
-WORKDIR /src/PKVault.Desktop/publishers/AppImage
+WORKDIR /src/IrisVault.Desktop/publishers/AppImage
 
 RUN chmod +x build-appimage.sh && \
   sh build-appimage.sh
@@ -200,9 +200,9 @@ FROM desktop-publish-linux-base AS desktop-publish-linux-deb
 ARG VERSION
 ENV VERSION=${VERSION}
 
-COPY ./PKVault.Desktop/publishers/deb ./PKVault.Desktop/publishers/deb
+COPY ./IrisVault.Desktop/publishers/deb ./IrisVault.Desktop/publishers/deb
 
-WORKDIR /src/PKVault.Desktop/publishers/deb
+WORKDIR /src/IrisVault.Desktop/publishers/deb
 
 RUN chmod +x build-deb.sh && \
   sh build-deb.sh
@@ -210,9 +210,9 @@ RUN chmod +x build-deb.sh && \
 # desktop linux - flatpak
 FROM ghcr.io/flathub-infra/flatpak-github-actions:gnome-50 AS desktop-publish-linux-flatpak
 
-COPY ./PKVault.Desktop/publishers/flatpak .
-COPY ./PKVault.Desktop/publishers/common ../common
-COPY --from=desktop-publish /app/publish/PKVault /app/publish/PKVault
+COPY ./IrisVault.Desktop/publishers/flatpak .
+COPY ./IrisVault.Desktop/publishers/common ../common
+COPY --from=desktop-publish /app/publish/IrisVault /app/publish/IrisVault
 
 ARG VERSION
 ENV VERSION=${VERSION}
@@ -237,7 +237,7 @@ RUN ls -la /app
 
 FROM alpine:latest AS desktop-linux
 
-COPY --from=desktop-publish /app/publish/PKVault /tmp/raw/PKVault
+COPY --from=desktop-publish /app/publish/IrisVault /tmp/raw/IrisVault
 COPY --from=desktop-publish-linux-appimage /app/publish-final/ /tmp/appimage/
 COPY --from=desktop-publish-linux-deb /app/publish-final/ /tmp/deb/
 COPY --from=desktop-publish-linux-flatpak /app/publish-final/ /tmp/flatpak/
@@ -251,10 +251,10 @@ FROM core-builder AS mobile-builder
 
 WORKDIR /src
 
-# COPY ["PKVault.Mobile/PKVault.Mobile.csproj", "PKVault.Mobile/"]
+# COPY ["IrisVault.Mobile/IrisVault.Mobile.csproj", "IrisVault.Mobile/"]
 
-COPY ./PKVault.Mobile ./PKVault.Mobile
-COPY --from=frontend-publish /app/dist ./PKVault.Mobile/Resources/Raw/wwwroot
+COPY ./IrisVault.Mobile ./IrisVault.Mobile
+COPY --from=frontend-publish /app/dist ./IrisVault.Mobile/Resources/Raw/wwwroot
 
 # mobile publish android
 FROM mobile-builder AS mobile-publish-android
@@ -276,17 +276,17 @@ RUN dotnet workload install maui-android
 
 RUN dotnet tool restore
 
-RUN USER=root USERNAME=root dotnet build "PKVault.Mobile/PKVault.Mobile.csproj" -t:InstallAndroidDependencies -f net10.0-android \
+RUN USER=root USERNAME=root dotnet build "IrisVault.Mobile/IrisVault.Mobile.csproj" -t:InstallAndroidDependencies -f net10.0-android \
     -p:JavaSdkDirectory=$JAVA_HOME \
     -p:AndroidSdkDirectory=$ANDROID_HOME
 
-RUN echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > /src/pkvault-android-keystore.jks
+RUN echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > /src/irisvault-android-keystore.jks
 
-RUN USER=root USERNAME=root dotnet publish "PKVault.Mobile/PKVault.Mobile.csproj" -f net10.0-android -c Release -o /app/publish \
+RUN USER=root USERNAME=root dotnet publish "IrisVault.Mobile/IrisVault.Mobile.csproj" -f net10.0-android -c Release -o /app/publish \
     -p:JavaSdkDirectory=$JAVA_HOME \
     -p:AndroidSdkDirectory=$ANDROID_HOME \
     -p:AndroidKeyStore=true \
-    -p:AndroidSigningKeyStore=/src/pkvault-android-keystore.jks \
+    -p:AndroidSigningKeyStore=/src/irisvault-android-keystore.jks \
     -p:AndroidSigningStorePass="${ANDROID_KEYSTORE_PASSWORD}" \
     -p:AndroidSigningKeyAlias="${ANDROID_KEYSTORE_ALIAS}" \
     -p:AndroidSigningKeyPass="${ANDROID_KEYSTORE_PASSWORD}"
@@ -295,7 +295,7 @@ RUN ls -la /app/publish
 
 FROM alpine:latest AS mobile-android
 
-COPY --from=mobile-publish-android /app/publish/io.github.chnapy.pkvault-Signed.apk /app/pkvault.apk
+COPY --from=mobile-publish-android /app/publish/io.github.kaoresactra.irisvault-Signed.apk /app/irisvault.apk
 
 RUN ls -la /app
 
@@ -306,15 +306,15 @@ ARG VERSION
 ARG VCS_REF
 ARG BUILD_DATE
 
-LABEL org.opencontainers.image.title="PKVault" \
+LABEL org.opencontainers.image.title="IrisVault" \
   org.opencontainers.image.description="Pokemon storage and save manipulation tool based on PKHeX." \
-  org.opencontainers.image.url="https://github.com/Chnapy/PKVault" \
-  org.opencontainers.image.source="https://github.com/Chnapy/PKVault" \
+  org.opencontainers.image.url="https://github.com/KaoreSactra/Iris-Vault" \
+  org.opencontainers.image.source="https://github.com/KaoreSactra/Iris-Vault" \
   org.opencontainers.image.version="${VERSION}" \
   org.opencontainers.image.revision="${VCS_REF}" \
   org.opencontainers.image.created="${BUILD_DATE}" \
   org.opencontainers.image.licenses="GPLv3" \
-  org.opencontainers.image.vendor="PKVault" \
+  org.opencontainers.image.vendor="IrisVault" \
   org.opencontainers.image.authors="Richard Haddad" \
   org.opencontainers.image.base.name="mcr.microsoft.com/dotnet/aspnet:10.0-alpine"
 
@@ -336,7 +336,7 @@ RUN mkdir -p /var/log/supervisord /var/log/nginx /var/run/nginx \
   && chown -R 755 /var/log/nginx /var/run/nginx \
   && chmod -R 755 /var/log/supervisord
 
-ENV PKVAULT_PATH=/pkvault
+ENV IRISVAULT_PATH=/irisvault
 
 COPY --from=backend-publish /app/publish /app/backend
 COPY --from=frontend-publish /app/dist /app/frontend
@@ -344,7 +344,7 @@ COPY --from=frontend-publish /app/dist /app/frontend
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY supervisord.conf /etc/supervisor/conf.d/supervisord.conf
 
-VOLUME [ "/pkvault" ]
+VOLUME [ "/irisvault" ]
 
 EXPOSE 3000
 

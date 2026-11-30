@@ -1,5 +1,5 @@
 
-namespace PKVault.Core.settings.routes;
+namespace IrisVault.Core.settings.routes;
 
 [Route("api/[controller]")]
 public class SettingsController(DataService dataService, ISettingsService settingsService, IFileIOService fileIOService, ISessionService sessionService)

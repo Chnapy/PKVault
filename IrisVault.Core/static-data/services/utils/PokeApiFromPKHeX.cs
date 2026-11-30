@@ -3,7 +3,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public partial class PokeApiFromPKHeX
 {

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <!-- <OutputType>Exe</OutputType> -->
-    <RootNamespace>PKVault.Core</RootNamespace>
+    <RootNamespace>IrisVault.Core</RootNamespace>
     <!-- <PublishAot>true</PublishAot> -->
     <!-- <IsAotCompatible>true</IsAotCompatible> -->
     

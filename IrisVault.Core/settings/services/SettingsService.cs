@@ -5,7 +5,7 @@ using Microsoft.Extensions.DependencyInjection;
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface ISettingsService
 {
@@ -22,7 +22,7 @@ public interface ISettingsService
  */
 public class SettingsService(IServiceProvider sp) : ISettingsService
 {
-    public static string FilePath => MatcherUtil.NormalizePath(Path.Combine(Directory.GetCurrentDirectory(), "./config/pkvault.json"));
+    public static string FilePath => MatcherUtil.NormalizePath(Path.Combine(Directory.GetCurrentDirectory(), "./config/irisvault.json"));
     public static readonly string DefaultLanguage = "en";
     public static readonly string[] AllowedLanguages = [DefaultLanguage, "fr", "de", "es", "es-419", "pt-br", "zh-hant", "it"]; //GameLanguage.AllSupportedLanguages.ToArray();
     private static readonly SemaphoreSlim semaphore = new(1);
@@ -211,14 +211,14 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
         {
             return Path.GetFullPath(
                 // expected in Docker monolith context
-                EnvUtil.PKVAULT_PATH
+                EnvUtil.IRISVAULT_PATH
                 // expected in flatpak context
                 ?? EnvUtil.XDG_DATA_HOME
                 // expected in all other linux contexts
                 ?? Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)
                     ?? "~/",
-                    "pkvault"
+                    "irisvault"
                 )
             );
         }
@@ -229,7 +229,7 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
                 Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)
                     ?? "~/",
-                    "pkvault"
+                    "irisvault"
                 )
             );
         }
@@ -315,11 +315,11 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
     private static RuntimeSystem GetRuntimeSystem()
     {
 #if DEBUG
-        if (System.Diagnostics.Process.GetCurrentProcess().MainModule?.ModuleName == "PKVault.Backend.exe")
+        if (System.Diagnostics.Process.GetCurrentProcess().MainModule?.ModuleName == "IrisVault.Backend.exe")
             return RuntimeSystem.DOCKER;
 #endif
 
-        if (!string.IsNullOrEmpty(EnvUtil.PKVAULT_PATH))
+        if (!string.IsNullOrEmpty(EnvUtil.IRISVAULT_PATH))
             return RuntimeSystem.DOCKER;
 
         if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
@@ -408,7 +408,7 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
         return SourceProvider.GithubRelease;
     }
 
-    // Migrate Flatpak org.chnapy.pkvault -> io.github.chnapy.pkvault, if relevant
+    // Migrate Flatpak org.chnapy.pkvault -> io.github.kaoresactra.irisvault, if relevant
     public static void FlatpakMigrateIfAny()
     {
         var dataToMigrate = GetFlatpakDataToMigrate();
@@ -435,7 +435,7 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
             MatcherUtil.NormalizePath(Path.Combine(
                 Directory.GetCurrentDirectory(),
                 GetDefaultSettingsMutable().DB_PATH,
-                "pkvault.db"
+                "irisvault.db"
             ))
         );
         if (dbAlreadyExists)

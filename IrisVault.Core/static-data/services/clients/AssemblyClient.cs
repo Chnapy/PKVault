@@ -4,7 +4,7 @@ using System.Reflection;
 using System.Text.Json;
 using System.Text.Json.Serialization.Metadata;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public partial class AssemblyClient
 {
@@ -70,7 +70,7 @@ public partial class AssemblyClient
     private Stream GetResourceFromAssembly(List<string> fileParts)
     {
         List<string> assemblyParts = [
-            "PKVault.Core",
+            "IrisVault.Core",
             ..fileParts
         ];
 

@@ -1,12 +1,12 @@
-# PKVault.Mobile
+# IrisVault.Mobile
 
 Mobile package for Android app (x64/arm64).
 
-All PKVault logic is in [PKVault.Core](../PKVault.Core/README.md), which is used by this package.
+All Iris Vault logic is in [IrisVault.Core](../IrisVault.Core/README.md), which is used by this package.
 Checkout Core documentation before working here.
 
-Dependencies & versions can be found in [PKVault.Mobile.csproj](./PKVault.Mobile.csproj).
-PKVault.Mobile is based on MAUI.
+Dependencies & versions can be found in [IrisVault.Mobile.csproj](./IrisVault.Mobile.csproj).
+IrisVault.Mobile is based on MAUI.
 
 ## Dev
 
@@ -22,7 +22,7 @@ dotnet build -t:InstallAndroidDependencies
 Once the emulator is started:
 
 ```sh
-dotnet run --project PKVault.Mobile
+dotnet run --project IrisVault.Mobile
 # or
 make mobile-run
 ```

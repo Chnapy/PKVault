@@ -6,7 +6,7 @@ using System.Text.Json.Serialization;
 using System.Text.Json.Serialization.Metadata;
 using DiffPlex.Renderer;
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
 public abstract class StaticDataGenerator<D>(

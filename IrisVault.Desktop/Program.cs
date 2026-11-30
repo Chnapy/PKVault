@@ -10,10 +10,10 @@ using Microsoft.AspNetCore.StaticFiles;
 using Microsoft.Extensions.DependencyInjection;
 using Photino.NET;
 using Photino.NET.Server;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
-namespace PKVault.Desktop;
+namespace IrisVault.Desktop;
 
 class Program
 {
@@ -22,7 +22,7 @@ class Program
     private static readonly bool MacOS = RuntimeInformation.IsOSPlatform(OSPlatform.OSX);
 
     private static readonly Assembly Assembly = Assembly.GetExecutingAssembly();
-    private static readonly string AssemblyStaticPrefix = "PKVault.Desktop.Resources.wwwroot.";
+    private static readonly string AssemblyStaticPrefix = "IrisVault.Desktop.Resources.wwwroot.";
 
     private static IFileChooser fileChooser = new DefaultFileChooser();
 
@@ -270,7 +270,7 @@ class Program
 
     private static string? LoadAppIcon()
     {
-        var tmpIconFilepath = Path.Combine(Path.GetTempPath(), $"pkvault-icon.png");
+        var tmpIconFilepath = Path.Combine(Path.GetTempPath(), $"irisvault-icon.png");
 
         try
         {

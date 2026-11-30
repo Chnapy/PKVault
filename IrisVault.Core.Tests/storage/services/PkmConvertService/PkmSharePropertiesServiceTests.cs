@@ -1,6 +1,6 @@
 using Moq;
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 
 /**
  * Regression tests for #239: Gen 3-only ribbon sets weren't copied by SharePropertiesTo.

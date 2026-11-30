@@ -1,7 +1,7 @@
 
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class PK4Converter(PKMConverterUtils utils)
 {

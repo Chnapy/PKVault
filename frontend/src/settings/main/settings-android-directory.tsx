@@ -28,15 +28,15 @@ export const SettingsAndroidDirectory: React.FC = () => {
         return null;
 
     const nextPath = nextPath_ ?? settings.appDirectory;
-    const initialPath = '/data/data/io.github.chnapy.pkvault';
+    const initialPath = '/data/data/io.github.kaoresactra.irisvault';
 
     return <UIFormCard
         onSubmit={async e => {
             e.preventDefault();
             e.stopPropagation();
 
-            await desktopMessage.androidPkvaultDirectory!({
-                type: DesktopMessageType.ANDROID_PKVAULT_DIRECTORY,
+            await desktopMessage.androidIrisVaultDirectory!({
+                type: DesktopMessageType.ANDROID_IRISVAULT_DIRECTORY,
                 id: 0,
                 directoryOnly: true,
                 basePath: nextPath,
@@ -61,7 +61,7 @@ export const SettingsAndroidDirectory: React.FC = () => {
             >
                 <UIPathButton
                     value={nextPath}
-                    pkvaultPath={settings.appDirectory}
+                    irisVaultPath={settings.appDirectory}
                     uploadPath={settings.savesUploadsPath}
                     icons={null}
                     onClick={async e => {

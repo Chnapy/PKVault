@@ -1,4 +1,4 @@
-namespace PKVault.Core.warnings.routes;
+namespace IrisVault.Core.warnings.routes;
 
 [Route("api/[controller]")]
 public class WarningsController(WarningsService warningsService)

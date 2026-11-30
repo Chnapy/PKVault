@@ -1,7 +1,7 @@
 using Microsoft.Extensions.FileSystemGlobbing;
 using Microsoft.Extensions.FileSystemGlobbing.Abstractions;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 // TODO complete refacto for testability
 public class MatcherUtil

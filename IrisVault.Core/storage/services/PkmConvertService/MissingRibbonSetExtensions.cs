@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 /**
  * PKHeX has no Copy* helper for the Gen 3-only ribbon sets, unlike the rest.

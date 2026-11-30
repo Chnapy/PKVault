@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "PKVault.Backend": {
+    "IrisVault.Backend": {
       "commandName": "Project",
       "launchBrowser": true,
       "launchUrl": "http://localhost:5173/",

@@ -1,5 +1,5 @@
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public record DesktopFetchRequestInit(
     string method,
@@ -20,7 +20,7 @@ public enum DesktopMessageType
 {
     FILE_EXPLORE,
     OPEN_FOLDER,
-    ANDROID_PKVAULT_DIRECTORY
+    ANDROID_IRISVAULT_DIRECTORY
 }
 
 public record DesktopMessageRequest

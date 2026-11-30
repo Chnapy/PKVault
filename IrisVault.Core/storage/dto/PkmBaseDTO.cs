@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public abstract record PkmBaseDTO(
     string Id,

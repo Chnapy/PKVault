@@ -17,14 +17,14 @@ Recomenda-se colocar o executável `Iris Vault.exe` em uma pasta dedicada.
 
 No Linux, a pasta utilizada é uma das seguintes:
 
-- `/home/$USER/Documents/pkvault`
-- `/home/$USER/.var/app/io.github.chnapy.pkvault/data` - esperado ao usar a versão Flatpak
+- `/home/$USER/Documents/irisvault`
+- `/home/$USER/.var/app/io.github.kaoresactra.irisvault/data` - esperado ao usar a versão Flatpak
 
-No macOS, a pasta utilizada é `/Users/$USER/Documents/pkvault`.
+No macOS, a pasta utilizada é `/Users/$USER/Documents/irisvault`.
 
 Você encontrará os seguintes arquivos:
 
-- `config/pkvault.json` - O arquivo de configuração do Iris Vault
+- `config/irisvault.json` - O arquivo de configuração do Iris Vault
 - `storage/` - Pasta para arquivos PK de Pokémon armazenados (ex: `storage/3/0132 - DITTO - xxxxx.pk3`)
 - `db/` - Pasta para dados do Iris Vault
 - `backup/` - Pasta para backups (formato padrão `.zip`)

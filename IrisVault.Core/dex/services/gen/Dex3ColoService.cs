@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class Dex3ColoService(SAV3Colosseum save) : DexGenService(save)
 {

@@ -40,7 +40,7 @@ export const StorageAtlas: React.FC = () => {
         .filter(box => box.type !== BoxType.Inventory)
         .sort((b1, b2) => b1.order - b2.order);
 
-    // a PKVault slot holds one variant per generation, a save slot a single pokemon
+    // a Iris Vault slot holds one variant per generation, a save slot a single pokemon
     const getSlotPkms = (boxId: number, slot: number): (PkmVariantDTO | PkmSaveDTO)[] => {
         const value = pkmIndexQuery.data?.data.byBox[ boxId ]?.[ slot ];
         return Array.isArray(value) ? value : [ value ].filter(filterIsDefined);
@@ -54,7 +54,7 @@ export const StorageAtlas: React.FC = () => {
     const allIds = content.flatMap(({ slots }) => slots.flatMap(pkms => pkms.map(pkm => pkm.id)));
     const alerts = useAtlasAlerts(saveId, allIds, filter === 'alerts');
 
-    // attachment of a save pokemon is known by PKVault variants
+    // attachment of a save pokemon is known by Iris Vault variants
     const variantsIndexQuery = usePkmVariantIndex();
 
     const isAttached = (pkm: PkmVariantDTO | PkmSaveDTO) => saveId === null

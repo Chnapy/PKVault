@@ -17,14 +17,14 @@ It is recommended to place the Iris Vault.exe executable in a dedicated folder.
 
 On Linux, folder used is one of:
 
-- `/home/$USER/Documents/pkvault`
-- `/home/$USER/.var/app/io.github.chnapy.pkvault/data` - expected with flatpak file
+- `/home/$USER/Documents/irisvault`
+- `/home/$USER/.var/app/io.github.kaoresactra.irisvault/data` - expected with flatpak file
 
-On macOS, folder used is `/Users/$USER/Documents/pkvault`.
+On macOS, folder used is `/Users/$USER/Documents/irisvault`.
 
 You will find the following files:
 
-- `config/pkvault.json` - The Iris Vault configuration file
+- `config/irisvault.json` - The Iris Vault configuration file
 - `storage/` - Folder for PK files of stored pokémon (ex: `storage/3/0132 - DITTO - xxxxx.pk3`)
 - `db/` - Folder for Iris Vault data
 - `backup/` - Folder for backups (standard `.zip` format)

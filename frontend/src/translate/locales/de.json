@@ -184,7 +184,7 @@
   "notifications.warnings.pkm-variant": "Pokemon {{speciesName}} in Box {{boxId}} Slot {{boxSlot}} wurde im verknüpften Spielstand nicht gefunden.",
   "notifications.warnings.save-changed": "Achtung, der Spielstand {{saveName}} wurde von einem anderen Programm geändert.\nDas Speichern deiner Änderungen kann diese externen Änderungen überschreiben.\nDatei: {{path}}",
   "notifications.warnings.update": "Neue Iris Vault-Version verfügbar: {{variant}}",
-  "pkvault.description": "Zentrale Lagerung",
+  "irisvault.description": "Zentrale Lagerung",
   "save.controls-label": "Spiel wechseln",
   "save.controls-label-details": "Alle Spiele anzeigen",
   "save.edit.duplicate.default": "Verwende die Datei mit der längsten Spielzeit",

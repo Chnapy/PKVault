@@ -1,6 +1,6 @@
-﻿using PKVault.Core;
+﻿using IrisVault.Core;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public partial class MainPage : ContentPage
 {

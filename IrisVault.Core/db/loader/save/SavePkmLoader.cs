@@ -1,7 +1,7 @@
 using System.Collections.Immutable;
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface ISavePkmLoader
 {

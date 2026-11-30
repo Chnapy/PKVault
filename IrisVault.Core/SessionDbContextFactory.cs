@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore.Design;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class SessionDbContextFactory : IDesignTimeDbContextFactory<SessionDbContext>
 {

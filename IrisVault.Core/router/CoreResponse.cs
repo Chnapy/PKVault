@@ -1,7 +1,7 @@
 
 using Microsoft.Extensions.Primitives;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface ICoreResponse
 {

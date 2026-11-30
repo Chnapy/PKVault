@@ -1,4 +1,4 @@
-﻿namespace PKVault.Mobile;
+﻿namespace IrisVault.Mobile;
 
 public partial class AppShell : Shell
 {

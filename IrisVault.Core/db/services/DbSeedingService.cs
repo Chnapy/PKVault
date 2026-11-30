@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface IDbSeedingService
 {

@@ -1,6 +1,6 @@
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class LegacyPkmVersionNormalize(
     LegacyPkmVersionLoader loader, Dictionary<ushort, StaticEvolve> evolves

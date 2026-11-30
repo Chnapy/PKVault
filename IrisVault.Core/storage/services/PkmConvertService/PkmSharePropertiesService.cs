@@ -1,7 +1,7 @@
 using PKHeX.Core;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public interface IPkmSharePropertiesService
 {

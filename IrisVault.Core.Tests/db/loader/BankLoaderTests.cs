@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Moq;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class BankLoaderTests : IAsyncDisposable
 {

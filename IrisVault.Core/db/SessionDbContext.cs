@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Serilog;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class SessionDbContext(
     ISessionServiceMinimal sessionService, IDbSeedingService dbSeedingService
@@ -36,7 +36,7 @@ public class SessionDbContext(
             // ignore not relevant warning "PRAGMA foreign_keys = 0" in migrations
             .ConfigureWarnings(w => w.Ignore(RelationalEventId.NonTransactionalMigrationOperationWarning))
             .EnableDetailedErrors()
-            // PKVault does not contain any sensitive data
+            // Iris Vault does not contain any sensitive data
             .EnableSensitiveDataLogging()
             .UseAsyncSeeding(dbSeedingService.Seed);
 

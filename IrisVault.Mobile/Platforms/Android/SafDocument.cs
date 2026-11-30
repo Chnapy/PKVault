@@ -3,7 +3,7 @@ using Android.Content;
 using Android.Provider;
 using Uri = Android.Net.Uri;
 
-namespace PKVault.Mobile;
+namespace IrisVault.Mobile;
 
 public class SafDocument
 {

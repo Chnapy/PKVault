@@ -1,6 +1,6 @@
 using PKHeX.Core;
 
-namespace PKVault.Core;
+namespace IrisVault.Core;
 
 public class Dex8SWSHService(SAV8SWSH save) : DexGenService(save)
 {

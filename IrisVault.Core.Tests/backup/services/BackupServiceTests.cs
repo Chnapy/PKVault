@@ -4,7 +4,7 @@ using System.Text.Json;
 using System.Text;
 using System.IO.Abstractions.TestingHelpers;
 using Microsoft.Extensions.DependencyInjection;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class BackupServiceTests
 {

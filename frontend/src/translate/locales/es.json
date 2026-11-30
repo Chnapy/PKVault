@@ -184,7 +184,7 @@
   "notifications.warnings.pkm-variant": "El Pokémon {{speciesName}} de la caja {{boxId}}, hueco {{boxSlot}}, no se encuentra en la partida vinculada.",
   "notifications.warnings.save-changed": "Cuidado, el archivo de partida {{saveName}} fue actualizado por otro programa.\nGuardar tus cambios puede borrar esos cambios externos.\nArchivo: {{path}}",
   "notifications.warnings.update": "Nueva actualización de Iris Vault {{variant}}",
-  "pkvault.description": "Almacenamiento centralizado",
+  "irisvault.description": "Almacenamiento centralizado",
   "save.controls-label": "Cambiar de juego",
   "save.controls-label-details": "Ver todos los juegos",
   "save.edit.duplicate.default": "Usar el archivo con más tiempo de juego",

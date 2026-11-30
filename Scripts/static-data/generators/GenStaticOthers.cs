@@ -1,5 +1,5 @@
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 using Serilog;
 
 public class GenStaticOthers(

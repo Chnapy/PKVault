@@ -3,7 +3,7 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using Moq;
 using PKHeX.Core;
-using PKVault.Core;
+using IrisVault.Core;
 
 public class PkmConvertServiceTests
 {
