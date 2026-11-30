@@ -1,5 +1,11 @@
 .ui-card-section-control {
-    --mantine-color-body: light-dark(var(--mantine-color-white-5), var(--mantine-color-dark-7));
+    --mantine-color-body: light-dark(var(--mantine-color-white-5), rgb(255 255 255 / 4%));
 
     background-color: var(--mantine-color-body);
+}
+
+/* first section: follow the card's rounded corners instead of poking out square */
+.ui-card-section-control:first-child {
+    border-top-left-radius: var(--paper-radius);
+    border-top-right-radius: var(--paper-radius);
 }

@@ -8,6 +8,7 @@ import { UIButton, type UIButtonProps } from '../../form/button/ui-button';
 import { WithControlsIcons } from '../../interaction/controls/icons/with-controls-icons';
 import { getSelectControl } from '../../interaction/focus-controls/common-controls/select-controls';
 import { useFocusControls } from '../../interaction/focus-controls/use-focus-controls';
+import classes from './ui-header.module.css';
 
 export type UIHeaderItemProps = Pick<UIButtonProps, 'leftSection' | 'noLabelMobileScreen' | 'children'> & {
   id: string;
@@ -68,7 +69,9 @@ export const UIHeaderItem: React.FC<UIHeaderItemProps> = ({
       variant={selected ? 'filled' : 'subtle'}
       color={selected ? 'primary.6' : 'gray.0'}
       size='compact-sm'
-      h={24}
+      h={30}
+      radius='xl'
+      className={classes.navItem}
       {...focusProps}
       {...controlProps('open')}
       style={{ pointerEvents: selected ? 'none' : undefined }}
@@ -76,7 +79,7 @@ export const UIHeaderItem: React.FC<UIHeaderItemProps> = ({
       leftSection={leftSection}
       noLabelMobileScreen={noLabelMobileScreen}
     >
-      <Text fw='bold' tt='uppercase'>
+      <Text fw={600} fz='sm'>
         {children}
       </Text>
     </UIButton>

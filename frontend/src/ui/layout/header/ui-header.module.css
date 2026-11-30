@@ -4,7 +4,6 @@
     backdrop-filter: var(--iris-blur);
     border-bottom: 1px solid rgb(255 255 255 / 14%);
     margin-bottom: 0;
-    align-items: flex-start;
     position: sticky;
     top: 0;
     z-index: 10;
@@ -15,71 +14,72 @@
     --mantine-color-primary-filled-hover: var(--mantine-color-primary-7);
 }
 
-.ui-header .left {
-    display: flex;
-    padding: 8px;
-    padding-top: 6px;
-    padding-left: 6px;
-    gap: 16px;
-    z-index: 2;
-    background: transparent;
+.ui-header .bar {
+    min-width: 0;
+    width: 100%;
+}
+
+.ui-header .brand {
+    flex-shrink: 0;
+    padding: 8px 20px 8px 16px;
 }
 
 .ui-header .logo {
-    height: 48px;
-    width: 48px;
+    height: 36px;
+    width: 36px;
     border-radius: 99px;
     box-shadow: 0 0 18px var(--iris-glow);
 }
 
-.ui-header .bubble {
-    border-radius: 99px;
-    width: 12px;
-    height: 12px;
+.ui-header .logo-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: nowrap;
 }
 
-.ui-header .artifact-wrapper {
-    overflow: hidden;
-    padding-left: 1px;
-    margin-left: -1px;
-    margin-right: -150px;
-    align-self: stretch;
-    flex-shrink: 0;
-    z-index: 2;
-    pointer-events: none;
-    height: 62px;
-}
-
-.ui-header .artifact {
-    height: 100%;
-    width: 150px;
-    transform: rotate(-45deg);
-    transform-origin: bottom left;
-    pointer-events: none;
-    background: transparent;
-    box-shadow: none;
+.ui-header .logo-details h3 {
+    font-size: var(--mantine-font-size-lg);
+    letter-spacing: -0.01em;
 }
 
 .ui-header .main {
     flex-grow: 1;
-    padding-left: 150px;
+    min-width: 0;
 }
 
+/* no overflow clipping here: the active pill glow and the controller hints sit outside the buttons */
 .ui-header .first-line {
     flex-grow: 1;
-    padding-left: 60px;
-    padding-top: 2px;
-    padding-right: 2px;
-    white-space: nowrap;
+    padding: 10px 8px 12px 0;
+    row-gap: 14px;
     z-index: 1;
-    overflow-x: auto;
+}
+
+.ui-header .first-line > * {
+    white-space: nowrap;
+}
+
+.ui-header .right {
+    row-gap: 14px;
 }
 
 .ui-header .second-line {
-    padding: var(--mantine-spacing-sm);
-    padding-left: em(30px);
-    margin-left: var(--mantine-spacing-md);
-    overflow: hidden;
+    padding: 2px 8px 10px 0;
+    min-width: 0;
+}
+
+/* navigation pills: the current page wears the iris gradient and glows */
+.nav-item {
+    border-radius: 99px;
+}
+
+.nav-item[data-variant='subtle'] {
+    color: var(--mantine-color-dark-1);
+}
+
+.nav-item[data-variant='filled'] {
+    box-shadow: 0 0 18px var(--iris-glow);
 }
 
 .ui-header [data-variant="pills"] {
@@ -87,11 +87,8 @@
 }
 
 @media only screen and (max-width: em(1024px)) {
-    .ui-header .left {
-        padding-bottom: 5px;
-        padding-top: 2px;
-        padding-left: var(--mantine-spacing-sm);
-        padding-right: 0;
+    .ui-header .brand {
+        padding: 6px 8px;
     }
 
     .ui-header .logo {
@@ -101,22 +98,5 @@
 
     .ui-header .logo-details {
         display: none;
-    }
-
-    .ui-header .artifact-wrapper {
-        height: auto;
-    }
-
-    .ui-header .main {
-        padding-left: 0;
-    }
-
-    .ui-header .first-line {
-        padding-left: 48px;
-    }
-
-    .ui-header .second-line {
-        padding-left: 0;
-        margin-left: var(--mantine-spacing-sm);
     }
 }

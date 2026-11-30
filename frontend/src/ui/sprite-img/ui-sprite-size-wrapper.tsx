@@ -20,9 +20,11 @@ const switchIfEnum = function <V extends string>(v: V | number | undefined, o: R
 
 export function UISpriteSizeWrapper<T extends ReactTag>({ component: Component, speciesSize, itemSize, style, ...rest }: UISpriteSizeWrapperProps<T>) {
     // if pixel ratio is not an integer (ex: 1.25), pixelated rendering looks bad
+    // explicit 'pixelated' (not undefined): an undefined custom property is dropped by React
+    // and the sprite would then inherit the rendering of an outer wrapper (ex: 'auto' from the box grid)
     const irregularPixelRatioRendering = devicePixelRatio.toString().split('.')[ 1 ]
         ? 'auto'
-        : undefined;
+        : 'pixelated';
 
     const getSizeNumberValue = (size: number): React.CSSProperties[ 'imageRendering' ] => {
         if (size >= 1)
@@ -48,7 +50,7 @@ export function UISpriteSizeWrapper<T extends ReactTag>({ component: Component, 
                         xs: 'auto',
                         sm: 'auto',
                         md: irregularPixelRatioRendering,
-                        lg: undefined,
+                        lg: 'pixelated',
                     })
                     : undefined,
 
@@ -63,7 +65,7 @@ export function UISpriteSizeWrapper<T extends ReactTag>({ component: Component, 
                     ? switchIfEnum(itemSize, {
                         '1lh': 'auto',
                         md: irregularPixelRatioRendering,
-                        lg: undefined,
+                        lg: 'pixelated',
                     })
                     : undefined,
 

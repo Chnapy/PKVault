@@ -21,15 +21,16 @@ export const UIPokedexMainSectionHeader: React.FC<UIPokedexMainSectionHeaderProp
         {count}
     </Badge>;
 
-    return <Group justify='space-between' py='sm' wrap='nowrap' style={{ overflow: 'hidden' }}>
-        <Group wrap='nowrap' style={{ whiteSpace: 'nowrap', overflow: 'hidden' }}>
+    // wraps the counters under the title on narrow widths instead of clipping them
+    return <Group justify='space-between' py='sm' wrap='wrap' style={{ rowGap: 'var(--mantine-spacing-md)' }}>
+        <Group wrap='nowrap' style={{ whiteSpace: 'nowrap', overflow: 'hidden', flex: '1 1 auto', minWidth: 0 }}>
             {generation}
             {regions.map(region => <Badge key={region} variant='default' visibleFrom='sm'>{region}</Badge>)}
             <Divider orientation='vertical' />
             {games}
         </Group>
 
-        <Group pr='md' wrap='nowrap'>
+        <Group pr='md' gap='sm' wrap='wrap' ml='auto'>
             {renderCount(<UIPokedexIcons.Seen size='sm' />, seenCount)}
             {renderCount(<UIPokedexIcons.Caught size='sm' />, caughtCount)}
             {renderCount(<UIPokedexIcons.Owned size='sm' />, ownedCount)}

@@ -1,4 +1,4 @@
-import { Card, Center, Group, Stack } from '@mantine/core';
+import { Center, Group } from '@mantine/core';
 import { SaveIcon } from 'lucide-react';
 import React from "react";
 import { FormProvider, useForm } from 'react-hook-form';
@@ -98,8 +98,6 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
       left={left}
       right={right}
       bottom={subMenu !== 'about' && <Center>
-        <Card>
-          <Stack align='center'>
             <Group wrap='nowrap'>
               <UIButton
                 name='cancel'
@@ -115,7 +113,6 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
                 controlLabel={t('action.submit')}
                 type='submit'
                 variant='filled'
-                color='blue'
                 leftSection={<SaveIcon />}
                 loading={settingsMutation.isPending}
                 disabled={settings?.demoMode || !form.formState.isDirty}
@@ -123,8 +120,6 @@ export const SettingsPage: React.FC = withErrorCatcher('default', () => {
                 {t('action.submit')}
               </UIButton>
             </Group>
-          </Stack>
-        </Card>
       </Center>}
     />
   </FormProvider>;

@@ -21,9 +21,33 @@
     color: inherit;
 }
 
+/* the default opaque fade reads as a dark patch over glass panels: the text itself fades out under the arrows */
+.scroller .scroller-control {
+    background-image: none;
+    background-color: transparent;
+}
+
+.scroller:has(> .scroller-control[data-position='end']:not([data-hidden])) > .scroller-container {
+    mask-image: linear-gradient(to left, transparent 0, transparent 20px, #000 48px);
+}
+
+.scroller:has(> .scroller-control[data-position='start']:not([data-hidden])) > .scroller-container {
+    mask-image: linear-gradient(to right, transparent 0, transparent 20px, #000 48px);
+}
+
+.scroller:has(> .scroller-control[data-position='start']:not([data-hidden])):has(> .scroller-control[data-position='end']:not([data-hidden])) > .scroller-container {
+    mask-image: linear-gradient(to right, transparent 0, transparent 20px, #000 48px, #000 calc(100% - 48px), transparent calc(100% - 20px));
+}
+
 .paper.paper-border {
     border-color: var(--iris-glass-border);
     background-color: color-mix(in srgb, var(--mantine-color-body) 82%, transparent);
+}
+
+/* dark theme: panels are glass over the aurora */
+[data-mantine-color-scheme='dark'] .paper.paper-border {
+    background-color: var(--iris-glass-bg);
+    backdrop-filter: var(--iris-blur);
 }
 
 .tabs[data-variant='outline'][data-active='true'] {
@@ -37,6 +61,18 @@
 .button {
     flex-shrink: 0;
     box-shadow: var(--mantine-shadow-sm);
+}
+
+.button.button-gradient:not(:disabled, [data-disabled]) {
+    /* the gradient spans the transparent border too, otherwise it repeats into it and leaves seams on the sides */
+    background: var(--iris-gradient) border-box;
+    color: var(--iris-on-gradient);
+    border-color: transparent;
+}
+
+.button.button-gradient:not(:disabled, [data-disabled]):hover {
+    filter: brightness(1.06);
+    box-shadow: 0 0 18px var(--iris-glow);
 }
 
 .button .button-section:where([data-position='left']) {

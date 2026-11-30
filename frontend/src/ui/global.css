@@ -1,9 +1,38 @@
 /* stylelint-disable selector-class-pattern */
 @import url("../assets/fonts/font-face.css");
 
-* {
-  scrollbar-color: var(--mantine-color-dark-2) transparent;
-  scrollbar-width: thin;
+/* chromium / webview2: thin rounded thumb without the arrow buttons */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 18%);
+  background-clip: padding-box;
+  border: 2px solid transparent;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(255 255 255 / 30%);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* other engines (the standard properties would override the pseudo-elements in chromium) */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-color: var(--mantine-color-dark-2) transparent;
+    scrollbar-width: thin;
+  }
 }
 
 html {

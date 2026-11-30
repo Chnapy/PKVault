@@ -245,6 +245,11 @@ class Program
             .Center()
             .SetResizable(true)
             .SetIconFile(tmpIconFilepath)
+#if !DEBUG
+            // release: no browser right-click menu (back, reload, save as, print, inspect) and no F12 / Ctrl+Shift+I
+            .SetDevToolsEnabled(false)
+            .SetContextMenuEnabled(false)
+#endif
             // .RegisterCustomSchemeHandler("app", (sender, scheme, url, out contentType) =>
             // {
             //     log.LogInformation("APP => " + url);

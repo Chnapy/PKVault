@@ -1,10 +1,9 @@
 import { Group, Tooltip } from '@mantine/core';
 import { useMatches } from '@tanstack/react-router';
-import { InfoIcon, RefreshCwIcon } from 'lucide-react';
+import { RefreshCwIcon } from 'lucide-react';
 import type React from 'react';
 import { useSaveInfosScan } from '../data/sdk/save-infos/save-infos.gen';
 import { useSettingsGet } from '../data/sdk/settings/settings.gen';
-import type { DocsGenEnSlugs } from '../help/hooks/use-help-navigate';
 import { NotificationButton } from '../notification/notification-button';
 import { SettingsSubMenu } from '../settings/settings-sub-menu';
 import { BankList } from '../storage/bank/bank-list';
@@ -61,6 +60,16 @@ export const Header: React.FC = () => {
             >
                 {t('header.dex')}
             </UIHeaderItem>
+        </>}
+        right={<>
+            <UIHeaderItem
+                id={'settings' satisfies HeaderValue}
+                to={"/settings"}
+                selected={value === 'settings'}
+                label={t('header.settings')}
+            >
+                {t('header.settings')}
+            </UIHeaderItem>
 
             <Tooltip
                 multiline
@@ -82,33 +91,11 @@ export const Header: React.FC = () => {
                     fw='normal'
                     color='white'
                     variant='outline'
-                    mx='auto'
                     style={{ alignSelf: 'center' }}
                 >
                     {t('header.reload')}
                 </UIButton>
             </Tooltip>
-
-        </>}
-        right={<>
-            <UIHeaderItem
-                id='help'
-                search={{ help: 'README.md' satisfies DocsGenEnSlugs }}
-                label={t('header.help')}
-                leftSection={<InfoIcon style={{ verticalAlign: 'text-bottom' }} />}
-                noLabelMobileScreen
-            >
-                {t('header.help')}
-            </UIHeaderItem>
-
-            <UIHeaderItem
-                id={'settings' satisfies HeaderValue}
-                to={"/settings"}
-                selected={value === 'settings'}
-                label={t('header.settings')}
-            >
-                {t('header.settings')}
-            </UIHeaderItem>
 
             <NotificationButton />
         </>}

@@ -9,6 +9,11 @@
     min-height: var(--frame-border-width);
 }
 
+/* no controls to show: no strip at the bottom of the window */
+.ui-footer:empty {
+    display: none;
+}
+
 .controls {
     animation: sliding 16s linear 4s infinite alternate-reverse;
 }

@@ -94,7 +94,8 @@ export const UIStorageAtlas: React.FC<UIStorageAtlasProps> = ({
                             name={`atlas-filter-${item.id}`}
                             controlLabel={item.label}
                             aria-pressed={item.id === filter}
-                            variant={item.id === filter ? 'filled' : 'default'}
+                            variant={item.id === filter ? 'white' : 'default'}
+                            radius='xl'
                             onClick={() => onFilterChange(item.id)}
                         >
                             {item.label}
@@ -114,6 +115,7 @@ export const UIStorageAtlas: React.FC<UIStorageAtlasProps> = ({
                                 controlLabel={box.name}
                                 onClick={() => onOpenBox(box.id)}
                                 variant='default'
+                                radius='lg'
                                 w='100%'
                                 h='auto'
                                 p='md'

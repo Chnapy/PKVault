@@ -36,13 +36,13 @@ export const UISettingsContent: React.FC<UISettingsContentProps> = ({ left, righ
                 style={{ flexGrow: 1 }}
                 bdrs='md'
             >
-                <Grid.Col span={{ base: 12, md: 4 }}>
+                <Grid.Col span={{ base: 12, md: 6, lg: 5, xl: 4 }}>
                     <Stack mah='100%'>
                         {left}
                     </Stack>
                 </Grid.Col>
 
-                <Grid.Col span={{ base: 12, md: 8 }}>
+                <Grid.Col span={{ base: 12, md: 6, lg: 7, xl: 8 }}>
                     <Stack mah='100%'>
                         {right}
                     </Stack>

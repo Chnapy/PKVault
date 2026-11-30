@@ -1,7 +1,6 @@
-import { Badge, Box, Flex, Group, Paper, Stack, Title, useMatches, type MantineSpacing } from '@mantine/core';
+import { Badge, Group, Stack, Title, useMatches, type MantineSpacing } from '@mantine/core';
 import { clsx } from 'clsx';
 import React from 'react';
-import { baseTheme } from '../../base-theme';
 import { WithControlsIcons } from '../../interaction/controls/icons/with-controls-icons';
 import { FocusScope } from '../../interaction/focus/scope/focus-scope';
 import { CurrentPanelProvider } from '../../storage/storage-content/context/ui-current-panel-provider';
@@ -12,7 +11,7 @@ import classes from './ui-header.module.css';
 
 export const UIHeader: React.FC<{
     left: React.ReactNode;
-    right: React.ReactNode;
+    right?: React.ReactNode;
     sub?: React.ReactNode;
     demoMode?: boolean;
 }> = ({ left, right, sub, demoMode }) => {
@@ -20,8 +19,8 @@ export const UIHeader: React.FC<{
     const { panelProps, nodeId, childScopeId, controlIcons } = usePanelControls('header');
 
     const gap = useMatches<MantineSpacing>({
-        base: 'xs',
-        sm: 'sm'
+        base: 'sm',
+        sm: 'md'
     });
 
     return (
@@ -34,69 +33,45 @@ export const UIHeader: React.FC<{
             <CurrentPanelProvider value={'header'}>
                 <PanelProvider value='header'>
                     <FocusScope id={childScopeId} parentNodeId={nodeId}>
-                        <Flex style={{
-                            position: 'absolute',
-                            left: 0,
-                            top: 0,
-                        }}>
-                            <Paper
-                                radius={0}
-                                className={classes.left}
-                            >
-                                <img
-                                    src="/logo.svg"
-                                    className={classes.logo}
-                                />
+                        <Group className={classes.bar} gap={0} wrap='nowrap' align='center'>
+                        <Group className={classes.brand} gap='sm' wrap='nowrap'>
+                            <img
+                                src="/logo.svg"
+                                alt=""
+                                className={classes.logo}
+                            />
 
-                                <div className={classes.logoDetails}>
-                                    <Flex gap={12}>
-                                        <div className={classes.bubble} style={{ backgroundColor: baseTheme.other.game.red }} />
-                                        <div className={classes.bubble} style={{ backgroundColor: baseTheme.other.game.yellow }} />
-                                        <div className={classes.bubble} style={{ backgroundColor: baseTheme.other.game.emerald }} />
-                                    </Flex>
-                                    <Title order={2} lh={1} mt='sm'>
-                                        Iris Vault
-                                    </Title>
-                                    {demoMode && <Group justify='center' h={0}>
-                                        <Badge mx='auto' mt={-5}>DEMO</Badge>
-                                    </Group>}
-                                </div>
-                            </Paper>
-
-                            <div
-                                className={classes.artifactWrapper}
-                            >
-                                <Paper
-                                    radius={0}
-                                    className={classes.artifact}
-                                />
+                            <div className={classes.logoDetails}>
+                                <Title order={3} lh={1}>
+                                    Iris Vault
+                                </Title>
+                                {demoMode && <Badge size='xs' mt={4}>DEMO</Badge>}
                             </div>
-                        </Flex>
+                        </Group>
 
                         <Stack className={classes.main} gap={0} maw='100%'>
-                            <Group className={classes.firstLine} gap={gap} wrap='nowrap' pr='sm'>
+                            <Group className={classes.firstLine} gap={gap} wrap='wrap' pr='sm'>
                                 {left}
 
-                                {gap !== 'xs' && <Box ml='auto' />}
+                                <Group className={classes.right} gap={gap} wrap='wrap' ml='auto'>
+                                    {right}
 
-                                {right}
+                                    <UIToggleColorScheme />
+                                </Group>
                             </Group>
 
-                            <Group
+                            {sub && <Group
                                 className={classes.secondLine}
                                 c='inherit'
                                 miw={0}
                                 align='flex-start'
-                                wrap='nowrap'
+                                wrap='wrap'
                                 gap='sm'
                             >
                                 {sub}
-
-                                <UIToggleColorScheme
-                                    ml='auto'
-                                />
-                            </Group>
+                            </Group>}
                         </Stack>
+                        </Group>
                     </FocusScope>
                 </PanelProvider>
             </CurrentPanelProvider>

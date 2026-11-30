@@ -45,7 +45,8 @@ in px:
     image-rendering: var(--sprite-rendering, pixelated);
     height: var(--source-real-height-px);
     width: var(--source-real-width-px);
-    transform: scale(var(--scale));
+    /* zoom instead of transform: a scaled layer inside a glass (backdrop-filter) panel is rasterized at 1x and stretched, which blurs the pixel art */
+    zoom: var(--scale);
     pointer-events: none;
 }
 

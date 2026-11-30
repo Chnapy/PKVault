@@ -21,11 +21,19 @@ export const theme = mergeThemeOverrides(
         defaultProps: {
           shadow: 'sm',
           withBorder: true,
+          radius: 'lg',
         },
+        classNames: (theme, props) => ({
+          root: clsx(
+            classes.paper,
+            props.withBorder !== false && classes.paperBorder
+          ),
+        }),
       }),
       Scroller: Scroller.extend({
         classNames: (theme, props) => ({
           root: classes.scroller,
+          container: classes.scrollerContainer,
           control: classes.scrollerControl,
           chevron: classes.scrollerChevron,
         }),
@@ -40,7 +48,13 @@ export const theme = mergeThemeOverrides(
           variant: 'default',
         },
         classNames: (theme, props) => ({
-          root: classes.button,
+          root: clsx(
+            classes.button,
+            // primary filled buttons use the iris gradient, other colors keep their own fill
+            props.variant === 'filled'
+            && (!props.color || String(props.color).startsWith('primary'))
+            && classes.buttonGradient
+          ),
           section: classes.buttonSection,
         }),
       }),
@@ -51,7 +65,7 @@ export const theme = mergeThemeOverrides(
       }),
       Badge: Badge.extend({
         defaultProps: {
-          bdrs: 'md',
+          bdrs: 'xl',
         },
         classNames: (theme, props) => ({
           root: classes.badge,

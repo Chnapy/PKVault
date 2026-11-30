@@ -37,7 +37,7 @@
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    border-radius: var(--mantine-radius-sm);
+    border-radius: var(--mantine-radius-xs);
     background: var(--iris-slot-bg);
 }
 

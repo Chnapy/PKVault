@@ -20,9 +20,13 @@
     border: 1px dashed color-mix(in srgb, var(--iris-pink), transparent 45%);
 }
 
+.item:not([data-main='true'], [data-destination='true']):hover {
+    background-color: rgb(255 255 255 / 4%);
+}
+
 .item[data-main='true'] {
-    border-color: var(--focus-color-1);
-    background-color: color-mix(in srgb, var(--mantine-color-primary-6), transparent 78%);
+    border-color: color-mix(in srgb, var(--iris-lilac), transparent 55%);
+    background-color: color-mix(in srgb, var(--iris-lilac), transparent 84%);
 }
 
 .item[data-destination='true'] {

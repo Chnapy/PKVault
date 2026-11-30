@@ -7,8 +7,9 @@
     position: relative;
     height: auto;
     padding: 0;
-
-    /* font-size: 1rem; */
+    border-radius: var(--iris-radius-slot);
+    box-shadow: inset 0 0 0 1px var(--iris-glass-border);
+    transition: transform 0.12s ease, box-shadow 0.2s ease;
 }
 
 .species {
@@ -26,7 +27,8 @@
 }
 
 .ui-pokedex-item .button[data-selected="true"] {
-    outline: 4px solid var(--focus-color-1);
+    outline: 2px solid var(--focus-color-1);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--iris-cyan), transparent 65%), 0 0 18px var(--iris-glow);
 }
 
 .ui-pokedex-item .button[data-selected="true"]:not([data-disabled="true"]),
