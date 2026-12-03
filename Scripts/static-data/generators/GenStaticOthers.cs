@@ -477,7 +477,7 @@ public class GenStaticOthers(
         return Enum.GetValues<EntityContext>()
             .Where(e => e.IsValid)
             .Select(e => BlankSaveFile.Get(e).BlankPKM)
-            .SelectMany(RibbonInfo.GetRibbonInfo)
+            .SelectMany(pkm => RibbonInfo.GetRibbonInfo(pkm, canWrite: false))
             .Select(r =>
             {
                 if (r.Type == RibbonValueType.Boolean)
