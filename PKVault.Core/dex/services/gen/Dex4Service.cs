@@ -49,80 +49,71 @@ public class Dex4Service(SAV4 save) : DexGenService(save)
         if (!save.Personal.IsPresentInGame(payload.Species, payload.Form))
             return;
 
-        if (payload.IsSeen)
-        {
-            save.Dex.SetSeen(payload.Species, true);
-            save.Dex.SetSeenGender(payload.Species, (byte)payload.Gender);
-        }
+        var dex = save.Dex;
+        var species = payload.Species;
+        var pi = save.Personal[species];
 
         if (payload.IsCaught)
-            save.Dex.SetCaught(payload.Species, true);
-
-        var forms = save.Dex.GetForms(payload.Species);
-        if (!forms.Contains(payload.Form) && payload.IsSeen)
-        {
-            forms = [.. forms, payload.Form];
-            // forms array should be cleaned (remove 255 values and duplicates)
-            forms = [.. forms.Where(f => f != byte.MaxValue).Distinct().Order()];
-            save.Dex.SetForms(payload.Species, forms);
-        }
+            dex.SetCaught(species, true);
 
         if (payload.IsSeen)
         {
-            SetDexForms(payload.Species, payload.Form, (byte)payload.Gender);
-        }
+            dex.SetSeen(species, true);
+            dex.SetSeenGenderNeither(species);
 
-        var safeLanguages = payload.Languages.Where(AllLanguages.Contains);
-        if (!safeLanguages.Any())
-        {
-            safeLanguages = [GetSaveLanguage()];
-        }
+            // if (LB_Gender.Items.Count != 0)
+            // {
+            // var femaleFirst = LB_Gender.Items[0].ToString() == FEMALE;
+            var femaleFirst = pi.Gender == PersonalInfo.RatioMagicFemale || dex.GetSeenGenderFirst(species) == 1;
+            var firstGender = femaleFirst ? (byte)1 : (byte)0;
+            dex.SetSeenGenderNewFlag(species, firstGender);
+            if (pi.IsDualGender)
+                dex.SetSeenGenderSecond(species, firstGender ^ 1);
+            // }
 
-        foreach (var lang in safeLanguages)
-        {
-            var langIndex = AllLanguages.IndexOf(lang);
-            save.Dex.SetLanguage(payload.Species, langIndex);
+            if (dex.HasLanguage(species))
+            {
+                // var langCount = 6;
+                var safeLanguages = payload.Languages.Where(AllLanguages.Contains);
+                if (!safeLanguages.Any())
+                {
+                    safeLanguages = [GetSaveLanguage()];
+                }
+
+                foreach (var lang in safeLanguages)
+                {
+                    var langIndex = AllLanguages.IndexOf(lang);
+                    dex.SetLanguageBitIndex(species, langIndex, true);
+                }
+            }
+
+            var forms = dex.GetForms(species);
+            if (forms.Length != 0)
+            {
+                string[] formNames = GetFormNames4Dex(species);
+
+                var FORM_NONE = byte.MaxValue;
+
+                // var items = LB_Form.Items;
+                var items = forms
+                    .Where(z => z != FORM_NONE && z < forms.Length).Distinct()
+                    .Select((_, i) => formNames[forms[i]]).ToList();
+
+                Span<byte> arr = stackalloc byte[items.Count];
+                for (int i = 0; i < items.Count; i++)
+                    arr[i] = (byte)formNames.IndexOf(items[i]); // shouldn't ever fail
+
+                dex.SetForms(species, arr);
+            }
+
         }
     }
 
-    private void SetDexForms(ushort species, byte form, byte gender)
+    private static string[] GetFormNames4Dex(ushort species)
     {
-        static bool TryInsertForm(Span<byte> forms, byte form)
-        {
-            if (forms.IndexOf(form) >= 0)
-                return false; // already in list
-
-            var FORM_NONE = byte.MaxValue;
-
-            // insert at first empty
-            var index = forms.IndexOf(FORM_NONE);
-            if (index < 0)
-                return false; // no free slots?
-
-            forms[index] = form;
-            return true;
-        }
-
-        if (species == (ushort)Species.Unown)
-        {
-            save.Dex.AddUnownForm(form);
-            return;
-        }
-
-        var forms = save.Dex.GetForms(species);
-        if (forms.Length == 0)
-            return;
-
-        if (species == (ushort)Species.Pichu && save is SAV4HGSS)
-        {
-            var formID = form == 1 ? (byte)2 : gender;
-            if (TryInsertForm(forms, formID))
-                save.Dex.SetForms(species, forms);
-        }
-        else
-        {
-            if (TryInsertForm(forms, form))
-                save.Dex.SetForms(species, forms);
-        }
+        string[] formNames = FormConverter.GetFormList(species, GameInfo.Strings.types, GameInfo.Strings.forms, EntityContext.Gen4);
+        if (species == (int)Species.Pichu)
+            formNames = [Zukan4.MALE, Zukan4.FEMALE, formNames[1]]; // Spiky
+        return formNames;
     }
 }
