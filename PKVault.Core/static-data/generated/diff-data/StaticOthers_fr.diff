@@ -1,2 +1,5520 @@
 --- This file displays changes of StaticOthers_fr compressed file from previous changes
 
+--- ..\PKVault.Core\static-data\generated\diff-data\StaticOthers_fr.diff
++++ ..\PKVault.Core\static-data\generated\diff-data\StaticOthers_fr.diff
+@@ -197,7 +197,9 @@
+       "isGameVersion": true,
+       "children": [],
+       "generation": 3,
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -776,7 +778,9 @@
+       "isGameVersion": true,
+       "children": [],
+       "generation": 9,
+-      "region": [],
++      "region": [
++        "Kalos"
++      ],
+       "pokedexes": [
+         "national",
+         "lumiose-city",
+@@ -1025,7 +1029,9 @@
+       "name": "Colosseum",
+       "isGameVersion": true,
+       "children": [],
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -1038,7 +1044,9 @@
+       "name": "XD",
+       "isGameVersion": true,
+       "children": [],
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -1397,7 +1405,8 @@
+       "generation": 3,
+       "region": [
+         "Hoenn",
+-        "Kanto"
++        "Kanto",
++        "Orre"
+       ],
+       "pokedexes": [
+         "national",
+@@ -1576,7 +1585,8 @@
+         53
+       ],
+       "region": [
+-        "Paldea"
++        "Paldea",
++        "Kalos"
+       ],
+       "pokedexes": [
+         "national",
+@@ -14284,8 +14294,10 @@
+       "dataUntilGeneration": [
+         {
+           "untilGeneration": 99,
+-          "type": 1,
+-          "category": 2
++          "type": 16,
++          "category": 1,
++          "power": 100,
++          "accuracy": 100
+         }
+       ]
+     }
+@@ -46593,7 +46605,7 @@
+       "absolite-z": {
+         "id": "absolite-z",
+         "name": "Absolite Z",
+-        "sprite": ""
++        "sprite": "sprites/items/absolite-z.png"
+       },
+       "grip-claw": {
+         "id": "grip-claw",
+@@ -46618,7 +46630,7 @@
+       "skarmorite": {
+         "id": "skarmorite",
+         "name": "Airmurite",
+-        "sprite": ""
++        "sprite": "sprites/items/skarmorite.png"
+       },
+       "alakazite": {
+         "id": "alakazite",
+@@ -46633,12 +46645,12 @@
+       "skrelp-kelp": {
+         "id": "skrelp-kelp",
+         "name": "Algue de Venalgue",
+-        "sprite": ""
++        "sprite": "sprites/items/skrelp-kelp.png"
+       },
+       "feraligite": {
+         "id": "feraligite",
+         "name": "Aligatueurite",
+-        "sprite": ""
++        "sprite": "sprites/items/feraligite.png"
+       },
+       "aloraichium-z--held": {
+         "id": "aloraichium-z--held",
+@@ -46658,7 +46670,7 @@
+       "greninjite": {
+         "id": "greninjite",
+         "name": "Amphinolite",
+-        "sprite": ""
++        "sprite": "sprites/items/greninjite.png"
+       },
+       "up-grade": {
+         "id": "up-grade",
+@@ -46668,7 +46680,7 @@
+       "pineapple": {
+         "id": "pineapple",
+         "name": "Ananas",
+-        "sprite": ""
++        "sprite": "sprites/items/pineapple.png"
+       },
+       "burn-heal": {
+         "id": "burn-heal",
+@@ -46803,157 +46815,157 @@
+       "auspicious-armor": {
+         "id": "auspicious-armor",
+         "name": "Armure de la Fortune",
+-        "sprite": ""
++        "sprite": "sprites/items/auspicious-armor.png"
+       },
+       "malicious-armor": {
+         "id": "malicious-armor",
+         "name": "Armure de la Rancune",
+-        "sprite": ""
++        "sprite": "sprites/items/malicious-armor.png"
+       },
+       "armorite-ore": {
+         "id": "armorite-ore",
+         "name": "Armurium",
+-        "sprite": ""
++        "sprite": "sprites/items/armorite-ore.png"
+       },
+       "bold-mint": {
+         "id": "bold-mint",
+         "name": "Aromate Assuré",
+-        "sprite": ""
++        "sprite": "sprites/items/bold-mint.png"
+       },
+       "brave-mint": {
+         "id": "brave-mint",
+         "name": "Aromate Brave",
+-        "sprite": ""
++        "sprite": "sprites/items/brave-mint.png"
+       },
+       "calm-mint": {
+         "id": "calm-mint",
+         "name": "Aromate Calme",
+-        "sprite": ""
++        "sprite": "sprites/items/calm-mint.png"
+       },
+       "quiet-mint": {
+         "id": "quiet-mint",
+         "name": "Aromate Discret",
+-        "sprite": ""
++        "sprite": "sprites/items/quiet-mint.png"
+       },
+       "mild-mint": {
+         "id": "mild-mint",
+         "name": "Aromate Doux",
+-        "sprite": ""
++        "sprite": "sprites/items/mild-mint.png"
+       },
+       "rash-mint": {
+         "id": "rash-mint",
+         "name": "Aromate Foufou",
+-        "sprite": ""
++        "sprite": "sprites/items/rash-mint.png"
+       },
+       "gentle-mint": {
+         "id": "gentle-mint",
+         "name": "Aromate Gentil",
+-        "sprite": ""
++        "sprite": "sprites/items/gentle-mint.png"
+       },
+       "jolly-mint": {
+         "id": "jolly-mint",
+         "name": "Aromate Jovial",
+-        "sprite": ""
++        "sprite": "sprites/items/jolly-mint.png"
+       },
+       "lax-mint": {
+         "id": "lax-mint",
+         "name": "Aromate Lâche",
+-        "sprite": ""
++        "sprite": "sprites/items/lax-mint.png"
+       },
+       "impish-mint": {
+         "id": "impish-mint",
+         "name": "Aromate Malin",
+-        "sprite": ""
++        "sprite": "sprites/items/impish-mint.png"
+       },
+       "sassy-mint": {
+         "id": "sassy-mint",
+         "name": "Aromate Malpoli",
+-        "sprite": ""
++        "sprite": "sprites/items/sassy-mint.png"
+       },
+       "naughty-mint": {
+         "id": "naughty-mint",
+         "name": "Aromate Mauvais",
+-        "sprite": ""
++        "sprite": "sprites/items/naughty-mint.png"
+       },
+       "modest-mint": {
+         "id": "modest-mint",
+         "name": "Aromate Modeste",
+-        "sprite": ""
++        "sprite": "sprites/items/modest-mint.png"
+       },
+       "naive-mint": {
+         "id": "naive-mint",
+         "name": "Aromate Naïf",
+-        "sprite": ""
++        "sprite": "sprites/items/naive-mint.png"
+       },
+       "hasty-mint": {
+         "id": "hasty-mint",
+         "name": "Aromate Pressé",
+-        "sprite": ""
++        "sprite": "sprites/items/hasty-mint.png"
+       },
+       "careful-mint": {
+         "id": "careful-mint",
+         "name": "Aromate Prudent",
+-        "sprite": ""
++        "sprite": "sprites/items/careful-mint.png"
+       },
+       "relaxed-mint": {
+         "id": "relaxed-mint",
+         "name": "Aromate Relax",
+-        "sprite": ""
++        "sprite": "sprites/items/relaxed-mint.png"
+       },
+       "adamant-mint": {
+         "id": "adamant-mint",
+         "name": "Aromate Rigide",
+-        "sprite": ""
++        "sprite": "sprites/items/adamant-mint.png"
+       },
+       "lonely-mint": {
+         "id": "lonely-mint",
+         "name": "Aromate Solo",
+-        "sprite": ""
++        "sprite": "sprites/items/lonely-mint.png"
+       },
+       "serious-mint": {
+         "id": "serious-mint",
+         "name": "Aromate Sérieux",
+-        "sprite": ""
++        "sprite": "sprites/items/serious-mint.png"
+       },
+       "timid-mint": {
+         "id": "timid-mint",
+         "name": "Aromate Timide",
+-        "sprite": ""
++        "sprite": "sprites/items/timid-mint.png"
+       },
+       "white-dish": {
+         "id": "white-dish",
+         "name": "Assiette Blanche",
+-        "sprite": ""
++        "sprite": "sprites/items/white-dish.png"
+       },
+       "blue-dish": {
+         "id": "blue-dish",
+         "name": "Assiette Bleue",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-dish.png"
+       },
+       "yellow-dish": {
+         "id": "yellow-dish",
+         "name": "Assiette Jaune",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-dish.png"
+       },
+       "orange-dish": {
+         "id": "orange-dish",
+         "name": "Assiette Orange",
+-        "sprite": ""
++        "sprite": "sprites/items/orange-dish.png"
+       },
+       "red-dish": {
+         "id": "red-dish",
+         "name": "Assiette Rouge",
+-        "sprite": ""
++        "sprite": "sprites/items/red-dish.png"
+       },
+       "green-dish": {
+         "id": "green-dish",
+         "name": "Assiette Verte",
+-        "sprite": ""
++        "sprite": "sprites/items/green-dish.png"
+       },
+       "blunder-policy": {
+         "id": "blunder-policy",
+         "name": "Assurance Échec",
+-        "sprite": ""
++        "sprite": "sprites/items/blunder-policy.png"
+       },
+       "x-sp-atk": {
+         "id": "x-sp-atk",
+@@ -46998,7 +47010,7 @@
+       "avocado": {
+         "id": "avocado",
+         "name": "Avocat",
+-        "sprite": ""
++        "sprite": "sprites/items/avocado.png"
+       },
+       "flyinium-z--held": {
+         "id": "flyinium-z--held",
+@@ -47013,27 +47025,27 @@
+       "hatenna-dust": {
+         "id": "hatenna-dust",
+         "name": "Babiole de Bibichut",
+-        "sprite": ""
++        "sprite": "sprites/items/hatenna-dust.png"
+       },
+       "happiny-dust": {
+         "id": "happiny-dust",
+         "name": "Babiole de Ptiravi",
+-        "sprite": ""
++        "sprite": "sprites/items/happiny-dust.png"
+       },
+       "ralts-dust": {
+         "id": "ralts-dust",
+         "name": "Babiole de Tarsal",
+-        "sprite": ""
++        "sprite": "sprites/items/ralts-dust.png"
+       },
+       "bacon": {
+         "id": "bacon",
+         "name": "Bacon",
+-        "sprite": ""
++        "sprite": "sprites/items/bacon.png"
+       },
+       "scraftinite": {
+         "id": "scraftinite",
+         "name": "Baggaïdite",
+-        "sprite": ""
++        "sprite": "sprites/items/scraftinite.png"
+       },
+       "cherished-ring": {
+         "id": "cherished-ring",
+@@ -47048,7 +47060,7 @@
+       "baguette": {
+         "id": "baguette",
+         "name": "Baguette",
+-        "sprite": ""
++        "sprite": "sprites/items/baguette.png"
+       },
+       "apicot-berry": {
+         "id": "apicot-berry",
+@@ -47068,7 +47080,7 @@
+       "hopo-berry": {
+         "id": "hopo-berry",
+         "name": "Baie Bouhlon",
+-        "sprite": ""
++        "sprite": "sprites/items/hopo-berry.png"
+       },
+       "cheri-berry": {
+         "id": "cheri-berry",
+@@ -47128,12 +47140,12 @@
+       "silver-razz-berry": {
+         "id": "silver-razz-berry",
+         "name": "Baie Framby argentée",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-razz-berry.png"
+       },
+       "golden-razz-berry": {
+         "id": "golden-razz-berry",
+         "name": "Baie Framby dorée",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-razz-berry.png"
+       },
+       "starf-berry": {
+         "id": "starf-berry",
+@@ -47238,12 +47250,12 @@
+       "silver-nanab-berry": {
+         "id": "silver-nanab-berry",
+         "name": "Baie Nanab argentée",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-nanab-berry.png"
+       },
+       "golden-nanab-berry": {
+         "id": "golden-nanab-berry",
+         "name": "Baie Nanab dorée",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-nanab-berry.png"
+       },
+       "pinap-berry": {
+         "id": "pinap-berry",
+@@ -47253,12 +47265,12 @@
+       "silver-pinap-berry": {
+         "id": "silver-pinap-berry",
+         "name": "Baie Nanana argentée",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-pinap-berry.png"
+       },
+       "golden-pinap-berry": {
+         "id": "golden-pinap-berry",
+         "name": "Baie Nanana dorée",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-pinap-berry.png"
+       },
+       "yache-berry": {
+         "id": "yache-berry",
+@@ -47423,12 +47435,12 @@
+       "snover-berries": {
+         "id": "snover-berries",
+         "name": "Baie de Blizzi",
+-        "sprite": ""
++        "sprite": "sprites/items/snover-berries.png"
+       },
+       "berry-sweet": {
+         "id": "berry-sweet",
+         "name": "Baie en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/berry-sweet.png"
+       },
+       "kee-berry": {
+         "id": "kee-berry",
+@@ -47453,12 +47465,12 @@
+       "cyber-ball": {
+         "id": "cyber-ball",
+         "name": "Ballon Gaming",
+-        "sprite": ""
++        "sprite": "sprites/items/cyber-ball.png"
+       },
+       "marill-ball": {
+         "id": "marill-ball",
+         "name": "Ballon Marill",
+-        "sprite": ""
++        "sprite": "sprites/items/marill-ball.png"
+       },
+       "academy-ball-(1)": {
+         "id": "academy-ball-(1)",
+@@ -47473,12 +47485,12 @@
+       "exercise-ball": {
+         "id": "exercise-ball",
+         "name": "Ballon d’Exercice",
+-        "sprite": ""
++        "sprite": "sprites/items/exercise-ball.png"
+       },
+       "banana": {
+         "id": "banana",
+         "name": "Banane",
+-        "sprite": ""
++        "sprite": "sprites/items/banana.png"
+       },
+       "binding-band": {
+         "id": "binding-band",
+@@ -47508,12 +47520,12 @@
+       "dondozo-whisker": {
+         "id": "dondozo-whisker",
+         "name": "Barbillon d’Oyacata",
+-        "sprite": ""
++        "sprite": "sprites/items/dondozo-whisker.png"
+       },
+       "basil": {
+         "id": "basil",
+         "name": "Basilic",
+-        "sprite": ""
++        "sprite": "sprites/items/basil.png"
+       },
+       "sharp-beak": {
+         "id": "sharp-beak",
+@@ -47528,12 +47540,12 @@
+       "butter": {
+         "id": "butter",
+         "name": "Beurre",
+-        "sprite": ""
++        "sprite": "sprites/items/butter.png"
+       },
+       "peanut-butter": {
+         "id": "peanut-butter",
+         "name": "Beurre de Cacahuètes",
+-        "sprite": ""
++        "sprite": "sprites/items/peanut-butter.png"
+       },
+       "lumiosian-butter": {
+         "id": "lumiosian-butter",
+@@ -47558,7 +47570,7 @@
+       "marble": {
+         "id": "marble",
+         "name": "Bille",
+-        "sprite": ""
++        "sprite": "sprites/items/marble.png"
+       },
+       "repeat-ball": {
+         "id": "repeat-ball",
+@@ -47568,7 +47580,7 @@
+       "chesnaughtite": {
+         "id": "chesnaughtite",
+         "name": "Blindépiquite",
+-        "sprite": ""
++        "sprite": "sprites/items/chesnaughtite.png"
+       },
+       "abomasite": {
+         "id": "abomasite",
+@@ -47578,7 +47590,7 @@
+       "peat-block": {
+         "id": "peat-block",
+         "name": "Bloc de Tourbe",
+-        "sprite": ""
++        "sprite": "sprites/items/peat-block.png"
+       },
+       "wood": {
+         "id": "wood",
+@@ -47588,12 +47600,12 @@
+       "masterpiece-teacup": {
+         "id": "masterpiece-teacup",
+         "name": "Bol Exceptionnel",
+-        "sprite": ""
++        "sprite": "sprites/items/masterpiece-teacup.png"
+       },
+       "unremarkable-teacup": {
+         "id": "unremarkable-teacup",
+         "name": "Bol Médiocre",
+-        "sprite": ""
++        "sprite": "sprites/items/unremarkable-teacup.png"
+       },
+       "smoke-bomb": {
+         "id": "smoke-bomb",
+@@ -47628,377 +47640,377 @@
+       "ekans-candy": {
+         "id": "ekans-candy",
+         "name": "Bonbon Abo",
+-        "sprite": ""
++        "sprite": "sprites/items/ekans-candy.png"
+       },
+       "abra-candy": {
+         "id": "abra-candy",
+         "name": "Bonbon Abra",
+-        "sprite": ""
++        "sprite": "sprites/items/abra-candy.png"
+       },
+       "omanyte-candy": {
+         "id": "omanyte-candy",
+         "name": "Bonbon Amonita",
+-        "sprite": ""
++        "sprite": "sprites/items/omanyte-candy.png"
+       },
+       "tough-candy-xl": {
+         "id": "tough-candy-xl",
+         "name": "Bonbon Armure L",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy-xl.png"
+       },
+       "tough-candy-l": {
+         "id": "tough-candy-l",
+         "name": "Bonbon Armure M",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy-l.png"
+       },
+       "tough-candy": {
+         "id": "tough-candy",
+         "name": "Bonbon Armure S",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy.png"
+       },
+       "articuno-candy": {
+         "id": "articuno-candy",
+         "name": "Bonbon Artikodin",
+-        "sprite": ""
++        "sprite": "sprites/items/articuno-candy.png"
+       },
+       "weedle-candy": {
+         "id": "weedle-candy",
+         "name": "Bonbon Aspicot",
+-        "sprite": ""
++        "sprite": "sprites/items/weedle-candy.png"
+       },
+       "bulbasaur-candy": {
+         "id": "bulbasaur-candy",
+         "name": "Bonbon Bulbizarre",
+-        "sprite": ""
++        "sprite": "sprites/items/bulbasaur-candy.png"
+       },
+       "farfetchd-candy": {
+         "id": "farfetchd-candy",
+         "name": "Bonbon Canarticho",
+-        "sprite": ""
++        "sprite": "sprites/items/farfetchd-candy.png"
+       },
+       "growlithe-candy": {
+         "id": "growlithe-candy",
+         "name": "Bonbon Caninos",
+-        "sprite": ""
++        "sprite": "sprites/items/growlithe-candy.png"
+       },
+       "squirtle-candy": {
+         "id": "squirtle-candy",
+         "name": "Bonbon Carapuce",
+-        "sprite": ""
++        "sprite": "sprites/items/squirtle-candy.png"
+       },
+       "caterpie-candy": {
+         "id": "caterpie-candy",
+         "name": "Bonbon Chenipan",
+-        "sprite": ""
++        "sprite": "sprites/items/caterpie-candy.png"
+       },
+       "bellsprout-candy": {
+         "id": "bellsprout-candy",
+         "name": "Bonbon Chétiflor",
+-        "sprite": ""
++        "sprite": "sprites/items/bellsprout-candy.png"
+       },
+       "doduo-candy": {
+         "id": "doduo-candy",
+         "name": "Bonbon Doduo",
+-        "sprite": ""
++        "sprite": "sprites/items/doduo-candy.png"
+       },
+       "dynamax-candy": {
+         "id": "dynamax-candy",
+         "name": "Bonbon Dynamax",
+-        "sprite": ""
++        "sprite": "sprites/items/dynamax-candy.png"
+       },
+       "smart-candy-xl": {
+         "id": "smart-candy-xl",
+         "name": "Bonbon Esprit L",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy-xl.png"
+       },
+       "smart-candy-l": {
+         "id": "smart-candy-l",
+         "name": "Bonbon Esprit M",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy-l.png"
+       },
+       "smart-candy": {
+         "id": "smart-candy",
+         "name": "Bonbon Esprit S",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy.png"
+       },
+       "lickitung-candy": {
+         "id": "lickitung-candy",
+         "name": "Bonbon Excelangue",
+-        "sprite": ""
++        "sprite": "sprites/items/lickitung-candy.png"
+       },
+       "exp-candy-l": {
+         "id": "exp-candy-l",
+         "name": "Bonbon Exp. L",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-l.png"
+       },
+       "exp-candy-m": {
+         "id": "exp-candy-m",
+         "name": "Bonbon Exp. M",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-m.png"
+       },
+       "exp-candy-s": {
+         "id": "exp-candy-s",
+         "name": "Bonbon Exp. S",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-s.png"
+       },
+       "exp-candy-xl": {
+         "id": "exp-candy-xl",
+         "name": "Bonbon Exp. XL",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-xl.png"
+       },
+       "exp-candy-xs": {
+         "id": "exp-candy-xs",
+         "name": "Bonbon Exp. XS",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-xs.png"
+       },
+       "gastly-candy": {
+         "id": "gastly-candy",
+         "name": "Bonbon Fantominus",
+-        "sprite": ""
++        "sprite": "sprites/items/gastly-candy.png"
+       },
+       "mighty-candy-xl": {
+         "id": "mighty-candy-xl",
+         "name": "Bonbon Force L",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy-xl.png"
+       },
+       "mighty-candy-l": {
+         "id": "mighty-candy-l",
+         "name": "Bonbon Force M",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy-l.png"
+       },
+       "mighty-candy": {
+         "id": "mighty-candy",
+         "name": "Bonbon Force S",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy.png"
+       },
+       "mankey-candy": {
+         "id": "mankey-candy",
+         "name": "Bonbon Férosinge",
+-        "sprite": ""
++        "sprite": "sprites/items/mankey-candy.png"
+       },
+       "vulpix-candy": {
+         "id": "vulpix-candy",
+         "name": "Bonbon Goupix",
+-        "sprite": ""
++        "sprite": "sprites/items/vulpix-candy.png"
+       },
+       "horsea-candy": {
+         "id": "horsea-candy",
+         "name": "Bonbon Hypotrempe",
+-        "sprite": ""
++        "sprite": "sprites/items/horsea-candy.png"
+       },
+       "scyther-candy": {
+         "id": "scyther-candy",
+         "name": "Bonbon Insécateur",
+-        "sprite": ""
++        "sprite": "sprites/items/scyther-candy.png"
+       },
+       "kabuto-candy": {
+         "id": "kabuto-candy",
+         "name": "Bonbon Kabuto",
+-        "sprite": ""
++        "sprite": "sprites/items/kabuto-candy.png"
+       },
+       "kangaskhan-candy": {
+         "id": "kangaskhan-candy",
+         "name": "Bonbon Kangourex",
+-        "sprite": ""
++        "sprite": "sprites/items/kangaskhan-candy.png"
+       },
+       "hitmonlee-candy": {
+         "id": "hitmonlee-candy",
+         "name": "Bonbon Kicklee",
+-        "sprite": ""
++        "sprite": "sprites/items/hitmonlee-candy.png"
+       },
+       "shellder-candy": {
+         "id": "shellder-candy",
+         "name": "Bonbon Kokiyas",
+-        "sprite": ""
++        "sprite": "sprites/items/shellder-candy.png"
+       },
+       "krabby-candy": {
+         "id": "krabby-candy",
+         "name": "Bonbon Krabby",
+-        "sprite": ""
++        "sprite": "sprites/items/krabby-candy.png"
+       },
+       "chansey-candy": {
+         "id": "chansey-candy",
+         "name": "Bonbon Leveinard",
+-        "sprite": ""
++        "sprite": "sprites/items/chansey-candy.png"
+       },
+       "jynx-candy": {
+         "id": "jynx-candy",
+         "name": "Bonbon Lippoutou",
+-        "sprite": ""
++        "sprite": "sprites/items/jynx-candy.png"
+       },
+       "lapras-candy": {
+         "id": "lapras-candy",
+         "name": "Bonbon Lokhlass",
+-        "sprite": ""
++        "sprite": "sprites/items/lapras-candy.png"
+       },
+       "mr-mime-candy": {
+         "id": "mr-mime-candy",
+         "name": "Bonbon M. Mime",
+-        "sprite": ""
++        "sprite": "sprites/items/mr-mime-candy.png"
+       },
+       "machop-candy": {
+         "id": "machop-candy",
+         "name": "Bonbon Machoc",
+-        "sprite": ""
++        "sprite": "sprites/items/machop-candy.png"
+       },
+       "magikarp-candy": {
+         "id": "magikarp-candy",
+         "name": "Bonbon Magicarpe",
+-        "sprite": ""
++        "sprite": "sprites/items/magikarp-candy.png"
+       },
+       "magmar-candy": {
+         "id": "magmar-candy",
+         "name": "Bonbon Magmar",
+-        "sprite": ""
++        "sprite": "sprites/items/magmar-candy.png"
+       },
+       "magnemite-candy": {
+         "id": "magnemite-candy",
+         "name": "Bonbon Magnéti",
+-        "sprite": ""
++        "sprite": "sprites/items/magnemite-candy.png"
+       },
+       "meltan-candy": {
+         "id": "meltan-candy",
+         "name": "Bonbon Meltan",
+-        "sprite": ""
++        "sprite": "sprites/items/meltan-candy.png"
+       },
+       "courage-candy-xl": {
+         "id": "courage-candy-xl",
+         "name": "Bonbon Mental L",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy-xl.png"
+       },
+       "courage-candy-l": {
+         "id": "courage-candy-l",
+         "name": "Bonbon Mental M",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy-l.png"
+       },
+       "courage-candy": {
+         "id": "courage-candy",
+         "name": "Bonbon Mental S",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy.png"
+       },
+       "mew-candy": {
+         "id": "mew-candy",
+         "name": "Bonbon Mew",
+-        "sprite": ""
++        "sprite": "sprites/items/mew-candy.png"
+       },
+       "mewtwo-candy": {
+         "id": "mewtwo-candy",
+         "name": "Bonbon Mewtwo",
+-        "sprite": ""
++        "sprite": "sprites/items/mewtwo-candy.png"
+       },
+       "meowth-candy": {
+         "id": "meowth-candy",
+         "name": "Bonbon Miaouss",
+-        "sprite": ""
++        "sprite": "sprites/items/meowth-candy.png"
+       },
+       "venonat-candy": {
+         "id": "venonat-candy",
+         "name": "Bonbon Mimitoss",
+-        "sprite": ""
++        "sprite": "sprites/items/venonat-candy.png"
+       },
+       "dratini-candy": {
+         "id": "dratini-candy",
+         "name": "Bonbon Minidraco",
+-        "sprite": ""
++        "sprite": "sprites/items/dratini-candy.png"
+       },
+       "oddish-candy": {
+         "id": "oddish-candy",
+         "name": "Bonbon Mystherbe",
+-        "sprite": ""
++        "sprite": "sprites/items/oddish-candy.png"
+       },
+       "clefairy-candy": {
+         "id": "clefairy-candy",
+         "name": "Bonbon Mélofée",
+-        "sprite": ""
++        "sprite": "sprites/items/clefairy-candy.png"
+       },
+       "ditto-candy": {
+         "id": "ditto-candy",
+         "name": "Bonbon Métamorph",
+-        "sprite": ""
++        "sprite": "sprites/items/ditto-candy.png"
+       },
+       "nidoran-f-candy": {
+         "id": "nidoran-f-candy",
+         "name": "Bonbon Nidoran♀",
+-        "sprite": ""
++        "sprite": "sprites/items/nidoran-f-candy.png"
+       },
+       "nidoran-m-candy": {
+         "id": "nidoran-m-candy",
+         "name": "Bonbon Nidoran♂",
+-        "sprite": ""
++        "sprite": "sprites/items/nidoran-m-candy.png"
+       },
+       "exeggcute-candy": {
+         "id": "exeggcute-candy",
+         "name": "Bonbon Noeunoeuf",
+-        "sprite": ""
++        "sprite": "sprites/items/exeggcute-candy.png"
+       },
+       "zubat-candy": {
+         "id": "zubat-candy",
+         "name": "Bonbon Nosferapti",
+-        "sprite": ""
++        "sprite": "sprites/items/zubat-candy.png"
+       },
+       "onix-candy": {
+         "id": "onix-candy",
+         "name": "Bonbon Onix",
+-        "sprite": ""
++        "sprite": "sprites/items/onix-candy.png"
+       },
+       "cubone-candy": {
+         "id": "cubone-candy",
+         "name": "Bonbon Osselait",
+-        "sprite": ""
++        "sprite": "sprites/items/cubone-candy.png"
+       },
+       "seel-candy": {
+         "id": "seel-candy",
+         "name": "Bonbon Otaria",
+-        "sprite": ""
++        "sprite": "sprites/items/seel-candy.png"
+       },
+       "paras-candy": {
+         "id": "paras-candy",
+         "name": "Bonbon Paras",
+-        "sprite": ""
++        "sprite": "sprites/items/paras-candy.png"
+       },
+       "spearow-candy": {
+         "id": "spearow-candy",
+         "name": "Bonbon Piafabec",
+-        "sprite": ""
++        "sprite": "sprites/items/spearow-candy.png"
+       },
+       "pikachu-candy": {
+         "id": "pikachu-candy",
+         "name": "Bonbon Pikachu",
+-        "sprite": ""
++        "sprite": "sprites/items/pikachu-candy.png"
+       },
+       "goldeen-candy": {
+         "id": "goldeen-candy",
+         "name": "Bonbon Poissirène",
+-        "sprite": ""
++        "sprite": "sprites/items/goldeen-candy.png"
+       },
+       "ponyta-candy": {
+         "id": "ponyta-candy",
+         "name": "Bonbon Ponyta",
+-        "sprite": ""
++        "sprite": "sprites/items/ponyta-candy.png"
+       },
+       "porygon-candy": {
+         "id": "porygon-candy",
+         "name": "Bonbon Porygon",
+-        "sprite": ""
++        "sprite": "sprites/items/porygon-candy.png"
+       },
+       "psyduck-candy": {
+         "id": "psyduck-candy",
+         "name": "Bonbon Psykokwak",
+-        "sprite": ""
++        "sprite": "sprites/items/psyduck-candy.png"
+       },
+       "poliwag-candy": {
+         "id": "poliwag-candy",
+         "name": "Bonbon Ptitard",
+-        "sprite": ""
++        "sprite": "sprites/items/poliwag-candy.png"
+       },
+       "aerodactyl-candy": {
+         "id": "aerodactyl-candy",
+         "name": "Bonbon Ptéra",
+-        "sprite": ""
++        "sprite": "sprites/items/aerodactyl-candy.png"
+       },
+       "geodude-candy": {
+         "id": "geodude-candy",
+         "name": "Bonbon Racaillou",
+-        "sprite": ""
++        "sprite": "sprites/items/geodude-candy.png"
+       },
+       "rage-candy-bar": {
+         "id": "rage-candy-bar",
+@@ -48008,132 +48020,132 @@
+       "slowpoke-candy": {
+         "id": "slowpoke-candy",
+         "name": "Bonbon Ramoloss",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-candy.png"
+       },
+       "rattata-candy": {
+         "id": "rattata-candy",
+         "name": "Bonbon Rattata",
+-        "sprite": ""
++        "sprite": "sprites/items/rattata-candy.png"
+       },
+       "rhyhorn-candy": {
+         "id": "rhyhorn-candy",
+         "name": "Bonbon Rhinocorne",
+-        "sprite": ""
++        "sprite": "sprites/items/rhyhorn-candy.png"
+       },
+       "jigglypuff-candy": {
+         "id": "jigglypuff-candy",
+         "name": "Bonbon Rondoudou",
+-        "sprite": ""
++        "sprite": "sprites/items/jigglypuff-candy.png"
+       },
+       "snorlax-candy": {
+         "id": "snorlax-candy",
+         "name": "Bonbon Ronflex",
+-        "sprite": ""
++        "sprite": "sprites/items/snorlax-candy.png"
+       },
+       "pidgey-candy": {
+         "id": "pidgey-candy",
+         "name": "Bonbon Roucool",
+-        "sprite": ""
++        "sprite": "sprites/items/pidgey-candy.png"
+       },
+       "sandshrew-candy": {
+         "id": "sandshrew-candy",
+         "name": "Bonbon Sabelette",
+-        "sprite": ""
++        "sprite": "sprites/items/sandshrew-candy.png"
+       },
+       "charmander-candy": {
+         "id": "charmander-candy",
+         "name": "Bonbon Salamèche",
+-        "sprite": ""
++        "sprite": "sprites/items/charmander-candy.png"
+       },
+       "health-candy-xl": {
+         "id": "health-candy-xl",
+         "name": "Bonbon Santé L",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy-xl.png"
+       },
+       "health-candy-l": {
+         "id": "health-candy-l",
+         "name": "Bonbon Santé M",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy-l.png"
+       },
+       "health-candy": {
+         "id": "health-candy",
+         "name": "Bonbon Santé S",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy.png"
+       },
+       "tangela-candy": {
+         "id": "tangela-candy",
+         "name": "Bonbon Saquedeneu",
+-        "sprite": ""
++        "sprite": "sprites/items/tangela-candy.png"
+       },
+       "pinsir-candy": {
+         "id": "pinsir-candy",
+         "name": "Bonbon Scarabrute",
+-        "sprite": ""
++        "sprite": "sprites/items/pinsir-candy.png"
+       },
+       "koffing-candy": {
+         "id": "koffing-candy",
+         "name": "Bonbon Smogo",
+-        "sprite": ""
++        "sprite": "sprites/items/koffing-candy.png"
+       },
+       "drowzee-candy": {
+         "id": "drowzee-candy",
+         "name": "Bonbon Soporifik",
+-        "sprite": ""
++        "sprite": "sprites/items/drowzee-candy.png"
+       },
+       "quick-candy-xl": {
+         "id": "quick-candy-xl",
+         "name": "Bonbon Sprint L",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy-xl.png"
+       },
+       "quick-candy-l": {
+         "id": "quick-candy-l",
+         "name": "Bonbon Sprint M",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy-l.png"
+       },
+       "quick-candy": {
+         "id": "quick-candy",
+         "name": "Bonbon Sprint S",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy.png"
+       },
+       "staryu-candy": {
+         "id": "staryu-candy",
+         "name": "Bonbon Stari",
+-        "sprite": ""
++        "sprite": "sprites/items/staryu-candy.png"
+       },
+       "moltres-candy": {
+         "id": "moltres-candy",
+         "name": "Bonbon Sulfura",
+-        "sprite": ""
++        "sprite": "sprites/items/moltres-candy.png"
+       },
+       "grimer-candy": {
+         "id": "grimer-candy",
+         "name": "Bonbon Tadmorv",
+-        "sprite": ""
++        "sprite": "sprites/items/grimer-candy.png"
+       },
+       "diglett-candy": {
+         "id": "diglett-candy",
+         "name": "Bonbon Taupiqueur",
+-        "sprite": ""
++        "sprite": "sprites/items/diglett-candy.png"
+       },
+       "tauros-candy": {
+         "id": "tauros-candy",
+         "name": "Bonbon Tauros",
+-        "sprite": ""
++        "sprite": "sprites/items/tauros-candy.png"
+       },
+       "tentacool-candy": {
+         "id": "tentacool-candy",
+         "name": "Bonbon Tentacool",
+-        "sprite": ""
++        "sprite": "sprites/items/tentacool-candy.png"
+       },
+       "hitmonchan-candy": {
+         "id": "hitmonchan-candy",
+         "name": "Bonbon Tygnon",
+-        "sprite": ""
++        "sprite": "sprites/items/hitmonchan-candy.png"
+       },
+       "voltorb-candy": {
+         "id": "voltorb-candy",
+         "name": "Bonbon Voltorbe",
+-        "sprite": ""
++        "sprite": "sprites/items/voltorb-candy.png"
+       },
+       "popping-candy": {
+         "id": "popping-candy",
+@@ -48143,27 +48155,27 @@
+       "zapdos-candy": {
+         "id": "zapdos-candy",
+         "name": "Bonbon Électhor",
+-        "sprite": ""
++        "sprite": "sprites/items/zapdos-candy.png"
+       },
+       "electabuzz-candy": {
+         "id": "electabuzz-candy",
+         "name": "Bonbon Élektek",
+-        "sprite": ""
++        "sprite": "sprites/items/electabuzz-candy.png"
+       },
+       "eevee-candy": {
+         "id": "eevee-candy",
+         "name": "Bonbon Évoli",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-candy.png"
+       },
+       "candy-jar": {
+         "id": "candy-jar",
+         "name": "Bonbonnière",
+-        "sprite": ""
++        "sprite": "sprites/items/candy-jar.png"
+       },
+       "hi-tech-earbuds": {
+         "id": "hi-tech-earbuds",
+         "name": "Bouchons Audio",
+-        "sprite": ""
++        "sprite": "sprites/items/hi-tech-earbuds.png"
+       },
+       "twice-spiced-radish": {
+         "id": "twice-spiced-radish",
+@@ -48178,12 +48190,12 @@
+       "lone-earring": {
+         "id": "lone-earring",
+         "name": "Boucle d’Oreille",
+-        "sprite": ""
++        "sprite": "sprites/items/lone-earring.png"
+       },
+       "rusted-shield": {
+         "id": "rusted-shield",
+         "name": "Bouclier Rouillé",
+-        "sprite": ""
++        "sprite": "sprites/items/rusted-shield.png"
+       },
+       "black-sludge": {
+         "id": "black-sludge",
+@@ -48193,12 +48205,12 @@
+       "rellor-mud": {
+         "id": "rellor-mud",
+         "name": "Boue de Léboulérou",
+-        "sprite": ""
++        "sprite": "sprites/items/rellor-mud.png"
+       },
+       "mudbray-mud": {
+         "id": "mudbray-mud",
+         "name": "Boue de Tiboudet",
+-        "sprite": ""
++        "sprite": "sprites/items/mudbray-mud.png"
+       },
+       "smoke-ball": {
+         "id": "smoke-ball",
+@@ -48233,7 +48245,7 @@
+       "polished-mud-ball": {
+         "id": "polished-mud-ball",
+         "name": "Boulette de Boue",
+-        "sprite": ""
++        "sprite": "sprites/items/polished-mud-ball.png"
+       },
+       "vivichoke": {
+         "id": "vivichoke",
+@@ -48308,7 +48320,7 @@
+       "galarica-cuff": {
+         "id": "galarica-cuff",
+         "name": "Bracelet Galanoa",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-cuff.png"
+       },
+       "macho-brace": {
+         "id": "macho-brace",
+@@ -48323,17 +48335,17 @@
+       "galarica-twig": {
+         "id": "galarica-twig",
+         "name": "Branche Galanoa",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-twig.png"
+       },
+       "phantump-twig": {
+         "id": "phantump-twig",
+         "name": "Branche de Brocélôme",
+-        "sprite": ""
++        "sprite": "sprites/items/phantump-twig.png"
+       },
+       "bramblin-twig": {
+         "id": "bramblin-twig",
+         "name": "Branche de Virovent",
+-        "sprite": ""
++        "sprite": "sprites/items/bramblin-twig.png"
+       },
+       "banettite": {
+         "id": "banettite",
+@@ -48348,12 +48360,12 @@
+       "hawluchanite": {
+         "id": "hawluchanite",
+         "name": "Brutalibrite",
+-        "sprite": ""
++        "sprite": "sprites/items/hawluchanite.png"
+       },
+       "scolipite": {
+         "id": "scolipite",
+         "name": "Brutapodite",
+-        "sprite": ""
++        "sprite": "sprites/items/scolipite.png"
+       },
+       "absorb-bulb": {
+         "id": "absorb-bulb",
+@@ -48363,7 +48375,7 @@
+       "klawf-stick": {
+         "id": "klawf-stick",
+         "name": "Bâtonnet de Craparoi",
+-        "sprite": ""
++        "sprite": "sprites/items/klawf-stick.png"
+       },
+       "dubious-disc": {
+         "id": "dubious-disc",
+@@ -49608,7 +49620,7 @@
+       "covert-cloak": {
+         "id": "covert-cloak",
+         "name": "Cape Obscure",
+-        "sprite": ""
++        "sprite": "sprites/items/covert-cloak.png"
+       },
+       "bottle-cap": {
+         "id": "bottle-cap",
+@@ -49628,7 +49640,7 @@
+       "crabrawler-shell": {
+         "id": "crabrawler-shell",
+         "name": "Carapace de Crabagarre",
+-        "sprite": ""
++        "sprite": "sprites/items/crabrawler-shell.png"
+       },
+       "trapinch-shell": {
+         "id": "trapinch-shell",
+@@ -49643,7 +49655,7 @@
+       "corphish-shell": {
+         "id": "corphish-shell",
+         "name": "Carapace d’Écrapince",
+-        "sprite": ""
++        "sprite": "sprites/items/corphish-shell.png"
+       },
+       "iron-barktongue": {
+         "id": "iron-barktongue",
+@@ -49668,7 +49680,7 @@
+       "garchompite-z": {
+         "id": "garchompite-z",
+         "name": "Carchacrokite Z",
+-        "sprite": ""
++        "sprite": "sprites/items/garchompite-z.png"
+       },
+       "unown-report": {
+         "id": "unown-report",
+@@ -49678,12 +49690,12 @@
+       "iceroot-carrot": {
+         "id": "iceroot-carrot",
+         "name": "Carotte Gelée",
+-        "sprite": ""
++        "sprite": "sprites/items/iceroot-carrot.png"
+       },
+       "shaderoot-carrot": {
+         "id": "shaderoot-carrot",
+         "name": "Carotte Sombre",
+-        "sprite": ""
++        "sprite": "sprites/items/shaderoot-carrot.png"
+       },
+       "town-map": {
+         "id": "town-map",
+@@ -49853,7 +49865,7 @@
+       "style-card": {
+         "id": "style-card",
+         "name": "Carte Élégance",
+-        "sprite": ""
++        "sprite": "sprites/items/style-card.png"
+       },
+       "indigo-style-card": {
+         "id": "indigo-style-card",
+@@ -49863,7 +49875,7 @@
+       "teal-style-card": {
+         "id": "teal-style-card",
+         "name": "Carte Élégance Verte",
+-        "sprite": ""
++        "sprite": "sprites/items/teal-style-card.png"
+       },
+       "point-card": {
+         "id": "point-card",
+@@ -49908,7 +49920,7 @@
+       "veluza-fillet": {
+         "id": "veluza-fillet",
+         "name": "Chair de Délestin",
+-        "sprite": ""
++        "sprite": "sprites/items/veluza-fillet.png"
+       },
+       "balm-mushroom": {
+         "id": "balm-mushroom",
+@@ -49923,7 +49935,7 @@
+       "mixed-mushrooms": {
+         "id": "mixed-mushrooms",
+         "name": "Champignons",
+-        "sprite": ""
++        "sprite": "sprites/items/mixed-mushrooms.png"
+       },
+       "doppel-bonnets": {
+         "id": "doppel-bonnets",
+@@ -49953,17 +49965,17 @@
+       "rolycoly-coal": {
+         "id": "rolycoly-coal",
+         "name": "Charbon de Charbi",
+-        "sprite": ""
++        "sprite": "sprites/items/rolycoly-coal.png"
+       },
+       "torkoal-coal": {
+         "id": "torkoal-coal",
+         "name": "Charbon de Chartor",
+-        "sprite": ""
++        "sprite": "sprites/items/torkoal-coal.png"
+       },
+       "room-service": {
+         "id": "room-service",
+         "name": "Chariot Distordu",
+-        "sprite": ""
++        "sprite": "sprites/items/room-service.png"
+       },
+       "shiny-charm": {
+         "id": "shiny-charm",
+@@ -49973,12 +49985,12 @@
+       "exp-charm": {
+         "id": "exp-charm",
+         "name": "Charme Exp",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-charm.png"
+       },
+       "mark-charm": {
+         "id": "mark-charm",
+         "name": "Charme Insigne",
+-        "sprite": ""
++        "sprite": "sprites/items/mark-charm.png"
+       },
+       "oval-charm": {
+         "id": "oval-charm",
+@@ -49988,12 +50000,12 @@
+       "catching-charm": {
+         "id": "catching-charm",
+         "name": "Charme Stabilité",
+-        "sprite": ""
++        "sprite": "sprites/items/catching-charm.png"
+       },
+       "glimmering-charm": {
+         "id": "glimmering-charm",
+         "name": "Charme Éclatant",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmering-charm.png"
+       },
+       "medichamite": {
+         "id": "medichamite",
+@@ -50028,7 +50040,7 @@
+       "chorizo": {
+         "id": "chorizo",
+         "name": "Chorizo Grillé",
+-        "sprite": ""
++        "sprite": "sprites/items/chorizo.png"
+       },
+       "timer-ball": {
+         "id": "timer-ball",
+@@ -50038,12 +50050,12 @@
+       "gothita-eyelash": {
+         "id": "gothita-eyelash",
+         "name": "Cils de Scrutella",
+-        "sprite": ""
++        "sprite": "sprites/items/gothita-eyelash.png"
+       },
+       "greavard-wax": {
+         "id": "greavard-wax",
+         "name": "Cire de Toutombe",
+-        "sprite": ""
++        "sprite": "sprites/items/greavard-wax.png"
+       },
+       "scizorite": {
+         "id": "scizorite",
+@@ -50118,7 +50130,7 @@
+       "klefki-key": {
+         "id": "klefki-key",
+         "name": "Clé de Trousselin",
+-        "sprite": ""
++        "sprite": "sprites/items/klefki-key.png"
+       },
+       "odd-keystone": {
+         "id": "odd-keystone",
+@@ -50173,22 +50185,22 @@
+       "cucumber": {
+         "id": "cucumber",
+         "name": "Concombre",
+-        "sprite": ""
++        "sprite": "sprites/items/cucumber.png"
+       },
+       "jam": {
+         "id": "jam",
+         "name": "Confiture de Baies",
+-        "sprite": ""
++        "sprite": "sprites/items/jam.png"
+       },
+       "bachs-food-tin": {
+         "id": "bachs-food-tin",
+         "name": "Conserve de Bach",
+-        "sprite": ""
++        "sprite": "sprites/items/bachs-food-tin.png"
+       },
+       "bobs-food-tin": {
+         "id": "bobs-food-tin",
+         "name": "Conserve de Bob",
+-        "sprite": ""
++        "sprite": "sprites/items/bobs-food-tin.png"
+       },
+       "friend-ball": {
+         "id": "friend-ball",
+@@ -50203,7 +50215,7 @@
+       "tropical-shell": {
+         "id": "tropical-shell",
+         "name": "Coquille du Sud",
+-        "sprite": ""
++        "sprite": "sprites/items/tropical-shell.png"
+       },
+       "shoal-shell": {
+         "id": "shoal-shell",
+@@ -50218,7 +50230,7 @@
+       "pickle": {
+         "id": "pickle",
+         "name": "Cornichon",
+-        "sprite": ""
++        "sprite": "sprites/items/pickle.png"
+       },
+       "contest-costume": {
+         "id": "contest-costume",
+@@ -50233,12 +50245,12 @@
+       "galarica-wreath": {
+         "id": "galarica-wreath",
+         "name": "Couronne Galanoa",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-wreath.png"
+       },
+       "wooden-crown": {
+         "id": "wooden-crown",
+         "name": "Couronne en Bois",
+-        "sprite": ""
++        "sprite": "sprites/items/wooden-crown.png"
+       },
+       "gram-1": {
+         "id": "gram-1",
+@@ -50258,17 +50270,17 @@
+       "crabominite": {
+         "id": "crabominite",
+         "name": "Crabominablite",
+-        "sprite": ""
++        "sprite": "sprites/items/crabominite.png"
+       },
+       "chalky-stone": {
+         "id": "chalky-stone",
+         "name": "Craie",
+-        "sprite": ""
++        "sprite": "sprites/items/chalky-stone.png"
+       },
+       "watercress": {
+         "id": "watercress",
+         "name": "Cresson",
+-        "sprite": ""
++        "sprite": "sprites/items/watercress.png"
+       },
+       "blitzle-mane-hair": {
+         "id": "blitzle-mane-hair",
+@@ -50278,17 +50290,17 @@
+       "litleo-tuft": {
+         "id": "litleo-tuft",
+         "name": "Crinière d’Hélionceau",
+-        "sprite": ""
++        "sprite": "sprites/items/litleo-tuft.png"
+       },
+       "white-mane-hair": {
+         "id": "white-mane-hair",
+         "name": "Crins Blancs",
+-        "sprite": ""
++        "sprite": "sprites/items/white-mane-hair.png"
+       },
+       "black-mane-hair": {
+         "id": "black-mane-hair",
+         "name": "Crins Sombres",
+-        "sprite": ""
++        "sprite": "sprites/items/black-mane-hair.png"
+       },
+       "ilimas-normalium-z--held": {
+         "id": "ilimas-normalium-z--held",
+@@ -50298,7 +50310,7 @@
+       "glimmet-crystal": {
+         "id": "glimmet-crystal",
+         "name": "Cristal de Germéclat",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmet-crystal.png"
+       },
+       "dragon-fang": {
+         "id": "dragon-fang",
+@@ -50313,7 +50325,7 @@
+       "basculin-fang": {
+         "id": "basculin-fang",
+         "name": "Croc de Bargantua",
+-        "sprite": ""
++        "sprite": "sprites/items/basculin-fang.png"
+       },
+       "azelfs-fang": {
+         "id": "azelfs-fang",
+@@ -50323,32 +50335,32 @@
+       "munchlax-fang": {
+         "id": "munchlax-fang",
+         "name": "Croc de Goinfrex",
+-        "sprite": ""
++        "sprite": "sprites/items/munchlax-fang.png"
+       },
+       "maschiff-fang": {
+         "id": "maschiff-fang",
+         "name": "Croc de Grondogue",
+-        "sprite": ""
++        "sprite": "sprites/items/maschiff-fang.png"
+       },
+       "shinx-fang": {
+         "id": "shinx-fang",
+         "name": "Croc de Lixy",
+-        "sprite": ""
++        "sprite": "sprites/items/shinx-fang.png"
+       },
+       "houndour-fang": {
+         "id": "houndour-fang",
+         "name": "Croc de Malosse",
+-        "sprite": ""
++        "sprite": "sprites/items/houndour-fang.png"
+       },
+       "poochyena-fang": {
+         "id": "poochyena-fang",
+         "name": "Croc de Medhyèna",
+-        "sprite": ""
++        "sprite": "sprites/items/poochyena-fang.png"
+       },
+       "venonat-fang": {
+         "id": "venonat-fang",
+         "name": "Croc de Mimitoss",
+-        "sprite": ""
++        "sprite": "sprites/items/venonat-fang.png"
+       },
+       "rhyhorn-fang": {
+         "id": "rhyhorn-fang",
+@@ -50358,22 +50370,22 @@
+       "gligar-fang": {
+         "id": "gligar-fang",
+         "name": "Croc de Scorplane",
+-        "sprite": ""
++        "sprite": "sprites/items/gligar-fang.png"
+       },
+       "seviper-fang": {
+         "id": "seviper-fang",
+         "name": "Croc de Séviper",
+-        "sprite": ""
++        "sprite": "sprites/items/seviper-fang.png"
+       },
+       "ekans-fang": {
+         "id": "ekans-fang",
+         "name": "Croc d’Abo",
+-        "sprite": ""
++        "sprite": "sprites/items/ekans-fang.png"
+       },
+       "pewter-crunchies": {
+         "id": "pewter-crunchies",
+         "name": "Crok’Argenta",
+-        "sprite": ""
++        "sprite": "sprites/items/pewter-crunchies.png"
+       },
+       "icium-z--held": {
+         "id": "icium-z--held",
+@@ -50393,12 +50405,12 @@
+       "whipped-cream": {
+         "id": "whipped-cream",
+         "name": "Crème Fouettée",
+-        "sprite": ""
++        "sprite": "sprites/items/whipped-cream.png"
+       },
+       "fresh-cream": {
+         "id": "fresh-cream",
+         "name": "Crème Fraîche",
+-        "sprite": ""
++        "sprite": "sprites/items/fresh-cream.png"
+       },
+       "milcery-cream": {
+         "id": "milcery-cream",
+@@ -50413,522 +50425,522 @@
+       "packaged-curry": {
+         "id": "packaged-curry",
+         "name": "Curry Instantané",
+-        "sprite": ""
++        "sprite": "sprites/items/packaged-curry.png"
+       },
+       "curry-powder": {
+         "id": "curry-powder",
+         "name": "Curry en Poudre",
+-        "sprite": ""
++        "sprite": "sprites/items/curry-powder.png"
+       },
+       "love-sweet": {
+         "id": "love-sweet",
+         "name": "Cœur en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/love-sweet.png"
+       },
+       "tr00": {
+         "id": "tr00",
+         "name": "DT00",
+-        "sprite": ""
++        "sprite": "sprites/items/tr00.png"
+       },
+       "tr01": {
+         "id": "tr01",
+         "name": "DT01",
+-        "sprite": ""
++        "sprite": "sprites/items/tr01.png"
+       },
+       "tr02": {
+         "id": "tr02",
+         "name": "DT02",
+-        "sprite": ""
++        "sprite": "sprites/items/tr02.png"
+       },
+       "tr03": {
+         "id": "tr03",
+         "name": "DT03",
+-        "sprite": ""
++        "sprite": "sprites/items/tr03.png"
+       },
+       "tr04": {
+         "id": "tr04",
+         "name": "DT04",
+-        "sprite": ""
++        "sprite": "sprites/items/tr04.png"
+       },
+       "tr05": {
+         "id": "tr05",
+         "name": "DT05",
+-        "sprite": ""
++        "sprite": "sprites/items/tr05.png"
+       },
+       "tr06": {
+         "id": "tr06",
+         "name": "DT06",
+-        "sprite": ""
++        "sprite": "sprites/items/tr06.png"
+       },
+       "tr07": {
+         "id": "tr07",
+         "name": "DT07",
+-        "sprite": ""
++        "sprite": "sprites/items/tr07.png"
+       },
+       "tr08": {
+         "id": "tr08",
+         "name": "DT08",
+-        "sprite": ""
++        "sprite": "sprites/items/tr08.png"
+       },
+       "tr09": {
+         "id": "tr09",
+         "name": "DT09",
+-        "sprite": ""
++        "sprite": "sprites/items/tr09.png"
+       },
+       "tr10": {
+         "id": "tr10",
+         "name": "DT10",
+-        "sprite": ""
++        "sprite": "sprites/items/tr10.png"
+       },
+       "tr11": {
+         "id": "tr11",
+         "name": "DT11",
+-        "sprite": ""
++        "sprite": "sprites/items/tr11.png"
+       },
+       "tr12": {
+         "id": "tr12",
+         "name": "DT12",
+-        "sprite": ""
++        "sprite": "sprites/items/tr12.png"
+       },
+       "tr13": {
+         "id": "tr13",
+         "name": "DT13",
+-        "sprite": ""
++        "sprite": "sprites/items/tr13.png"
+       },
+       "tr14": {
+         "id": "tr14",
+         "name": "DT14",
+-        "sprite": ""
++        "sprite": "sprites/items/tr14.png"
+       },
+       "tr15": {
+         "id": "tr15",
+         "name": "DT15",
+-        "sprite": ""
++        "sprite": "sprites/items/tr15.png"
+       },
+       "tr16": {
+         "id": "tr16",
+         "name": "DT16",
+-        "sprite": ""
++        "sprite": "sprites/items/tr16.png"
+       },
+       "tr17": {
+         "id": "tr17",
+         "name": "DT17",
+-        "sprite": ""
++        "sprite": "sprites/items/tr17.png"
+       },
+       "tr18": {
+         "id": "tr18",
+         "name": "DT18",
+-        "sprite": ""
++        "sprite": "sprites/items/tr18.png"
+       },
+       "tr19": {
+         "id": "tr19",
+         "name": "DT19",
+-        "sprite": ""
++        "sprite": "sprites/items/tr19.png"
+       },
+       "tr20": {
+         "id": "tr20",
+         "name": "DT20",
+-        "sprite": ""
++        "sprite": "sprites/items/tr20.png"
+       },
+       "tr21": {
+         "id": "tr21",
+         "name": "DT21",
+-        "sprite": ""
++        "sprite": "sprites/items/tr21.png"
+       },
+       "tr22": {
+         "id": "tr22",
+         "name": "DT22",
+-        "sprite": ""
++        "sprite": "sprites/items/tr22.png"
+       },
+       "tr23": {
+         "id": "tr23",
+         "name": "DT23",
+-        "sprite": ""
++        "sprite": "sprites/items/tr23.png"
+       },
+       "tr24": {
+         "id": "tr24",
+         "name": "DT24",
+-        "sprite": ""
++        "sprite": "sprites/items/tr24.png"
+       },
+       "tr25": {
+         "id": "tr25",
+         "name": "DT25",
+-        "sprite": ""
++        "sprite": "sprites/items/tr25.png"
+       },
+       "tr26": {
+         "id": "tr26",
+         "name": "DT26",
+-        "sprite": ""
++        "sprite": "sprites/items/tr26.png"
+       },
+       "tr27": {
+         "id": "tr27",
+         "name": "DT27",
+-        "sprite": ""
++        "sprite": "sprites/items/tr27.png"
+       },
+       "tr28": {
+         "id": "tr28",
+         "name": "DT28",
+-        "sprite": ""
++        "sprite": "sprites/items/tr28.png"
+       },
+       "tr29": {
+         "id": "tr29",
+         "name": "DT29",
+-        "sprite": ""
++        "sprite": "sprites/items/tr29.png"
+       },
+       "tr30": {
+         "id": "tr30",
+         "name": "DT30",
+-        "sprite": ""
++        "sprite": "sprites/items/tr30.png"
+       },
+       "tr31": {
+         "id": "tr31",
+         "name": "DT31",
+-        "sprite": ""
++        "sprite": "sprites/items/tr31.png"
+       },
+       "tr32": {
+         "id": "tr32",
+         "name": "DT32",
+-        "sprite": ""
++        "sprite": "sprites/items/tr32.png"
+       },
+       "tr33": {
+         "id": "tr33",
+         "name": "DT33",
+-        "sprite": ""
++        "sprite": "sprites/items/tr33.png"
+       },
+       "tr34": {
+         "id": "tr34",
+         "name": "DT34",
+-        "sprite": ""
++        "sprite": "sprites/items/tr34.png"
+       },
+       "tr35": {
+         "id": "tr35",
+         "name": "DT35",
+-        "sprite": ""
++        "sprite": "sprites/items/tr35.png"
+       },
+       "tr36": {
+         "id": "tr36",
+         "name": "DT36",
+-        "sprite": ""
++        "sprite": "sprites/items/tr36.png"
+       },
+       "tr37": {
+         "id": "tr37",
+         "name": "DT37",
+-        "sprite": ""
++        "sprite": "sprites/items/tr37.png"
+       },
+       "tr38": {
+         "id": "tr38",
+         "name": "DT38",
+-        "sprite": ""
++        "sprite": "sprites/items/tr38.png"
+       },
+       "tr39": {
+         "id": "tr39",
+         "name": "DT39",
+-        "sprite": ""
++        "sprite": "sprites/items/tr39.png"
+       },
+       "tr40": {
+         "id": "tr40",
+         "name": "DT40",
+-        "sprite": ""
++        "sprite": "sprites/items/tr40.png"
+       },
+       "tr41": {
+         "id": "tr41",
+         "name": "DT41",
+-        "sprite": ""
++        "sprite": "sprites/items/tr41.png"
+       },
+       "tr42": {
+         "id": "tr42",
+         "name": "DT42",
+-        "sprite": ""
++        "sprite": "sprites/items/tr42.png"
+       },
+       "tr43": {
+         "id": "tr43",
+         "name": "DT43",
+-        "sprite": ""
++        "sprite": "sprites/items/tr43.png"
+       },
+       "tr44": {
+         "id": "tr44",
+         "name": "DT44",
+-        "sprite": ""
++        "sprite": "sprites/items/tr44.png"
+       },
+       "tr45": {
+         "id": "tr45",
+         "name": "DT45",
+-        "sprite": ""
++        "sprite": "sprites/items/tr45.png"
+       },
+       "tr46": {
+         "id": "tr46",
+         "name": "DT46",
+-        "sprite": ""
++        "sprite": "sprites/items/tr46.png"
+       },
+       "tr47": {
+         "id": "tr47",
+         "name": "DT47",
+-        "sprite": ""
++        "sprite": "sprites/items/tr47.png"
+       },
+       "tr48": {
+         "id": "tr48",
+         "name": "DT48",
+-        "sprite": ""
++        "sprite": "sprites/items/tr48.png"
+       },
+       "tr49": {
+         "id": "tr49",
+         "name": "DT49",
+-        "sprite": ""
++        "sprite": "sprites/items/tr49.png"
+       },
+       "tr50": {
+         "id": "tr50",
+         "name": "DT50",
+-        "sprite": ""
++        "sprite": "sprites/items/tr50.png"
+       },
+       "tr51": {
+         "id": "tr51",
+         "name": "DT51",
+-        "sprite": ""
++        "sprite": "sprites/items/tr51.png"
+       },
+       "tr52": {
+         "id": "tr52",
+         "name": "DT52",
+-        "sprite": ""
++        "sprite": "sprites/items/tr52.png"
+       },
+       "tr53": {
+         "id": "tr53",
+         "name": "DT53",
+-        "sprite": ""
++        "sprite": "sprites/items/tr53.png"
+       },
+       "tr54": {
+         "id": "tr54",
+         "name": "DT54",
+-        "sprite": ""
++        "sprite": "sprites/items/tr54.png"
+       },
+       "tr55": {
+         "id": "tr55",
+         "name": "DT55",
+-        "sprite": ""
++        "sprite": "sprites/items/tr55.png"
+       },
+       "tr56": {
+         "id": "tr56",
+         "name": "DT56",
+-        "sprite": ""
++        "sprite": "sprites/items/tr56.png"
+       },
+       "tr57": {
+         "id": "tr57",
+         "name": "DT57",
+-        "sprite": ""
++        "sprite": "sprites/items/tr57.png"
+       },
+       "tr58": {
+         "id": "tr58",
+         "name": "DT58",
+-        "sprite": ""
++        "sprite": "sprites/items/tr58.png"
+       },
+       "tr59": {
+         "id": "tr59",
+         "name": "DT59",
+-        "sprite": ""
++        "sprite": "sprites/items/tr59.png"
+       },
+       "tr60": {
+         "id": "tr60",
+         "name": "DT60",
+-        "sprite": ""
++        "sprite": "sprites/items/tr60.png"
+       },
+       "tr61": {
+         "id": "tr61",
+         "name": "DT61",
+-        "sprite": ""
++        "sprite": "sprites/items/tr61.png"
+       },
+       "tr62": {
+         "id": "tr62",
+         "name": "DT62",
+-        "sprite": ""
++        "sprite": "sprites/items/tr62.png"
+       },
+       "tr63": {
+         "id": "tr63",
+         "name": "DT63",
+-        "sprite": ""
++        "sprite": "sprites/items/tr63.png"
+       },
+       "tr64": {
+         "id": "tr64",
+         "name": "DT64",
+-        "sprite": ""
++        "sprite": "sprites/items/tr64.png"
+       },
+       "tr65": {
+         "id": "tr65",
+         "name": "DT65",
+-        "sprite": ""
++        "sprite": "sprites/items/tr65.png"
+       },
+       "tr66": {
+         "id": "tr66",
+         "name": "DT66",
+-        "sprite": ""
++        "sprite": "sprites/items/tr66.png"
+       },
+       "tr67": {
+         "id": "tr67",
+         "name": "DT67",
+-        "sprite": ""
++        "sprite": "sprites/items/tr67.png"
+       },
+       "tr68": {
+         "id": "tr68",
+         "name": "DT68",
+-        "sprite": ""
++        "sprite": "sprites/items/tr68.png"
+       },
+       "tr69": {
+         "id": "tr69",
+         "name": "DT69",
+-        "sprite": ""
++        "sprite": "sprites/items/tr69.png"
+       },
+       "tr70": {
+         "id": "tr70",
+         "name": "DT70",
+-        "sprite": ""
++        "sprite": "sprites/items/tr70.png"
+       },
+       "tr71": {
+         "id": "tr71",
+         "name": "DT71",
+-        "sprite": ""
++        "sprite": "sprites/items/tr71.png"
+       },
+       "tr72": {
+         "id": "tr72",
+         "name": "DT72",
+-        "sprite": ""
++        "sprite": "sprites/items/tr72.png"
+       },
+       "tr73": {
+         "id": "tr73",
+         "name": "DT73",
+-        "sprite": ""
++        "sprite": "sprites/items/tr73.png"
+       },
+       "tr74": {
+         "id": "tr74",
+         "name": "DT74",
+-        "sprite": ""
++        "sprite": "sprites/items/tr74.png"
+       },
+       "tr75": {
+         "id": "tr75",
+         "name": "DT75",
+-        "sprite": ""
++        "sprite": "sprites/items/tr75.png"
+       },
+       "tr76": {
+         "id": "tr76",
+         "name": "DT76",
+-        "sprite": ""
++        "sprite": "sprites/items/tr76.png"
+       },
+       "tr77": {
+         "id": "tr77",
+         "name": "DT77",
+-        "sprite": ""
++        "sprite": "sprites/items/tr77.png"
+       },
+       "tr78": {
+         "id": "tr78",
+         "name": "DT78",
+-        "sprite": ""
++        "sprite": "sprites/items/tr78.png"
+       },
+       "tr79": {
+         "id": "tr79",
+         "name": "DT79",
+-        "sprite": ""
++        "sprite": "sprites/items/tr79.png"
+       },
+       "tr80": {
+         "id": "tr80",
+         "name": "DT80",
+-        "sprite": ""
++        "sprite": "sprites/items/tr80.png"
+       },
+       "tr81": {
+         "id": "tr81",
+         "name": "DT81",
+-        "sprite": ""
++        "sprite": "sprites/items/tr81.png"
+       },
+       "tr82": {
+         "id": "tr82",
+         "name": "DT82",
+-        "sprite": ""
++        "sprite": "sprites/items/tr82.png"
+       },
+       "tr83": {
+         "id": "tr83",
+         "name": "DT83",
+-        "sprite": ""
++        "sprite": "sprites/items/tr83.png"
+       },
+       "tr84": {
+         "id": "tr84",
+         "name": "DT84",
+-        "sprite": ""
++        "sprite": "sprites/items/tr84.png"
+       },
+       "tr85": {
+         "id": "tr85",
+         "name": "DT85",
+-        "sprite": ""
++        "sprite": "sprites/items/tr85.png"
+       },
+       "tr86": {
+         "id": "tr86",
+         "name": "DT86",
+-        "sprite": ""
++        "sprite": "sprites/items/tr86.png"
+       },
+       "tr87": {
+         "id": "tr87",
+         "name": "DT87",
+-        "sprite": ""
++        "sprite": "sprites/items/tr87.png"
+       },
+       "tr88": {
+         "id": "tr88",
+         "name": "DT88",
+-        "sprite": ""
++        "sprite": "sprites/items/tr88.png"
+       },
+       "tr89": {
+         "id": "tr89",
+         "name": "DT89",
+-        "sprite": ""
++        "sprite": "sprites/items/tr89.png"
+       },
+       "tr90": {
+         "id": "tr90",
+         "name": "DT90",
+-        "sprite": ""
++        "sprite": "sprites/items/tr90.png"
+       },
+       "tr91": {
+         "id": "tr91",
+         "name": "DT91",
+-        "sprite": ""
++        "sprite": "sprites/items/tr91.png"
+       },
+       "tr92": {
+         "id": "tr92",
+         "name": "DT92",
+-        "sprite": ""
++        "sprite": "sprites/items/tr92.png"
+       },
+       "tr93": {
+         "id": "tr93",
+         "name": "DT93",
+-        "sprite": ""
++        "sprite": "sprites/items/tr93.png"
+       },
+       "tr94": {
+         "id": "tr94",
+         "name": "DT94",
+-        "sprite": ""
++        "sprite": "sprites/items/tr94.png"
+       },
+       "tr95": {
+         "id": "tr95",
+         "name": "DT95",
+-        "sprite": ""
++        "sprite": "sprites/items/tr95.png"
+       },
+       "tr96": {
+         "id": "tr96",
+         "name": "DT96",
+-        "sprite": ""
++        "sprite": "sprites/items/tr96.png"
+       },
+       "tr97": {
+         "id": "tr97",
+         "name": "DT97",
+-        "sprite": ""
++        "sprite": "sprites/items/tr97.png"
+       },
+       "tr98": {
+         "id": "tr98",
+         "name": "DT98",
+-        "sprite": ""
++        "sprite": "sprites/items/tr98.png"
+       },
+       "tr99": {
+         "id": "tr99",
+         "name": "DT99",
+-        "sprite": ""
++        "sprite": "sprites/items/tr99.png"
+       },
+       "yanma-spike": {
+         "id": "yanma-spike",
+         "name": "Dard de Yanma",
+-        "sprite": ""
++        "sprite": "sprites/items/yanma-spike.png"
+       },
+       "beedrillite": {
+         "id": "beedrillite",
+@@ -50938,7 +50950,7 @@
+       "darkranite": {
+         "id": "darkranite",
+         "name": "Darkraïte",
+-        "sprite": ""
++        "sprite": "sprites/items/darkranite.png"
+       },
+       "deep-sea-tooth": {
+         "id": "deep-sea-tooth",
+@@ -50948,7 +50960,7 @@
+       "bruxish-tooth": {
+         "id": "bruxish-tooth",
+         "name": "Dent de Denticrisse",
+-        "sprite": ""
++        "sprite": "sprites/items/bruxish-tooth.png"
+       },
+       "gold-teeth": {
+         "id": "gold-teeth",
+@@ -50993,7 +51005,7 @@
+       "dragoninite": {
+         "id": "dragoninite",
+         "name": "Dracolossite",
+-        "sprite": ""
++        "sprite": "sprites/items/dragoninite.png"
+       },
+       "dragonium-z--held": {
+         "id": "dragonium-z--held",
+@@ -51013,17 +51025,17 @@
+       "drampanite": {
+         "id": "drampanite",
+         "name": "Draïeulite",
+-        "sprite": ""
++        "sprite": "sprites/items/drampanite.png"
+       },
+       "eiscue-down": {
+         "id": "eiscue-down",
+         "name": "Duvet de Bekaglaçon",
+-        "sprite": ""
++        "sprite": "sprites/items/eiscue-down.png"
+       },
+       "hawlucha-down": {
+         "id": "hawlucha-down",
+         "name": "Duvet de Brutalibré",
+-        "sprite": ""
++        "sprite": "sprites/items/hawlucha-down.png"
+       },
+       "doduo-down": {
+         "id": "doduo-down",
+@@ -51033,32 +51045,32 @@
+       "flamigo-down": {
+         "id": "flamigo-down",
+         "name": "Duvet de Flamenroule",
+-        "sprite": ""
++        "sprite": "sprites/items/flamigo-down.png"
+       },
+       "flittle-down": {
+         "id": "flittle-down",
+         "name": "Duvet de Flotillon",
+-        "sprite": ""
++        "sprite": "sprites/items/flittle-down.png"
+       },
+       "cramorant-down": {
+         "id": "cramorant-down",
+         "name": "Duvet de Nigosier",
+-        "sprite": ""
++        "sprite": "sprites/items/cramorant-down.png"
+       },
+       "psyduck-down": {
+         "id": "psyduck-down",
+         "name": "Duvet de Psykokwak",
+-        "sprite": ""
++        "sprite": "sprites/items/psyduck-down.png"
+       },
+       "dynite-ore": {
+         "id": "dynite-ore",
+         "name": "Dynamaxium",
+-        "sprite": ""
++        "sprite": "sprites/items/dynite-ore.png"
+       },
+       "loaded-dice": {
+         "id": "loaded-dice",
+         "name": "Dé Pipé",
+-        "sprite": ""
++        "sprite": "sprites/items/loaded-dice.png"
+       },
+       "tasty-trash": {
+         "id": "tasty-trash",
+@@ -51068,12 +51080,12 @@
+       "band-autograph": {
+         "id": "band-autograph",
+         "name": "Dédicace",
+-        "sprite": ""
++        "sprite": "sprites/items/band-autograph.png"
+       },
+       "autograph": {
+         "id": "autograph",
+         "name": "Dédicace de Bob",
+-        "sprite": ""
++        "sprite": "sprites/items/autograph.png"
+       },
+       "x-sp-def": {
+         "id": "x-sp-def",
+@@ -51148,12 +51160,12 @@
+       "leaders-crest": {
+         "id": "leaders-crest",
+         "name": "Emblème du Général",
+-        "sprite": ""
++        "sprite": "sprites/items/leaders-crest.png"
+       },
+       "victreebelite": {
+         "id": "victreebelite",
+         "name": "Empiflorite",
+-        "sprite": ""
++        "sprite": "sprites/items/victreebelite.png"
+       },
+       "swap-snack": {
+         "id": "swap-snack",
+@@ -51213,7 +51225,7 @@
+       "shroodle-ink": {
+         "id": "shroodle-ink",
+         "name": "Encre de Gribouraigne",
+-        "sprite": ""
++        "sprite": "sprites/items/shroodle-ink.png"
+       },
+       "inkay-ink": {
+         "id": "inkay-ink",
+@@ -51503,17 +51515,17 @@
+       "silver-leaf": {
+         "id": "silver-leaf",
+         "name": "Feuille Arg.",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-leaf.png"
+       },
+       "mirror-herb": {
+         "id": "mirror-herb",
+         "name": "Feuille Copieuse",
+-        "sprite": ""
++        "sprite": "sprites/items/mirror-herb.png"
+       },
+       "gold-leaf": {
+         "id": "gold-leaf",
+         "name": "Feuille d'Or",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-leaf.png"
+       },
+       "caster-fern": {
+         "id": "caster-fern",
+@@ -51523,27 +51535,27 @@
+       "skiddo-leaf": {
+         "id": "skiddo-leaf",
+         "name": "Feuille de Cabriolaine",
+-        "sprite": ""
++        "sprite": "sprites/items/skiddo-leaf.png"
+       },
+       "petilil-leaf": {
+         "id": "petilil-leaf",
+         "name": "Feuille de Chlorobule",
+-        "sprite": ""
++        "sprite": "sprites/items/petilil-leaf.png"
+       },
+       "hoppip-leaf": {
+         "id": "hoppip-leaf",
+         "name": "Feuille de Granivol",
+-        "sprite": ""
++        "sprite": "sprites/items/hoppip-leaf.png"
+       },
+       "sewaddle-leaf": {
+         "id": "sewaddle-leaf",
+         "name": "Feuille de Larveyette",
+-        "sprite": ""
++        "sprite": "sprites/items/sewaddle-leaf.png"
+       },
+       "fomantis-leaf": {
+         "id": "fomantis-leaf",
+         "name": "Feuille de Mimantis",
+-        "sprite": ""
++        "sprite": "sprites/items/fomantis-leaf.png"
+       },
+       "oddish-leaf": {
+         "id": "oddish-leaf",
+@@ -51553,37 +51565,37 @@
+       "lotad-leaf": {
+         "id": "lotad-leaf",
+         "name": "Feuille de Nénupiot",
+-        "sprite": ""
++        "sprite": "sprites/items/lotad-leaf.png"
+       },
+       "sunkern-leaf": {
+         "id": "sunkern-leaf",
+         "name": "Feuille de Tournegrin",
+-        "sprite": ""
++        "sprite": "sprites/items/sunkern-leaf.png"
+       },
+       "tropius-leaf": {
+         "id": "tropius-leaf",
+         "name": "Feuille de Tropius",
+-        "sprite": ""
++        "sprite": "sprites/items/tropius-leaf.png"
+       },
+       "snom-thread": {
+         "id": "snom-thread",
+         "name": "Fil de Frissonille",
+-        "sprite": ""
++        "sprite": "sprites/items/snom-thread.png"
+       },
+       "grubbin-thread": {
+         "id": "grubbin-thread",
+         "name": "Fil de Larvibule",
+-        "sprite": ""
++        "sprite": "sprites/items/grubbin-thread.png"
+       },
+       "linking-cord": {
+         "id": "linking-cord",
+         "name": "Fil de Liaison",
+-        "sprite": ""
++        "sprite": "sprites/items/linking-cord.png"
+       },
+       "spinarak-thread": {
+         "id": "spinarak-thread",
+         "name": "Fil de Mimigal",
+-        "sprite": ""
++        "sprite": "sprites/items/spinarak-thread.png"
+       },
+       "joltik-thread": {
+         "id": "joltik-thread",
+@@ -51593,7 +51605,7 @@
+       "tarountula-thread": {
+         "id": "tarountula-thread",
+         "name": "Fil de Tissenboule",
+-        "sprite": ""
++        "sprite": "sprites/items/tarountula-thread.png"
+       },
+       "dewpider-thread": {
+         "id": "dewpider-thread",
+@@ -51608,12 +51620,12 @@
+       "fried-fillet": {
+         "id": "fried-fillet",
+         "name": "Filet Frit",
+-        "sprite": ""
++        "sprite": "sprites/items/fried-fillet.png"
+       },
+       "smoked-fillet": {
+         "id": "smoked-fillet",
+         "name": "Filet Fumé",
+-        "sprite": ""
++        "sprite": "sprites/items/smoked-fillet.png"
+       },
+       "slowbronite": {
+         "id": "slowbronite",
+@@ -51633,12 +51645,12 @@
+       "flower-sweet": {
+         "id": "flower-sweet",
+         "name": "Fleur en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/flower-sweet.png"
+       },
+       "floettite": {
+         "id": "floettite",
+         "name": "Floettite",
+-        "sprite": ""
++        "sprite": "sprites/items/floettite.png"
+       },
+       "grassium-z--held": {
+         "id": "grassium-z--held",
+@@ -51658,17 +51670,17 @@
+       "glimmoranite": {
+         "id": "glimmoranite",
+         "name": "Floréclatite",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmoranite.png"
+       },
+       "illumise-fluid": {
+         "id": "illumise-fluid",
+         "name": "Fluide de Lumivole",
+-        "sprite": ""
++        "sprite": "sprites/items/illumise-fluid.png"
+       },
+       "volbeat-fluid": {
+         "id": "volbeat-fluid",
+         "name": "Fluide de Muciole",
+-        "sprite": ""
++        "sprite": "sprites/items/volbeat-fluid.png"
+       },
+       "solosis-gel": {
+         "id": "solosis-gel",
+@@ -51738,7 +51750,7 @@
+       "fossilized-dino": {
+         "id": "fossilized-dino",
+         "name": "Fossile Aileron",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-dino.png"
+       },
+       "armor-fossil": {
+         "id": "armor-fossil",
+@@ -51753,7 +51765,7 @@
+       "fossilized-drake": {
+         "id": "fossilized-drake",
+         "name": "Fossile Dragon",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-drake.png"
+       },
+       "dome-fossil": {
+         "id": "dome-fossil",
+@@ -51778,7 +51790,7 @@
+       "fossilized-bird": {
+         "id": "fossilized-bird",
+         "name": "Fossile Oiseau",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-bird.png"
+       },
+       "cover-fossil": {
+         "id": "cover-fossil",
+@@ -51793,7 +51805,7 @@
+       "fossilized-fish": {
+         "id": "fossilized-fish",
+         "name": "Fossile Poisson",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-fish.png"
+       },
+       "root-fossil": {
+         "id": "root-fossil",
+@@ -51828,7 +51840,7 @@
+       "wishing-chip": {
+         "id": "wishing-chip",
+         "name": "Fragment Vœu",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-chip.png"
+       },
+       "iron-chunk": {
+         "id": "iron-chunk",
+@@ -51843,7 +51855,7 @@
+       "chingling-fragment": {
+         "id": "chingling-fragment",
+         "name": "Fragment de Korillon",
+-        "sprite": ""
++        "sprite": "sprites/items/chingling-fragment.png"
+       },
+       "wall-fragment": {
+         "id": "wall-fragment",
+@@ -51858,42 +51870,42 @@
+       "geodude-fragment": {
+         "id": "geodude-fragment",
+         "name": "Fragment de Racaillou",
+-        "sprite": ""
++        "sprite": "sprites/items/geodude-fragment.png"
+       },
+       "duskull-fragment": {
+         "id": "duskull-fragment",
+         "name": "Fragment de Skelénox",
+-        "sprite": ""
++        "sprite": "sprites/items/duskull-fragment.png"
+       },
+       "spiritomb-fragment": {
+         "id": "spiritomb-fragment",
+         "name": "Fragment de Spiritomb",
+-        "sprite": ""
++        "sprite": "sprites/items/spiritomb-fragment.png"
+       },
+       "nosepass-fragment": {
+         "id": "nosepass-fragment",
+         "name": "Fragment de Tarinor",
+-        "sprite": ""
++        "sprite": "sprites/items/nosepass-fragment.png"
+       },
+       "sinistea-chip": {
+         "id": "sinistea-chip",
+         "name": "Fragment de Théffroi",
+-        "sprite": ""
++        "sprite": "sprites/items/sinistea-chip.png"
+       },
+       "bronzor-fragment": {
+         "id": "bronzor-fragment",
+         "name": "Fragment d’Archéomire",
+-        "sprite": ""
++        "sprite": "sprites/items/bronzor-fragment.png"
+       },
+       "strawberry": {
+         "id": "strawberry",
+         "name": "Fraise",
+-        "sprite": ""
++        "sprite": "sprites/items/strawberry.png"
+       },
+       "strawberry-sweet": {
+         "id": "strawberry-sweet",
+         "name": "Fraise en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/strawberry-sweet.png"
+       },
+       "articuno-treat": {
+         "id": "articuno-treat",
+@@ -52023,27 +52035,27 @@
+       "fried-food": {
+         "id": "fried-food",
+         "name": "Fritures",
+-        "sprite": ""
++        "sprite": "sprites/items/fried-food.png"
+       },
+       "cheese": {
+         "id": "cheese",
+         "name": "Fromage",
+-        "sprite": ""
++        "sprite": "sprites/items/cheese.png"
+       },
+       "cream-cheese": {
+         "id": "cream-cheese",
+         "name": "Fromage Frais",
+-        "sprite": ""
++        "sprite": "sprites/items/cream-cheese.png"
+       },
+       "moomoo-cheese": {
+         "id": "moomoo-cheese",
+         "name": "Fromage Meumeu",
+-        "sprite": ""
++        "sprite": "sprites/items/moomoo-cheese.png"
+       },
+       "fruit-bunch": {
+         "id": "fruit-bunch",
+         "name": "Fruits",
+-        "sprite": ""
++        "sprite": "sprites/items/fruit-bunch.png"
+       },
+       "surge-badge": {
+         "id": "surge-badge",
+@@ -52098,7 +52110,7 @@
+       "beach-glass": {
+         "id": "beach-glass",
+         "name": "Galet de Verre",
+-        "sprite": ""
++        "sprite": "sprites/items/beach-glass.png"
+       },
+       "lumiose-galette": {
+         "id": "lumiose-galette",
+@@ -52118,7 +52130,7 @@
+       "punching-glove": {
+         "id": "punching-glove",
+         "name": "Gant de Boxe",
+-        "sprite": ""
++        "sprite": "sprites/items/punching-glove.png"
+       },
+       "guard-spec": {
+         "id": "guard-spec",
+@@ -52128,7 +52140,7 @@
+       "ability-shield": {
+         "id": "ability-shield",
+         "name": "Garde-Talent",
+-        "sprite": ""
++        "sprite": "sprites/items/ability-shield.png"
+       },
+       "gardevoirite": {
+         "id": "gardevoirite",
+@@ -52138,27 +52150,27 @@
+       "drifloon-gas": {
+         "id": "drifloon-gas",
+         "name": "Gaz de Baudrive",
+-        "sprite": ""
++        "sprite": "sprites/items/drifloon-gas.png"
+       },
+       "gastly-gas": {
+         "id": "gastly-gas",
+         "name": "Gaz de Fantominus",
+-        "sprite": ""
++        "sprite": "sprites/items/gastly-gas.png"
+       },
+       "koffing-gas": {
+         "id": "koffing-gas",
+         "name": "Gaz de Smogo",
+-        "sprite": ""
++        "sprite": "sprites/items/koffing-gas.png"
+       },
+       "salandit-gas": {
+         "id": "salandit-gas",
+         "name": "Gaz de Tritox",
+-        "sprite": ""
++        "sprite": "sprites/items/salandit-gas.png"
+       },
+       "varoom-fume": {
+         "id": "varoom-fume",
+         "name": "Gaz de Vrombi",
+-        "sprite": ""
++        "sprite": "sprites/items/varoom-fume.png"
+       },
+       "blue-orb": {
+         "id": "blue-orb",
+@@ -52198,12 +52210,12 @@
+       "bergmite-ice": {
+         "id": "bergmite-ice",
+         "name": "Glace de Grelaçon",
+-        "sprite": ""
++        "sprite": "sprites/items/bergmite-ice.png"
+       },
+       "cryogonal-ice": {
+         "id": "cryogonal-ice",
+         "name": "Glace d’Hexagel",
+-        "sprite": ""
++        "sprite": "sprites/items/cryogonal-ice.png"
+       },
+       "never-melt-ice": {
+         "id": "never-melt-ice",
+@@ -52213,7 +52225,7 @@
+       "baxcalibrite": {
+         "id": "baxcalibrite",
+         "name": "Glaivodite",
+-        "sprite": ""
++        "sprite": "sprites/items/baxcalibrite.png"
+       },
+       "tidal-bell": {
+         "id": "tidal-bell",
+@@ -52233,37 +52245,37 @@
+       "adamant-crystal": {
+         "id": "adamant-crystal",
+         "name": "Globe Adamant",
+-        "sprite": ""
++        "sprite": "sprites/items/adamant-crystal.png"
+       },
+       "lustrous-globe": {
+         "id": "lustrous-globe",
+         "name": "Globe Perlé",
+-        "sprite": ""
++        "sprite": "sprites/items/lustrous-globe.png"
+       },
+       "griseous-core": {
+         "id": "griseous-core",
+         "name": "Globe Platiné",
+-        "sprite": ""
++        "sprite": "sprites/items/griseous-core.png"
+       },
+       "golurkite": {
+         "id": "golurkite",
+         "name": "Golemastokite",
+-        "sprite": ""
++        "sprite": "sprites/items/golurkite.png"
+       },
+       "barbaracite": {
+         "id": "barbaracite",
+         "name": "Golgopathite",
+-        "sprite": ""
++        "sprite": "sprites/items/barbaracite.png"
+       },
+       "delphoxite": {
+         "id": "delphoxite",
+         "name": "Goupelinite",
+-        "sprite": ""
++        "sprite": "sprites/items/delphoxite.png"
+       },
+       "blue-bottle": {
+         "id": "blue-bottle",
+         "name": "Gourde Bleue",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-bottle.png"
+       },
+       "steel-bottle-(b)": {
+         "id": "steel-bottle-(b)",
+@@ -52283,27 +52295,27 @@
+       "yellow-bottle": {
+         "id": "yellow-bottle",
+         "name": "Gourde Jaune",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-bottle.png"
+       },
+       "pink-bottle": {
+         "id": "pink-bottle",
+         "name": "Gourde Rose",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-bottle.png"
+       },
+       "silver-bottle": {
+         "id": "silver-bottle",
+         "name": "Gourde Titane (Argent)",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-bottle.png"
+       },
+       "bronze-bottle": {
+         "id": "bronze-bottle",
+         "name": "Gourde Titane (Bronze)",
+-        "sprite": ""
++        "sprite": "sprites/items/bronze-bottle.png"
+       },
+       "gold-bottle": {
+         "id": "gold-bottle",
+         "name": "Gourde Titane (Or)",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-bottle.png"
+       },
+       "academy-bottle-(1)": {
+         "id": "academy-bottle-(1)",
+@@ -52318,17 +52330,17 @@
+       "diamond-bottle": {
+         "id": "diamond-bottle",
+         "name": "Gourde à Losanges",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-bottle.png"
+       },
+       "polka-dot-bottle": {
+         "id": "polka-dot-bottle",
+         "name": "Gourde à Pois",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-bottle.png"
+       },
+       "striped-bottle": {
+         "id": "striped-bottle",
+         "name": "Gourde à Rayures",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-bottle.png"
+       },
+       "gracidea": {
+         "id": "gracidea",
+@@ -52368,12 +52380,12 @@
+       "morpeko-snack": {
+         "id": "morpeko-snack",
+         "name": "Graine de Morpeko",
+-        "sprite": ""
++        "sprite": "sprites/items/morpeko-snack.png"
+       },
+       "capsakid-seed": {
+         "id": "capsakid-seed",
+         "name": "Graine de Pimito",
+-        "sprite": ""
++        "sprite": "sprites/items/capsakid-seed.png"
+       },
+       "electric-seed": {
+         "id": "electric-seed",
+@@ -52383,12 +52395,12 @@
+       "carrot-seeds": {
+         "id": "carrot-seeds",
+         "name": "Graines Carotte",
+-        "sprite": ""
++        "sprite": "sprites/items/carrot-seeds.png"
+       },
+       "cetoddle-grease": {
+         "id": "cetoddle-grease",
+         "name": "Graisse de Piétacé",
+-        "sprite": ""
++        "sprite": "sprites/items/cetoddle-grease.png"
+       },
+       "big-pearl": {
+         "id": "big-pearl",
+@@ -52418,42 +52430,42 @@
+       "komala-claw": {
+         "id": "komala-claw",
+         "name": "Griffe de Dodoala",
+-        "sprite": ""
++        "sprite": "sprites/items/komala-claw.png"
+       },
+       "sneasel-claw": {
+         "id": "sneasel-claw",
+         "name": "Griffe de Farfuret",
+-        "sprite": ""
++        "sprite": "sprites/items/sneasel-claw.png"
+       },
+       "chewtle-claw": {
+         "id": "chewtle-claw",
+         "name": "Griffe de Khélocrok",
+-        "sprite": ""
++        "sprite": "sprites/items/chewtle-claw.png"
+       },
+       "mienfoo-claw": {
+         "id": "mienfoo-claw",
+         "name": "Griffe de Kungfouine",
+-        "sprite": ""
++        "sprite": "sprites/items/mienfoo-claw.png"
+       },
+       "nymble-claw": {
+         "id": "nymble-claw",
+         "name": "Griffe de Lilliterelle",
+-        "sprite": ""
++        "sprite": "sprites/items/nymble-claw.png"
+       },
+       "zangoose-claw": {
+         "id": "zangoose-claw",
+         "name": "Griffe de Mangriff",
+-        "sprite": ""
++        "sprite": "sprites/items/zangoose-claw.png"
+       },
+       "sandile-claw": {
+         "id": "sandile-claw",
+         "name": "Griffe de Mascaïman",
+-        "sprite": ""
++        "sprite": "sprites/items/sandile-claw.png"
+       },
+       "slowpoke-claw": {
+         "id": "slowpoke-claw",
+         "name": "Griffe de Ramoloss",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-claw.png"
+       },
+       "drilbur-claw": {
+         "id": "drilbur-claw",
+@@ -52463,17 +52475,17 @@
+       "sandshrew-claw": {
+         "id": "sandshrew-claw",
+         "name": "Griffe de Sabelette",
+-        "sprite": ""
++        "sprite": "sprites/items/sandshrew-claw.png"
+       },
+       "heracross-claw": {
+         "id": "heracross-claw",
+         "name": "Griffe de Scarhino",
+-        "sprite": ""
++        "sprite": "sprites/items/heracross-claw.png"
+       },
+       "teddiursa-claw": {
+         "id": "teddiursa-claw",
+         "name": "Griffe de Teddiursa",
+-        "sprite": ""
++        "sprite": "sprites/items/teddiursa-claw.png"
+       },
+       "beldum-claw": {
+         "id": "beldum-claw",
+@@ -52483,17 +52495,17 @@
+       "larvitar-claw": {
+         "id": "larvitar-claw",
+         "name": "Griffe d’Embrylex",
+-        "sprite": ""
++        "sprite": "sprites/items/larvitar-claw.png"
+       },
+       "scyther-claw": {
+         "id": "scyther-claw",
+         "name": "Griffe d’Insécateur",
+-        "sprite": ""
++        "sprite": "sprites/items/scyther-claw.png"
+       },
+       "big-bamboo-shoot": {
+         "id": "big-bamboo-shoot",
+         "name": "Gros Bambou",
+-        "sprite": ""
++        "sprite": "sprites/items/big-bamboo-shoot.png"
+       },
+       "big-mushroom": {
+         "id": "big-mushroom",
+@@ -52503,7 +52515,7 @@
+       "large-leek": {
+         "id": "large-leek",
+         "name": "Gros Poireau",
+-        "sprite": ""
++        "sprite": "sprites/items/large-leek.png"
+       },
+       "hoennian-salt": {
+         "id": "hoennian-salt",
+@@ -52518,7 +52530,7 @@
+       "heavy-duty-boots": {
+         "id": "heavy-duty-boots",
+         "name": "Grosses Bottes",
+-        "sprite": ""
++        "sprite": "sprites/items/heavy-duty-boots.png"
+       },
+       "full-restore": {
+         "id": "full-restore",
+@@ -52533,12 +52545,12 @@
+       "tin-of-beans": {
+         "id": "tin-of-beans",
+         "name": "Haricots",
+-        "sprite": ""
++        "sprite": "sprites/items/tin-of-beans.png"
+       },
+       "heatranite": {
+         "id": "heatranite",
+         "name": "Heatranite",
+-        "sprite": ""
++        "sprite": "sprites/items/heatranite.png"
+       },
+       "white-herb": {
+         "id": "white-herb",
+@@ -52568,7 +52580,7 @@
+       "falinksite": {
+         "id": "falinksite",
+         "name": "Hexadronite",
+-        "sprite": ""
++        "sprite": "sprites/items/falinksite.png"
+       },
+       "holo-caster": {
+         "id": "holo-caster",
+@@ -52603,12 +52615,12 @@
+       "olive-oil": {
+         "id": "olive-oil",
+         "name": "Huile d’Olive",
+-        "sprite": ""
++        "sprite": "sprites/items/olive-oil.png"
+       },
+       "smoliv-oil": {
+         "id": "smoliv-oil",
+         "name": "Huile d’Olivini",
+-        "sprite": ""
++        "sprite": "sprites/items/smoliv-oil.png"
+       },
+       "ultra-ball": {
+         "id": "ultra-ball",
+@@ -52668,12 +52680,12 @@
+       "ham": {
+         "id": "ham",
+         "name": "Jambon Blanc",
+-        "sprite": ""
++        "sprite": "sprites/items/ham.png"
+       },
+       "prosciutto": {
+         "id": "prosciutto",
+         "name": "Jambon Cru",
+-        "sprite": ""
++        "sprite": "sprites/items/prosciutto.png"
+       },
+       "item-drop": {
+         "id": "item-drop",
+@@ -52778,12 +52790,12 @@
+       "carbink-jewel": {
+         "id": "carbink-jewel",
+         "name": "Joyau de Strassie",
+-        "sprite": ""
++        "sprite": "sprites/items/carbink-jewel.png"
+       },
+       "sableye-gem": {
+         "id": "sableye-gem",
+         "name": "Joyau de Ténéfix",
+-        "sprite": ""
++        "sprite": "sprites/items/sableye-gem.png"
+       },
+       "electric-gem": {
+         "id": "electric-gem",
+@@ -52803,7 +52815,7 @@
+       "applin-juice": {
+         "id": "applin-juice",
+         "name": "Jus de Verpom",
+-        "sprite": ""
++        "sprite": "sprites/items/applin-juice.png"
+       },
+       "kangaskhanite": {
+         "id": "kangaskhanite",
+@@ -52813,7 +52825,7 @@
+       "ketchup": {
+         "id": "ketchup",
+         "name": "Ketchup",
+-        "sprite": ""
++        "sprite": "sprites/items/ketchup.png"
+       },
+       "pokeblock-kit": {
+         "id": "pokeblock-kit",
+@@ -52823,17 +52835,17 @@
+       "camping-gear": {
+         "id": "camping-gear",
+         "name": "Kit de Camping",
+-        "sprite": ""
++        "sprite": "sprites/items/camping-gear.png"
+       },
+       "kiwi": {
+         "id": "kiwi",
+         "name": "Kiwi",
+-        "sprite": ""
++        "sprite": "sprites/items/kiwi.png"
+       },
+       "dragalgite": {
+         "id": "dragalgite",
+         "name": "Kravarekite",
+-        "sprite": ""
++        "sprite": "sprites/items/dragalgite.png"
+       },
+       "sprayduck": {
+         "id": "sprayduck",
+@@ -52848,7 +52860,7 @@
+       "mareep-wool": {
+         "id": "mareep-wool",
+         "name": "Laine de Wattouat",
+-        "sprite": ""
++        "sprite": "sprites/items/mareep-wool.png"
+       },
+       "moomoo-milk": {
+         "id": "moomoo-milk",
+@@ -52858,22 +52870,22 @@
+       "coconut-milk": {
+         "id": "coconut-milk",
+         "name": "Lait de Coco",
+-        "sprite": ""
++        "sprite": "sprites/items/coconut-milk.png"
+       },
+       "lettuce": {
+         "id": "lettuce",
+         "name": "Laitue",
+-        "sprite": ""
++        "sprite": "sprites/items/lettuce.png"
+       },
+       "pawniard-blade": {
+         "id": "pawniard-blade",
+         "name": "Lame de Scalpion",
+-        "sprite": ""
++        "sprite": "sprites/items/pawniard-blade.png"
+       },
+       "misdreavus-tears": {
+         "id": "misdreavus-tears",
+         "name": "Larme de Feuforêve",
+-        "sprite": ""
++        "sprite": "sprites/items/misdreavus-tears.png"
+       },
+       "lapras-teardrop": {
+         "id": "lapras-teardrop",
+@@ -52883,7 +52895,7 @@
+       "bonsly-tears": {
+         "id": "bonsly-tears",
+         "name": "Larme de Manzaï",
+-        "sprite": ""
++        "sprite": "sprites/items/bonsly-tears.png"
+       },
+       "latiasite": {
+         "id": "latiasite",
+@@ -52903,12 +52915,12 @@
+       "numel-lava": {
+         "id": "numel-lava",
+         "name": "Lave de Chamallot",
+-        "sprite": ""
++        "sprite": "sprites/items/numel-lava.png"
+       },
+       "slugma-lava": {
+         "id": "slugma-lava",
+         "name": "Lave de Limagma",
+-        "sprite": ""
++        "sprite": "sprites/items/slugma-lava.png"
+       },
+       "ds-sounds": {
+         "id": "ds-sounds",
+@@ -52968,7 +52980,7 @@
+       "old-letter": {
+         "id": "old-letter",
+         "name": "Lettre Jaunie",
+-        "sprite": ""
++        "sprite": "sprites/items/old-letter.png"
+       },
+       "thanks-mail": {
+         "id": "thanks-mail",
+@@ -53033,7 +53045,7 @@
+       "bellsprout-vine": {
+         "id": "bellsprout-vine",
+         "name": "Liane de Chétiflor",
+-        "sprite": ""
++        "sprite": "sprites/items/bellsprout-vine.png"
+       },
+       "luminous-moss": {
+         "id": "luminous-moss",
+@@ -53068,7 +53080,7 @@
+       "sonias-book": {
+         "id": "sonias-book",
+         "name": "Livre de Sonya",
+-        "sprite": ""
++        "sprite": "sprites/items/sonias-book.png"
+       },
+       "scarlet-book-(1)": {
+         "id": "scarlet-book-(1)",
+@@ -53113,12 +53125,12 @@
+       "lucarionite-z": {
+         "id": "lucarionite-z",
+         "name": "Lucarite Z",
+-        "sprite": ""
++        "sprite": "sprites/items/lucarionite-z.png"
+       },
+       "chandelurite": {
+         "id": "chandelurite",
+         "name": "Lugulabrite",
+-        "sprite": ""
++        "sprite": "sprites/items/chandelurite.png"
+       },
+       "light-clay": {
+         "id": "light-clay",
+@@ -53173,7 +53185,7 @@
+       "salad-mix": {
+         "id": "salad-mix",
+         "name": "Légumes",
+-        "sprite": ""
++        "sprite": "sprites/items/salad-mix.png"
+       },
+       "gyaradosite": {
+         "id": "gyaradosite",
+@@ -53183,7 +53195,7 @@
+       "magearnite": {
+         "id": "magearnite",
+         "name": "Magearnite",
+-        "sprite": ""
++        "sprite": "sprites/items/magearnite.png"
+       },
+       "magmarizer": {
+         "id": "magmarizer",
+@@ -53208,12 +53220,12 @@
+       "clothing-trunk": {
+         "id": "clothing-trunk",
+         "name": "Malle à Costumes",
+-        "sprite": ""
++        "sprite": "sprites/items/clothing-trunk.png"
+       },
+       "marmalade": {
+         "id": "marmalade",
+         "name": "Marmelade",
+-        "sprite": ""
++        "sprite": "sprites/items/marmalade.png"
+       },
+       "marshadium-z--held": {
+         "id": "marshadium-z--held",
+@@ -53228,17 +53240,17 @@
+       "teal-mask": {
+         "id": "teal-mask",
+         "name": "Masque Turquoise",
+-        "sprite": ""
++        "sprite": "sprites/items/teal-mask.png"
+       },
+       "cornerstone-mask": {
+         "id": "cornerstone-mask",
+         "name": "Masque de la Pierre",
+-        "sprite": ""
++        "sprite": "sprites/items/cornerstone-mask.png"
+       },
+       "hearthflame-mask": {
+         "id": "hearthflame-mask",
+         "name": "Masque du Fourneau",
+-        "sprite": ""
++        "sprite": "sprites/items/hearthflame-mask.png"
+       },
+       "professors-mask": {
+         "id": "professors-mask",
+@@ -53248,7 +53260,7 @@
+       "wellspring-mask": {
+         "id": "wellspring-mask",
+         "name": "Masque du Puits",
+-        "sprite": ""
++        "sprite": "sprites/items/wellspring-mask.png"
+       },
+       "heavy-ball": {
+         "id": "heavy-ball",
+@@ -53283,12 +53295,12 @@
+       "max-mushrooms": {
+         "id": "max-mushrooms",
+         "name": "Maxi Champi",
+-        "sprite": ""
++        "sprite": "sprites/items/max-mushrooms.png"
+       },
+       "max-honey": {
+         "id": "max-honey",
+         "name": "Maxi Miel",
+-        "sprite": ""
++        "sprite": "sprites/items/max-honey.png"
+       },
+       "big-nugget": {
+         "id": "big-nugget",
+@@ -53303,12 +53315,12 @@
+       "mayonnaise": {
+         "id": "mayonnaise",
+         "name": "Mayonnaise",
+-        "sprite": ""
++        "sprite": "sprites/items/mayonnaise.png"
+       },
+       "toedscool-flaps": {
+         "id": "toedscool-flaps",
+         "name": "Membrane de Terracool",
+-        "sprite": ""
++        "sprite": "sprites/items/toedscool-flaps.png"
+       },
+       "enigmatic-card": {
+         "id": "enigmatic-card",
+@@ -53363,7 +53375,7 @@
+       "excadrite": {
+         "id": "excadrite",
+         "name": "Minotaupite",
+-        "sprite": ""
++        "sprite": "sprites/items/excadrite.png"
+       },
+       "reveal-glass": {
+         "id": "reveal-glass",
+@@ -53373,42 +53385,42 @@
+       "meowsticite": {
+         "id": "meowsticite",
+         "name": "Mistigrixite",
+-        "sprite": ""
++        "sprite": "sprites/items/meowsticite.png"
+       },
+       "resist-mochi": {
+         "id": "resist-mochi",
+         "name": "Mochi Armure",
+-        "sprite": ""
++        "sprite": "sprites/items/resist-mochi.png"
+       },
+       "genius-mochi": {
+         "id": "genius-mochi",
+         "name": "Mochi Esprit",
+-        "sprite": ""
++        "sprite": "sprites/items/genius-mochi.png"
+       },
+       "muscle-mochi": {
+         "id": "muscle-mochi",
+         "name": "Mochi Force",
+-        "sprite": ""
++        "sprite": "sprites/items/muscle-mochi.png"
+       },
+       "clever-mochi": {
+         "id": "clever-mochi",
+         "name": "Mochi Mental",
+-        "sprite": ""
++        "sprite": "sprites/items/clever-mochi.png"
+       },
+       "fresh-start-mochi": {
+         "id": "fresh-start-mochi",
+         "name": "Mochi Renouveau",
+-        "sprite": ""
++        "sprite": "sprites/items/fresh-start-mochi.png"
+       },
+       "health-mochi": {
+         "id": "health-mochi",
+         "name": "Mochi Santé",
+-        "sprite": ""
++        "sprite": "sprites/items/health-mochi.png"
+       },
+       "swift-mochi": {
+         "id": "swift-mochi",
+         "name": "Mochi Sprint",
+-        "sprite": ""
++        "sprite": "sprites/items/swift-mochi.png"
+       },
+       "douse-drive": {
+         "id": "douse-drive",
+@@ -53433,7 +53445,7 @@
+       "froslassite": {
+         "id": "froslassite",
+         "name": "Momartikite",
+-        "sprite": ""
++        "sprite": "sprites/items/froslassite.png"
+       },
+       "comet-shard": {
+         "id": "comet-shard",
+@@ -53443,12 +53455,12 @@
+       "wishing-piece": {
+         "id": "wishing-piece",
+         "name": "Morceau Vœu",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-piece.png"
+       },
+       "crystal-cluster": {
+         "id": "crystal-cluster",
+         "name": "Morceau de Cristal",
+-        "sprite": ""
++        "sprite": "sprites/items/crystal-cluster.png"
+       },
+       "star-piece": {
+         "id": "star-piece",
+@@ -53478,7 +53490,7 @@
+       "rotom-catalog": {
+         "id": "rotom-catalog",
+         "name": "Moti-Catalogue",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-catalog.png"
+       },
+       "roto-hatch": {
+         "id": "roto-hatch",
+@@ -53543,7 +53555,7 @@
+       "rotom-phone": {
+         "id": "rotom-phone",
+         "name": "Motismart",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-phone.png"
+       },
+       "choice-scarf": {
+         "id": "choice-scarf",
+@@ -53568,62 +53580,62 @@
+       "mustard": {
+         "id": "mustard",
+         "name": "Moutarde",
+-        "sprite": ""
++        "sprite": "sprites/items/mustard.png"
+       },
+       "barboach-slime": {
+         "id": "barboach-slime",
+         "name": "Mucus de Barloche",
+-        "sprite": ""
++        "sprite": "sprites/items/barboach-slime.png"
+       },
+       "finizen-mucus": {
+         "id": "finizen-mucus",
+         "name": "Mucus de Dofin",
+-        "sprite": ""
++        "sprite": "sprites/items/finizen-mucus.png"
+       },
+       "gulpin-mucus": {
+         "id": "gulpin-mucus",
+         "name": "Mucus de Gloupti",
+-        "sprite": ""
++        "sprite": "sprites/items/gulpin-mucus.png"
+       },
+       "alomomola-mucus": {
+         "id": "alomomola-mucus",
+         "name": "Mucus de Mamanbo",
+-        "sprite": ""
++        "sprite": "sprites/items/alomomola-mucus.png"
+       },
+       "goomy-goo": {
+         "id": "goomy-goo",
+         "name": "Mucus de Mucuscule",
+-        "sprite": ""
++        "sprite": "sprites/items/goomy-goo.png"
+       },
+       "poliwag-slime": {
+         "id": "poliwag-slime",
+         "name": "Mucus de Ptitard",
+-        "sprite": ""
++        "sprite": "sprites/items/poliwag-slime.png"
+       },
+       "shellos-mucus": {
+         "id": "shellos-mucus",
+         "name": "Mucus de Sancoki",
+-        "sprite": ""
++        "sprite": "sprites/items/shellos-mucus.png"
+       },
+       "tadbulb-mucus": {
+         "id": "tadbulb-mucus",
+         "name": "Mucus de Têtampoule",
+-        "sprite": ""
++        "sprite": "sprites/items/tadbulb-mucus.png"
+       },
+       "tynamo-slime": {
+         "id": "tynamo-slime",
+         "name": "Mucus d’Anchwatt",
+-        "sprite": ""
++        "sprite": "sprites/items/tynamo-slime.png"
+       },
+       "wooper-slime": {
+         "id": "wooper-slime",
+         "name": "Mucus d’Axoloto",
+-        "sprite": ""
++        "sprite": "sprites/items/wooper-slime.png"
+       },
+       "kricketot-shell": {
+         "id": "kricketot-shell",
+         "name": "Mue de Crikzik",
+-        "sprite": ""
++        "sprite": "sprites/items/kricketot-shell.png"
+       },
+       "hometown-muffin": {
+         "id": "hometown-muffin",
+@@ -53748,12 +53760,12 @@
+       "meganiumite": {
+         "id": "meganiumite",
+         "name": "Méganiumite",
+-        "sprite": ""
++        "sprite": "sprites/items/meganiumite.png"
+       },
+       "clefablite": {
+         "id": "clefablite",
+         "name": "Mélodelfite",
+-        "sprite": ""
++        "sprite": "sprites/items/clefablite.png"
+       },
+       "cherish-ball": {
+         "id": "cherish-ball",
+@@ -53763,7 +53775,7 @@
+       "metal-alloy": {
+         "id": "metal-alloy",
+         "name": "Métal Composite",
+-        "sprite": ""
++        "sprite": "sprites/items/metal-alloy.png"
+       },
+       "steelium-z--held": {
+         "id": "steelium-z--held",
+@@ -53818,27 +53830,27 @@
+       "peach-tablecloth": {
+         "id": "peach-tablecloth",
+         "name": "Nappe Beige",
+-        "sprite": ""
++        "sprite": "sprites/items/peach-tablecloth.png"
+       },
+       "blue-tablecloth": {
+         "id": "blue-tablecloth",
+         "name": "Nappe Bleue",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-tablecloth.png"
+       },
+       "battle-tablecloth": {
+         "id": "battle-tablecloth",
+         "name": "Nappe Combat Pokémon",
+-        "sprite": ""
++        "sprite": "sprites/items/battle-tablecloth.png"
+       },
+       "whimsical-tablecloth": {
+         "id": "whimsical-tablecloth",
+         "name": "Nappe Fantaisie",
+-        "sprite": ""
++        "sprite": "sprites/items/whimsical-tablecloth.png"
+       },
+       "spooky-tablecloth": {
+         "id": "spooky-tablecloth",
+         "name": "Nappe Hantée",
+-        "sprite": ""
++        "sprite": "sprites/items/spooky-tablecloth.png"
+       },
+       "b&w-grass-tablecloth": {
+         "id": "b&w-grass-tablecloth",
+@@ -53848,22 +53860,22 @@
+       "yellow-tablecloth": {
+         "id": "yellow-tablecloth",
+         "name": "Nappe Jaune",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-tablecloth.png"
+       },
+       "monstrous-tablecloth": {
+         "id": "monstrous-tablecloth",
+         "name": "Nappe Kaiju",
+-        "sprite": ""
++        "sprite": "sprites/items/monstrous-tablecloth.png"
+       },
+       "lilac-tablecloth": {
+         "id": "lilac-tablecloth",
+         "name": "Nappe Mauve",
+-        "sprite": ""
++        "sprite": "sprites/items/lilac-tablecloth.png"
+       },
+       "mint-tablecloth": {
+         "id": "mint-tablecloth",
+         "name": "Nappe Menthe",
+-        "sprite": ""
++        "sprite": "sprites/items/mint-tablecloth.png"
+       },
+       "blueberry-tablecloth": {
+         "id": "blueberry-tablecloth",
+@@ -53873,7 +53885,7 @@
+       "pink-tablecloth": {
+         "id": "pink-tablecloth",
+         "name": "Nappe Rose",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-tablecloth.png"
+       },
+       "plaid-tablecloth-(b)": {
+         "id": "plaid-tablecloth-(b)",
+@@ -53893,7 +53905,7 @@
+       "leafy-tablecloth": {
+         "id": "leafy-tablecloth",
+         "name": "Nappe Verdoyante",
+-        "sprite": ""
++        "sprite": "sprites/items/leafy-tablecloth.png"
+       },
+       "academy-tablecloth-(1)": {
+         "id": "academy-tablecloth-(1)",
+@@ -53908,17 +53920,17 @@
+       "diamond-tablecloth": {
+         "id": "diamond-tablecloth",
+         "name": "Nappe à Losanges",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-tablecloth.png"
+       },
+       "polka-dot-tablecloth": {
+         "id": "polka-dot-tablecloth",
+         "name": "Nappe à Pois",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-tablecloth.png"
+       },
+       "striped-tablecloth": {
+         "id": "striped-tablecloth",
+         "name": "Nappe à Rayures",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-tablecloth.png"
+       },
+       "blue-canari-plush-(1)": {
+         "id": "blue-canari-plush-(1)",
+@@ -54048,17 +54060,17 @@
+       "combee-honey": {
+         "id": "combee-honey",
+         "name": "Nectar d’Apitrini",
+-        "sprite": ""
++        "sprite": "sprites/items/combee-honey.png"
+       },
+       "surskit-syrup": {
+         "id": "surskit-syrup",
+         "name": "Nectar d’Arakdo",
+-        "sprite": ""
++        "sprite": "sprites/items/surskit-syrup.png"
+       },
+       "tatsugirinite": {
+         "id": "tatsugirinite",
+         "name": "Nigirigonite",
+-        "sprite": ""
++        "sprite": "sprites/items/tatsugirinite.png"
+       },
+       "colress-machine": {
+         "id": "colress-machine",
+@@ -54133,17 +54145,17 @@
+       "legendary-clue-1": {
+         "id": "legendary-clue-1",
+         "name": "Note Légende 1",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-1.png"
+       },
+       "legendary-clue-2": {
+         "id": "legendary-clue-2",
+         "name": "Note Légende 2",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-2.png"
+       },
+       "legendary-clue-3": {
+         "id": "legendary-clue-3",
+         "name": "Note Légende 3",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-3.png"
+       },
+       "guidebook": {
+         "id": "guidebook",
+@@ -54153,12 +54165,12 @@
+       "noodles": {
+         "id": "noodles",
+         "name": "Nouilles",
+-        "sprite": ""
++        "sprite": "sprites/items/noodles.png"
+       },
+       "instant-noodles": {
+         "id": "instant-noodles",
+         "name": "Nouilles (G8)",
+-        "sprite": ""
++        "sprite": "sprites/items/instant-noodles.png"
+       },
+       "fairium-z--held": {
+         "id": "fairium-z--held",
+@@ -54173,7 +54185,7 @@
+       "pyroarite": {
+         "id": "pyroarite",
+         "name": "Néméliosite",
+-        "sprite": ""
++        "sprite": "sprites/items/pyroarite.png"
+       },
+       "sprinklotad": {
+         "id": "sprinklotad",
+@@ -54228,7 +54240,7 @@
+       "black-augurite": {
+         "id": "black-augurite",
+         "name": "Obsidienne",
+-        "sprite": ""
++        "sprite": "sprites/items/black-augurite.png"
+       },
+       "aux-power": {
+         "id": "aux-power",
+@@ -54248,17 +54260,17 @@
+       "eelektrossite": {
+         "id": "eelektrossite",
+         "name": "Ohmassacrite",
+-        "sprite": ""
++        "sprite": "sprites/items/eelektrossite.png"
+       },
+       "onion": {
+         "id": "onion",
+         "name": "Oignon",
+-        "sprite": ""
++        "sprite": "sprites/items/onion.png"
+       },
+       "red-onion": {
+         "id": "red-onion",
+         "name": "Oignon Rouge",
+-        "sprite": ""
++        "sprite": "sprites/items/red-onion.png"
+       },
+       "shieldon-claw": {
+         "id": "shieldon-claw",
+@@ -54268,7 +54280,7 @@
+       "phanpy-nail": {
+         "id": "phanpy-nail",
+         "name": "Ongle de Phanpy",
+-        "sprite": ""
++        "sprite": "sprites/items/phanpy-nail.png"
+       },
+       "glalitite": {
+         "id": "glalitite",
+@@ -54318,7 +54330,7 @@
+       "tera-orb": {
+         "id": "tera-orb",
+         "name": "Orbe Téracristal",
+-        "sprite": ""
++        "sprite": "sprites/items/tera-orb.png"
+       },
+       "jade-orb": {
+         "id": "jade-orb",
+@@ -54343,7 +54355,7 @@
+       "brittle-bones": {
+         "id": "brittle-bones",
+         "name": "Os à Moelle",
+-        "sprite": ""
++        "sprite": "sprites/items/brittle-bones.png"
+       },
+       "pp-max": {
+         "id": "pp-max",
+@@ -54413,7 +54425,7 @@
+       "bread": {
+         "id": "bread",
+         "name": "Pain de Mie",
+-        "sprite": ""
++        "sprite": "sprites/items/bread.png"
+       },
+       "choice-dumpling": {
+         "id": "choice-dumpling",
+@@ -54428,7 +54440,7 @@
+       "utility-umbrella": {
+         "id": "utility-umbrella",
+         "name": "Parapluie Solide",
+-        "sprite": ""
++        "sprite": "sprites/items/utility-umbrella.png"
+       },
+       "park-ball": {
+         "id": "park-ball",
+@@ -54443,12 +54455,12 @@
+       "lure": {
+         "id": "lure",
+         "name": "Parfum",
+-        "sprite": ""
++        "sprite": "sprites/items/lure.png"
+       },
+       "max-lure": {
+         "id": "max-lure",
+         "name": "Parfum Max",
+-        "sprite": ""
++        "sprite": "sprites/items/max-lure.png"
+       },
+       "machine-part": {
+         "id": "machine-part",
+@@ -54458,12 +54470,12 @@
+       "crown-pass": {
+         "id": "crown-pass",
+         "name": "Pass Couronneige",
+-        "sprite": ""
++        "sprite": "sprites/items/crown-pass.png"
+       },
+       "armor-pass": {
+         "id": "armor-pass",
+         "name": "Pass Isolarmure",
+-        "sprite": ""
++        "sprite": "sprites/items/armor-pass.png"
+       },
+       "ss-ticket-(gp/ge)": {
+         "id": "ss-ticket-(gp/ge)",
+@@ -54528,7 +54540,7 @@
+       "ability-patch": {
+         "id": "ability-patch",
+         "name": "Patch Talent",
+-        "sprite": ""
++        "sprite": "sprites/items/ability-patch.png"
+       },
+       "metal-coat": {
+         "id": "metal-coat",
+@@ -54543,12 +54555,12 @@
+       "yarn-ball": {
+         "id": "yarn-ball",
+         "name": "Pelote de Laine",
+-        "sprite": ""
++        "sprite": "sprites/items/yarn-ball.png"
+       },
+       "roto-stick": {
+         "id": "roto-stick",
+         "name": "Perche à Motismart",
+-        "sprite": ""
++        "sprite": "sprites/items/roto-stick.png"
+       },
+       "pearl": {
+         "id": "pearl",
+@@ -54563,12 +54575,12 @@
+       "shellder-pearl": {
+         "id": "shellder-pearl",
+         "name": "Perle de Kokiyas",
+-        "sprite": ""
++        "sprite": "sprites/items/shellder-pearl.png"
+       },
+       "spoink-pearl": {
+         "id": "spoink-pearl",
+         "name": "Perle de Spoink",
+-        "sprite": ""
++        "sprite": "sprites/items/spoink-pearl.png"
+       },
+       "permit": {
+         "id": "permit",
+@@ -54578,12 +54590,12 @@
+       "tiny-bamboo-shoot": {
+         "id": "tiny-bamboo-shoot",
+         "name": "Petit Bambou",
+-        "sprite": ""
++        "sprite": "sprites/items/tiny-bamboo-shoot.png"
+       },
+       "small-bouquet": {
+         "id": "small-bouquet",
+         "name": "Petit Bouquet",
+-        "sprite": ""
++        "sprite": "sprites/items/small-bouquet.png"
+       },
+       "tiny-mushroom": {
+         "id": "tiny-mushroom",
+@@ -54723,17 +54735,17 @@
+       "jalapeno": {
+         "id": "jalapeno",
+         "name": "Piment",
+-        "sprite": ""
++        "sprite": "sprites/items/jalapeno.png"
+       },
+       "klawf-claw": {
+         "id": "klawf-claw",
+         "name": "Pince de Craparoi",
+-        "sprite": ""
++        "sprite": "sprites/items/klawf-claw.png"
+       },
+       "clauncher-claw": {
+         "id": "clauncher-claw",
+         "name": "Pince de Flingouste",
+-        "sprite": ""
++        "sprite": "sprites/items/clauncher-claw.png"
+       },
+       "cranidos-spike": {
+         "id": "cranidos-spike",
+@@ -54748,47 +54760,47 @@
+       "silver-pick": {
+         "id": "silver-pick",
+         "name": "Pique Argentée",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-pick.png"
+       },
+       "magical-heart-pick": {
+         "id": "magical-heart-pick",
+         "name": "Pique Cœur Magique",
+-        "sprite": ""
++        "sprite": "sprites/items/magical-heart-pick.png"
+       },
+       "gold-pick": {
+         "id": "gold-pick",
+         "name": "Pique Dorée",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-pick.png"
+       },
+       "party-sparkler-pick": {
+         "id": "party-sparkler-pick",
+         "name": "Pique Feu d’Artifice",
+-        "sprite": ""
++        "sprite": "sprites/items/party-sparkler-pick.png"
+       },
+       "sunrise-flower-pick": {
+         "id": "sunrise-flower-pick",
+         "name": "Pique Fleur du Levant",
+-        "sprite": ""
++        "sprite": "sprites/items/sunrise-flower-pick.png"
+       },
+       "sunset-flower-pick": {
+         "id": "sunset-flower-pick",
+         "name": "Pique Fleur du Ponant",
+-        "sprite": ""
++        "sprite": "sprites/items/sunset-flower-pick.png"
+       },
+       "blue-sky-flower-pick": {
+         "id": "blue-sky-flower-pick",
+         "name": "Pique Fleur d’Azur",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-sky-flower-pick.png"
+       },
+       "parasol-pick": {
+         "id": "parasol-pick",
+         "name": "Pique Parasol",
+-        "sprite": ""
++        "sprite": "sprites/items/parasol-pick.png"
+       },
+       "pika-pika-pick": {
+         "id": "pika-pika-pick",
+         "name": "Pique Pikapika",
+-        "sprite": ""
++        "sprite": "sprites/items/pika-pika-pick.png"
+       },
+       "fiery-pick": {
+         "id": "fiery-pick",
+@@ -54798,52 +54810,52 @@
+       "vee-vee-pick": {
+         "id": "vee-vee-pick",
+         "name": "Pique Volivoli",
+-        "sprite": ""
++        "sprite": "sprites/items/vee-vee-pick.png"
+       },
+       "heroic-sword-pick": {
+         "id": "heroic-sword-pick",
+         "name": "Pique Épée du Héros",
+-        "sprite": ""
++        "sprite": "sprites/items/heroic-sword-pick.png"
+       },
+       "magical-star-pick": {
+         "id": "magical-star-pick",
+         "name": "Pique Étoile Magique",
+-        "sprite": ""
++        "sprite": "sprites/items/magical-star-pick.png"
+       },
+       "smiling-vee-pick": {
+         "id": "smiling-vee-pick",
+         "name": "Pique Évo Rit",
+-        "sprite": ""
++        "sprite": "sprites/items/smiling-vee-pick.png"
+       },
+       "blue-poke-ball-pick": {
+         "id": "blue-poke-ball-pick",
+         "name": "Pique à Ball Bleue",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-poke-ball-pick.png"
+       },
+       "red-poke-ball-pick": {
+         "id": "red-poke-ball-pick",
+         "name": "Pique à Ball Rouge",
+-        "sprite": ""
++        "sprite": "sprites/items/red-poke-ball-pick.png"
+       },
+       "green-poke-ball-pick": {
+         "id": "green-poke-ball-pick",
+         "name": "Pique à Ball Verte",
+-        "sprite": ""
++        "sprite": "sprites/items/green-poke-ball-pick.png"
+       },
+       "winking-pika-pick": {
+         "id": "winking-pika-pick",
+         "name": "Pique à Chu Fripon",
+-        "sprite": ""
++        "sprite": "sprites/items/winking-pika-pick.png"
+       },
+       "blue-flag-pick": {
+         "id": "blue-flag-pick",
+         "name": "Pique à Fanion Bleu",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-flag-pick.png"
+       },
+       "red-flag-pick": {
+         "id": "red-flag-pick",
+         "name": "Pique à Fanion Rouge",
+-        "sprite": ""
++        "sprite": "sprites/items/red-flag-pick.png"
+       },
+       "amulet-coin": {
+         "id": "amulet-coin",
+@@ -54853,7 +54865,7 @@
+       "gimmighoul-coin": {
+         "id": "gimmighoul-coin",
+         "name": "Pièce de Mordudor",
+-        "sprite": ""
++        "sprite": "sprites/items/gimmighoul-coin.png"
+       },
+       "pep-up-plant": {
+         "id": "pep-up-plant",
+@@ -54923,7 +54935,7 @@
+       "legend-plate": {
+         "id": "legend-plate",
+         "name": "Plaque Légende",
+-        "sprite": ""
++        "sprite": "sprites/items/legend-plate.png"
+       },
+       "dread-plate": {
+         "id": "dread-plate",
+@@ -54943,7 +54955,7 @@
+       "blank-plate": {
+         "id": "blank-plate",
+         "name": "Plaque Renouveau",
+-        "sprite": ""
++        "sprite": "sprites/items/blank-plate.png"
+       },
+       "stone-plate": {
+         "id": "stone-plate",
+@@ -55073,7 +55085,7 @@
+       "swablu-fluff": {
+         "id": "swablu-fluff",
+         "name": "Plume de Tylton",
+-        "sprite": ""
++        "sprite": "sprites/items/swablu-fluff.png"
+       },
+       "vullaby-wing": {
+         "id": "vullaby-wing",
+@@ -55098,17 +55110,17 @@
+       "catching-pocket": {
+         "id": "catching-pocket",
+         "name": "Poche de Capture",
+-        "sprite": ""
++        "sprite": "sprites/items/catching-pocket.png"
+       },
+       "battle-pocket": {
+         "id": "battle-pocket",
+         "name": "Poche de Combat",
+-        "sprite": ""
++        "sprite": "sprites/items/battle-pocket.png"
+       },
+       "power-up-pocket": {
+         "id": "power-up-pocket",
+         "name": "Poche à Renforts",
+-        "sprite": ""
++        "sprite": "sprites/items/power-up-pocket.png"
+       },
+       "power-weight": {
+         "id": "power-weight",
+@@ -55118,7 +55130,7 @@
+       "dynamax-band": {
+         "id": "dynamax-band",
+         "name": "Poignet Dynamax",
+-        "sprite": ""
++        "sprite": "sprites/items/dynamax-band.png"
+       },
+       "power-bracer": {
+         "id": "power-bracer",
+@@ -55128,17 +55140,17 @@
+       "growlithe-fur": {
+         "id": "growlithe-fur",
+         "name": "Poils de Caninos",
+-        "sprite": ""
++        "sprite": "sprites/items/growlithe-fur.png"
+       },
+       "aipom-hair": {
+         "id": "aipom-hair",
+         "name": "Poils de Capumain",
+-        "sprite": ""
++        "sprite": "sprites/items/aipom-hair.png"
+       },
+       "stantler-hair": {
+         "id": "stantler-hair",
+         "name": "Poils de Cerfrousse",
+-        "sprite": ""
++        "sprite": "sprites/items/stantler-hair.png"
+       },
+       "minccino-fur": {
+         "id": "minccino-fur",
+@@ -55148,52 +55160,52 @@
+       "tandemaus-fur": {
+         "id": "tandemaus-fur",
+         "name": "Poils de Compagnol",
+-        "sprite": ""
++        "sprite": "sprites/items/tandemaus-fur.png"
+       },
+       "dedenne-fur": {
+         "id": "dedenne-fur",
+         "name": "Poils de Dedenne",
+-        "sprite": ""
++        "sprite": "sprites/items/dedenne-fur.png"
+       },
+       "tinkatink-hair": {
+         "id": "tinkatink-hair",
+         "name": "Poils de Forgerette",
+-        "sprite": ""
++        "sprite": "sprites/items/tinkatink-hair.png"
+       },
+       "sentret-fur": {
+         "id": "sentret-fur",
+         "name": "Poils de Fouinette",
+-        "sprite": ""
++        "sprite": "sprites/items/sentret-fur.png"
+       },
+       "mankey-fur": {
+         "id": "mankey-fur",
+         "name": "Poils de Férosinge",
+-        "sprite": ""
++        "sprite": "sprites/items/mankey-fur.png"
+       },
+       "girafarig-fur": {
+         "id": "girafarig-fur",
+         "name": "Poils de Girafarig",
+-        "sprite": ""
++        "sprite": "sprites/items/girafarig-fur.png"
+       },
+       "vulpix-fur": {
+         "id": "vulpix-fur",
+         "name": "Poils de Goupix",
+-        "sprite": ""
++        "sprite": "sprites/items/vulpix-fur.png"
+       },
+       "lechonk-hair": {
+         "id": "lechonk-hair",
+         "name": "Poils de Gourmelet",
+-        "sprite": ""
++        "sprite": "sprites/items/lechonk-hair.png"
+       },
+       "oranguru-fur": {
+         "id": "oranguru-fur",
+         "name": "Poils de Gouroutan",
+-        "sprite": ""
++        "sprite": "sprites/items/oranguru-fur.png"
+       },
+       "impidimp-hair": {
+         "id": "impidimp-hair",
+         "name": "Poils de Grimalin",
+-        "sprite": ""
++        "sprite": "sprites/items/impidimp-hair.png"
+       },
+       "magby-hair": {
+         "id": "magby-hair",
+@@ -55203,32 +55215,32 @@
+       "yungoos-fur": {
+         "id": "yungoos-fur",
+         "name": "Poils de Manglouton",
+-        "sprite": ""
++        "sprite": "sprites/items/yungoos-fur.png"
+       },
+       "swinub-hair": {
+         "id": "swinub-hair",
+         "name": "Poils de Marcacrin",
+-        "sprite": ""
++        "sprite": "sprites/items/swinub-hair.png"
+       },
+       "meowth-fur": {
+         "id": "meowth-fur",
+         "name": "Poils de Miaouss",
+-        "sprite": ""
++        "sprite": "sprites/items/meowth-fur.png"
+       },
+       "stunky-fur": {
+         "id": "stunky-fur",
+         "name": "Poils de Moufouette",
+-        "sprite": ""
++        "sprite": "sprites/items/stunky-fur.png"
+       },
+       "buizel-fur": {
+         "id": "buizel-fur",
+         "name": "Poils de Mustébouée",
+-        "sprite": ""
++        "sprite": "sprites/items/buizel-fur.png"
+       },
+       "cleffa-fur": {
+         "id": "cleffa-fur",
+         "name": "Poils de Mélo",
+-        "sprite": ""
++        "sprite": "sprites/items/cleffa-fur.png"
+       },
+       "minun-fur": {
+         "id": "minun-fur",
+@@ -55238,27 +55250,27 @@
+       "pachirisu-fur": {
+         "id": "pachirisu-fur",
+         "name": "Poils de Pachirisu",
+-        "sprite": ""
++        "sprite": "sprites/items/pachirisu-fur.png"
+       },
+       "slakoth-fur": {
+         "id": "slakoth-fur",
+         "name": "Poils de Parecool",
+-        "sprite": ""
++        "sprite": "sprites/items/slakoth-fur.png"
+       },
+       "pichu-fur": {
+         "id": "pichu-fur",
+         "name": "Poils de Pichu",
+-        "sprite": ""
++        "sprite": "sprites/items/pichu-fur.png"
+       },
+       "pawmi-fur": {
+         "id": "pawmi-fur",
+         "name": "Poils de Pohm",
+-        "sprite": ""
++        "sprite": "sprites/items/pawmi-fur.png"
+       },
+       "cubchoo-fur": {
+         "id": "cubchoo-fur",
+         "name": "Poils de Polarhume",
+-        "sprite": ""
++        "sprite": "sprites/items/cubchoo-fur.png"
+       },
+       "plusle-fur": {
+         "id": "plusle-fur",
+@@ -55273,27 +55285,27 @@
+       "larvesta-fuzz": {
+         "id": "larvesta-fuzz",
+         "name": "Poils de Pyronille",
+-        "sprite": ""
++        "sprite": "sprites/items/larvesta-fuzz.png"
+       },
+       "fidough-fur": {
+         "id": "fidough-fur",
+         "name": "Poils de Pâtachiot",
+-        "sprite": ""
++        "sprite": "sprites/items/fidough-fur.png"
+       },
+       "passimian-fur": {
+         "id": "passimian-fur",
+         "name": "Poils de Quartermac",
+-        "sprite": ""
++        "sprite": "sprites/items/passimian-fur.png"
+       },
+       "riolu-fur": {
+         "id": "riolu-fur",
+         "name": "Poils de Riolu",
+-        "sprite": ""
++        "sprite": "sprites/items/riolu-fur.png"
+       },
+       "skwovet-fur": {
+         "id": "skwovet-fur",
+         "name": "Poils de Rongourmand",
+-        "sprite": ""
++        "sprite": "sprites/items/skwovet-fur.png"
+       },
+       "snubbull-hair": {
+         "id": "snubbull-hair",
+@@ -55303,47 +55315,47 @@
+       "noibat-fur": {
+         "id": "noibat-fur",
+         "name": "Poils de Sonistrelle",
+-        "sprite": ""
++        "sprite": "sprites/items/noibat-fur.png"
+       },
+       "drowzee-fur": {
+         "id": "drowzee-fur",
+         "name": "Poils de Soporifik",
+-        "sprite": ""
++        "sprite": "sprites/items/drowzee-fur.png"
+       },
+       "snorunt-fur": {
+         "id": "snorunt-fur",
+         "name": "Poils de Stalgamin",
+-        "sprite": ""
++        "sprite": "sprites/items/snorunt-fur.png"
+       },
+       "tauros-hair": {
+         "id": "tauros-hair",
+         "name": "Poils de Tauros",
+-        "sprite": ""
++        "sprite": "sprites/items/tauros-hair.png"
+       },
+       "igglybuff-fluff": {
+         "id": "igglybuff-fluff",
+         "name": "Poils de Toudoudou",
+-        "sprite": ""
++        "sprite": "sprites/items/igglybuff-fluff.png"
+       },
+       "deerling-hair": {
+         "id": "deerling-hair",
+         "name": "Poils de Vivaldaim",
+-        "sprite": ""
++        "sprite": "sprites/items/deerling-hair.png"
+       },
+       "indeedee-fur": {
+         "id": "indeedee-fur",
+         "name": "Poils de Wimessir",
+-        "sprite": ""
++        "sprite": "sprites/items/indeedee-fur.png"
+       },
+       "zorua-fur": {
+         "id": "zorua-fur",
+         "name": "Poils de Zorua",
+-        "sprite": ""
++        "sprite": "sprites/items/zorua-fur.png"
+       },
+       "azurill-fur": {
+         "id": "azurill-fur",
+         "name": "Poils d’Azurill",
+-        "sprite": ""
++        "sprite": "sprites/items/azurill-fur.png"
+       },
+       "seel-fur": {
+         "id": "seel-fur",
+@@ -55358,7 +55370,7 @@
+       "eevee-fur": {
+         "id": "eevee-fur",
+         "name": "Poils d’Évoli",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-fur.png"
+       },
+       "lucky-punch": {
+         "id": "lucky-punch",
+@@ -55388,32 +55400,32 @@
+       "croagunk-poison": {
+         "id": "croagunk-poison",
+         "name": "Poison de Cradopaud",
+-        "sprite": ""
++        "sprite": "sprites/items/croagunk-poison.png"
+       },
+       "grimer-toxin": {
+         "id": "grimer-toxin",
+         "name": "Poison de Tadmorv",
+-        "sprite": ""
++        "sprite": "sprites/items/grimer-toxin.png"
+       },
+       "pepper": {
+         "id": "pepper",
+         "name": "Poivre",
+-        "sprite": ""
++        "sprite": "sprites/items/pepper.png"
+       },
+       "yellow-bell-pepper": {
+         "id": "yellow-bell-pepper",
+         "name": "Poivron Jaune",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-bell-pepper.png"
+       },
+       "red-bell-pepper": {
+         "id": "red-bell-pepper",
+         "name": "Poivron Rouge",
+-        "sprite": ""
++        "sprite": "sprites/items/red-bell-pepper.png"
+       },
+       "green-bell-pepper": {
+         "id": "green-bell-pepper",
+         "name": "Poivron Vert",
+-        "sprite": ""
++        "sprite": "sprites/items/green-bell-pepper.png"
+       },
+       "poke-ball": {
+         "id": "poke-ball",
+@@ -55438,12 +55450,12 @@
+       "koraidons-poke-ball": {
+         "id": "koraidons-poke-ball",
+         "name": "Poké Ball de Koraidon",
+-        "sprite": ""
++        "sprite": "sprites/items/koraidons-poke-ball.png"
+       },
+       "miraidons-poke-ball": {
+         "id": "miraidons-poke-ball",
+         "name": "Poké Ball de Miraidon",
+-        "sprite": ""
++        "sprite": "sprites/items/miraidons-poke-ball.png"
+       },
+       "left-poke-ball": {
+         "id": "left-poke-ball",
+@@ -55483,42 +55495,42 @@
+       "flabebe-pollen": {
+         "id": "flabebe-pollen",
+         "name": "Pollen de Flabébé",
+-        "sprite": ""
++        "sprite": "sprites/items/flabebe-pollen.png"
+       },
+       "apple": {
+         "id": "apple",
+         "name": "Pomme",
+-        "sprite": ""
++        "sprite": "sprites/items/apple.png"
+       },
+       "tart-apple": {
+         "id": "tart-apple",
+         "name": "Pomme Acidulée",
+-        "sprite": ""
++        "sprite": "sprites/items/tart-apple.png"
+       },
+       "fancy-apple": {
+         "id": "fancy-apple",
+         "name": "Pomme Juteuse",
+-        "sprite": ""
++        "sprite": "sprites/items/fancy-apple.png"
+       },
+       "syrupy-apple": {
+         "id": "syrupy-apple",
+         "name": "Pomme Nectar",
+-        "sprite": ""
++        "sprite": "sprites/items/syrupy-apple.png"
+       },
+       "sweet-apple": {
+         "id": "sweet-apple",
+         "name": "Pomme Sucrée",
+-        "sprite": ""
++        "sprite": "sprites/items/sweet-apple.png"
+       },
+       "pack-of-potatoes": {
+         "id": "pack-of-potatoes",
+         "name": "Pommes de Terre",
+-        "sprite": ""
++        "sprite": "sprites/items/pack-of-potatoes.png"
+       },
+       "kofus-wallet": {
+         "id": "kofus-wallet",
+         "name": "Portefeuille de Kombu",
+-        "sprite": ""
++        "sprite": "sprites/items/kofus-wallet.png"
+       },
+       "potion": {
+         "id": "potion",
+@@ -55553,7 +55565,7 @@
+       "gigantamix": {
+         "id": "gigantamix",
+         "name": "Poudre Gigamax",
+-        "sprite": ""
++        "sprite": "sprites/items/gigantamix.png"
+       },
+       "metal-powder": {
+         "id": "metal-powder",
+@@ -55573,22 +55585,22 @@
+       "cutiefly-powder": {
+         "id": "cutiefly-powder",
+         "name": "Poudre de Bombydou",
+-        "sprite": ""
++        "sprite": "sprites/items/cutiefly-powder.png"
+       },
+       "dreepy-powder": {
+         "id": "dreepy-powder",
+         "name": "Poudre de Fantyrm",
+-        "sprite": ""
++        "sprite": "sprites/items/dreepy-powder.png"
+       },
+       "scatterbug-powder": {
+         "id": "scatterbug-powder",
+         "name": "Poudre de Lépidonille",
+-        "sprite": ""
++        "sprite": "sprites/items/scatterbug-powder.png"
+       },
+       "poltchageist-powder": {
+         "id": "poltchageist-powder",
+         "name": "Poudre de Poltchageist",
+-        "sprite": ""
++        "sprite": "sprites/items/poltchageist-powder.png"
+       },
+       "energy-powder": {
+         "id": "energy-powder",
+@@ -55633,7 +55645,7 @@
+       "delibird-parcel": {
+         "id": "delibird-parcel",
+         "name": "Provisions de Cadoizo",
+-        "sprite": ""
++        "sprite": "sprites/items/delibird-parcel.png"
+       },
+       "x-accuracy": {
+         "id": "x-accuracy",
+@@ -55683,7 +55695,7 @@
+       "pasta": {
+         "id": "pasta",
+         "name": "Pâtes",
+-        "sprite": ""
++        "sprite": "sprites/items/pasta.png"
+       },
+       "nugget": {
+         "id": "nugget",
+@@ -55698,7 +55710,7 @@
+       "radiant-petal": {
+         "id": "radiant-petal",
+         "name": "Pétale Brillant",
+-        "sprite": ""
++        "sprite": "sprites/items/radiant-petal.png"
+       },
+       "yellow-petal": {
+         "id": "yellow-petal",
+@@ -55738,7 +55750,7 @@
+       "smoke-poke-tail": {
+         "id": "smoke-poke-tail",
+         "name": "Queue Fumée",
+-        "sprite": ""
++        "sprite": "sprites/items/smoke-poke-tail.png"
+       },
+       "slowpoke-tail": {
+         "id": "slowpoke-tail",
+@@ -55848,17 +55860,17 @@
+       "raichunite-x": {
+         "id": "raichunite-x",
+         "name": "Raichuïte X",
+-        "sprite": ""
++        "sprite": "sprites/items/raichunite-x.png"
+       },
+       "raichunite-y": {
+         "id": "raichunite-y",
+         "name": "Raichuïte Y",
+-        "sprite": ""
++        "sprite": "sprites/items/raichunite-y.png"
+       },
+       "horseradish": {
+         "id": "horseradish",
+         "name": "Raifort",
+-        "sprite": ""
++        "sprite": "sprites/items/horseradish.png"
+       },
+       "lagging-tail": {
+         "id": "lagging-tail",
+@@ -55898,7 +55910,7 @@
+       "endorsement": {
+         "id": "endorsement",
+         "name": "Recommandation",
+-        "sprite": ""
++        "sprite": "sprites/items/endorsement.png"
+       },
+       "pal-pad": {
+         "id": "pal-pad",
+@@ -55963,7 +55975,7 @@
+       "stretchy-spring": {
+         "id": "stretchy-spring",
+         "name": "Ressort Détendu",
+-        "sprite": ""
++        "sprite": "sprites/items/stretchy-spring.png"
+       },
+       "leftovers": {
+         "id": "leftovers",
+@@ -55973,7 +55985,7 @@
+       "rice": {
+         "id": "rice",
+         "name": "Riz",
+-        "sprite": ""
++        "sprite": "sprites/items/rice.png"
+       },
+       "hearty-grains": {
+         "id": "hearty-grains",
+@@ -56023,12 +56035,12 @@
+       "stonjourner-stone": {
+         "id": "stonjourner-stone",
+         "name": "Roche de Dolman",
+-        "sprite": ""
++        "sprite": "sprites/items/stonjourner-stone.png"
+       },
+       "rockruff-rock": {
+         "id": "rockruff-rock",
+         "name": "Roche de Rocabot",
+-        "sprite": ""
++        "sprite": "sprites/items/rockruff-rock.png"
+       },
+       "grit-rock": {
+         "id": "grit-rock",
+@@ -56038,7 +56050,7 @@
+       "emboarite": {
+         "id": "emboarite",
+         "name": "Roitiflamite",
+-        "sprite": ""
++        "sprite": "sprites/items/emboarite.png"
+       },
+       "roller-skates": {
+         "id": "roller-skates",
+@@ -56068,7 +56080,7 @@
+       "cufant-tarnish": {
+         "id": "cufant-tarnish",
+         "name": "Rouille de Charibari",
+-        "sprite": ""
++        "sprite": "sprites/items/cufant-tarnish.png"
+       },
+       "duraludon-tarnish": {
+         "id": "duraludon-tarnish",
+@@ -56078,22 +56090,22 @@
+       "orthworm-tarnish": {
+         "id": "orthworm-tarnish",
+         "name": "Rouille de Ferdeter",
+-        "sprite": ""
++        "sprite": "sprites/items/orthworm-tarnish.png"
+       },
+       "scroll-of-waters": {
+         "id": "scroll-of-waters",
+         "name": "Rouleau de l’Eau",
+-        "sprite": ""
++        "sprite": "sprites/items/scroll-of-waters.png"
+       },
+       "scroll-of-darkness": {
+         "id": "scroll-of-darkness",
+         "name": "Rouleau des Ténèbres",
+-        "sprite": ""
++        "sprite": "sprites/items/scroll-of-darkness.png"
+       },
+       "ribbon-sweet": {
+         "id": "ribbon-sweet",
+         "name": "Ruban en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/ribbon-sweet.png"
+       },
+       "cleanse-tag": {
+         "id": "cleanse-tag",
+@@ -56163,22 +56175,22 @@
+       "sandygast-sand": {
+         "id": "sandygast-sand",
+         "name": "Sable de Bacabouh",
+-        "sprite": ""
++        "sprite": "sprites/items/sandygast-sand.png"
+       },
+       "silicobra-sand": {
+         "id": "silicobra-sand",
+         "name": "Sable de Dunaja",
+-        "sprite": ""
++        "sprite": "sprites/items/silicobra-sand.png"
+       },
+       "wiglett-sand": {
+         "id": "wiglett-sand",
+         "name": "Sable de Taupikeau",
+-        "sprite": ""
++        "sprite": "sprites/items/wiglett-sand.png"
+       },
+       "hippopotas-sand": {
+         "id": "hippopotas-sand",
+         "name": "Sable d’Hippopotas",
+-        "sprite": ""
++        "sprite": "sprites/items/hippopotas-sand.png"
+       },
+       "shalour-sable": {
+         "id": "shalour-sable",
+@@ -56193,7 +56205,7 @@
+       "eject-pack": {
+         "id": "eject-pack",
+         "name": "Sac Fuite",
+-        "sprite": ""
++        "sprite": "sprites/items/eject-pack.png"
+       },
+       "forage-bag": {
+         "id": "forage-bag",
+@@ -56238,37 +56250,37 @@
+       "potato-salad": {
+         "id": "potato-salad",
+         "name": "Salade de Patates",
+-        "sprite": ""
++        "sprite": "sprites/items/potato-salad.png"
+       },
+       "sandwich": {
+         "id": "sandwich",
+         "name": "Sandwich",
+-        "sprite": ""
++        "sprite": "sprites/items/sandwich.png"
+       },
+       "golisopite": {
+         "id": "golisopite",
+         "name": "Sarmuraïte",
+-        "sprite": ""
++        "sprite": "sprites/items/golisopite.png"
+       },
+       "chili-sauce": {
+         "id": "chili-sauce",
+         "name": "Sauce Piquante",
+-        "sprite": ""
++        "sprite": "sprites/items/chili-sauce.png"
+       },
+       "wasabi": {
+         "id": "wasabi",
+         "name": "Sauce au Wasabi",
+-        "sprite": ""
++        "sprite": "sprites/items/wasabi.png"
+       },
+       "herbed-sausage": {
+         "id": "herbed-sausage",
+         "name": "Saucisse aux Herbes",
+-        "sprite": ""
++        "sprite": "sprites/items/herbed-sausage.png"
+       },
+       "sausages": {
+         "id": "sausages",
+         "name": "Saucisses",
+-        "sprite": ""
++        "sprite": "sprites/items/sausages.png"
+       },
+       "scanner": {
+         "id": "scanner",
+@@ -56303,7 +56315,7 @@
+       "scovillainite": {
+         "id": "scovillainite",
+         "name": "Scovilainite",
+-        "sprite": ""
++        "sprite": "sprites/items/scovillainite.png"
+       },
+       "dive-ball": {
+         "id": "dive-ball",
+@@ -56313,7 +56325,7 @@
+       "salt": {
+         "id": "salt",
+         "name": "Sel",
+-        "sprite": ""
++        "sprite": "sprites/items/salt.png"
+       },
+       "crunchy-salt": {
+         "id": "crunchy-salt",
+@@ -56328,17 +56340,17 @@
+       "nacli-salt": {
+         "id": "nacli-salt",
+         "name": "Sel de Selutin",
+-        "sprite": ""
++        "sprite": "sprites/items/nacli-salt.png"
+       },
+       "malamarite": {
+         "id": "malamarite",
+         "name": "Sepiatrocite",
+-        "sprite": ""
++        "sprite": "sprites/items/malamarite.png"
+       },
+       "picnic-set": {
+         "id": "picnic-set",
+         "name": "Set de Pique-Nique",
+-        "sprite": ""
++        "sprite": "sprites/items/picnic-set.png"
+       },
+       "sharpedonite": {
+         "id": "sharpedonite",
+@@ -56518,32 +56530,32 @@
+       "shroomish-spores": {
+         "id": "shroomish-spores",
+         "name": "Spores de Balignon",
+-        "sprite": ""
++        "sprite": "sprites/items/shroomish-spores.png"
+       },
+       "foongus-spores": {
+         "id": "foongus-spores",
+         "name": "Spores de Trompignon",
+-        "sprite": ""
++        "sprite": "sprites/items/foongus-spores.png"
+       },
+       "throat-spray": {
+         "id": "throat-spray",
+         "name": "Spray Gorge",
+-        "sprite": ""
++        "sprite": "sprites/items/throat-spray.png"
+       },
+       "starminite": {
+         "id": "starminite",
+         "name": "Starossite",
+-        "sprite": ""
++        "sprite": "sprites/items/starminite.png"
+       },
+       "hamburger": {
+         "id": "hamburger",
+         "name": "Steak Haché",
+-        "sprite": ""
++        "sprite": "sprites/items/hamburger.png"
+       },
+       "precooked-burger": {
+         "id": "precooked-burger",
+         "name": "Steak Haché (G8)",
+-        "sprite": ""
++        "sprite": "sprites/items/precooked-burger.png"
+       },
+       "steelixite": {
+         "id": "steelixite",
+@@ -56553,7 +56565,7 @@
+       "ditto-goo": {
+         "id": "ditto-goo",
+         "name": "Substance de Métamorph",
+-        "sprite": ""
++        "sprite": "sprites/items/ditto-goo.png"
+       },
+       "scraggy-sweat": {
+         "id": "scraggy-sweat",
+@@ -56563,12 +56575,12 @@
+       "timburr-sweat": {
+         "id": "timburr-sweat",
+         "name": "Sueur de Charpenti",
+-        "sprite": ""
++        "sprite": "sprites/items/timburr-sweat.png"
+       },
+       "bounsweet-sweat": {
+         "id": "bounsweet-sweat",
+         "name": "Sueur de Croquine",
+-        "sprite": ""
++        "sprite": "sprites/items/bounsweet-sweat.png"
+       },
+       "tyrogue-sweat": {
+         "id": "tyrogue-sweat",
+@@ -56578,27 +56590,27 @@
+       "makuhita-sweat": {
+         "id": "makuhita-sweat",
+         "name": "Sueur de Makuhita",
+-        "sprite": ""
++        "sprite": "sprites/items/makuhita-sweat.png"
+       },
+       "meditite-sweat": {
+         "id": "meditite-sweat",
+         "name": "Sueur de Méditikka",
+-        "sprite": ""
++        "sprite": "sprites/items/meditite-sweat.png"
+       },
+       "falinks-sweat": {
+         "id": "falinks-sweat",
+         "name": "Sueur d’Hexadron",
+-        "sprite": ""
++        "sprite": "sprites/items/falinks-sweat.png"
+       },
+       "charcadet-soot": {
+         "id": "charcadet-soot",
+         "name": "Suie de Charbambin",
+-        "sprite": ""
++        "sprite": "sprites/items/charcadet-soot.png"
+       },
+       "litwick-soot": {
+         "id": "litwick-soot",
+         "name": "Suie de Funécire",
+-        "sprite": ""
++        "sprite": "sprites/items/litwick-soot.png"
+       },
+       "great-ball": {
+         "id": "great-ball",
+@@ -56638,7 +56650,7 @@
+       "super-lure": {
+         "id": "super-lure",
+         "name": "Super Parfum",
+-        "sprite": ""
++        "sprite": "sprites/items/super-lure.png"
+       },
+       "super-potion": {
+         "id": "super-potion",
+@@ -56728,47 +56740,47 @@
+       "clear-amulet": {
+         "id": "clear-amulet",
+         "name": "Talisman Sain",
+-        "sprite": ""
++        "sprite": "sprites/items/clear-amulet.png"
+       },
+       "blue-cup": {
+         "id": "blue-cup",
+         "name": "Tasse Bleue",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-cup.png"
+       },
+       "yellow-cup": {
+         "id": "yellow-cup",
+         "name": "Tasse Jaune",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-cup.png"
+       },
+       "pikachu-cup": {
+         "id": "pikachu-cup",
+         "name": "Tasse Pikachu",
+-        "sprite": ""
++        "sprite": "sprites/items/pikachu-cup.png"
+       },
+       "slowpoke-cup": {
+         "id": "slowpoke-cup",
+         "name": "Tasse Ramoloss",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-cup.png"
+       },
+       "pink-cup": {
+         "id": "pink-cup",
+         "name": "Tasse Rose",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-cup.png"
+       },
+       "silver-cup": {
+         "id": "silver-cup",
+         "name": "Tasse Titane (Argent)",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-cup.png"
+       },
+       "bronze-cup": {
+         "id": "bronze-cup",
+         "name": "Tasse Titane (Bronze)",
+-        "sprite": ""
++        "sprite": "sprites/items/bronze-cup.png"
+       },
+       "gold-cup": {
+         "id": "gold-cup",
+         "name": "Tasse Titane (Or)",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-cup.png"
+       },
+       "academy-cup-(1)": {
+         "id": "academy-cup-(1)",
+@@ -56783,37 +56795,37 @@
+       "eevee-cup": {
+         "id": "eevee-cup",
+         "name": "Tasse Évoli",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-cup.png"
+       },
+       "fire-pattern-cup": {
+         "id": "fire-pattern-cup",
+         "name": "Tasse à Flammes",
+-        "sprite": ""
++        "sprite": "sprites/items/fire-pattern-cup.png"
+       },
+       "flower-pattern-cup": {
+         "id": "flower-pattern-cup",
+         "name": "Tasse à Fleurs",
+-        "sprite": ""
++        "sprite": "sprites/items/flower-pattern-cup.png"
+       },
+       "diamond-pattern-cup": {
+         "id": "diamond-pattern-cup",
+         "name": "Tasse à Losanges",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-pattern-cup.png"
+       },
+       "polka-dot-cup": {
+         "id": "polka-dot-cup",
+         "name": "Tasse à Pois",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-cup.png"
+       },
+       "barred-cup": {
+         "id": "barred-cup",
+         "name": "Tasse à Rayures Bleues",
+-        "sprite": ""
++        "sprite": "sprites/items/barred-cup.png"
+       },
+       "striped-cup": {
+         "id": "striped-cup",
+         "name": "Tasse à Rayures Jaunes",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-cup.png"
+       },
+       "groundium-z--held": {
+         "id": "groundium-z--held",
+@@ -56828,7 +56840,7 @@
+       "diglett-dirt": {
+         "id": "diglett-dirt",
+         "name": "Terre de Taupiqueur",
+-        "sprite": ""
++        "sprite": "sprites/items/diglett-dirt.png"
+       },
+       "blue-shard": {
+         "id": "blue-shard",
+@@ -56858,12 +56870,12 @@
+       "cracked-pot": {
+         "id": "cracked-pot",
+         "name": "Théière Fêlée",
+-        "sprite": ""
++        "sprite": "sprites/items/cracked-pot.png"
+       },
+       "chipped-pot": {
+         "id": "chipped-pot",
+         "name": "Théière Ébréchée",
+-        "sprite": ""
++        "sprite": "sprites/items/chipped-pot.png"
+       },
+       "looker-ticket": {
+         "id": "looker-ticket",
+@@ -56878,7 +56890,7 @@
+       "seedot-stem": {
+         "id": "seedot-stem",
+         "name": "Tige de Grainipiot",
+-        "sprite": ""
++        "sprite": "sprites/items/seedot-stem.png"
+       },
+       "reaper-cloth": {
+         "id": "reaper-cloth",
+@@ -56888,17 +56900,17 @@
+       "mimikyu-scrap": {
+         "id": "mimikyu-scrap",
+         "name": "Tissu de Mimiqui",
+-        "sprite": ""
++        "sprite": "sprites/items/mimikyu-scrap.png"
+       },
+       "shuppet-scrap": {
+         "id": "shuppet-scrap",
+         "name": "Tissu de Polichombr",
+-        "sprite": ""
++        "sprite": "sprites/items/shuppet-scrap.png"
+       },
+       "tofu": {
+         "id": "tofu",
+         "name": "Tofu",
+-        "sprite": ""
++        "sprite": "sprites/items/tofu.png"
+       },
+       "tapunium-z--held": {
+         "id": "tapunium-z--held",
+@@ -56913,12 +56925,12 @@
+       "tomato": {
+         "id": "tomato",
+         "name": "Tomate",
+-        "sprite": ""
++        "sprite": "sprites/items/tomato.png"
+       },
+       "cherry-tomatoes": {
+         "id": "cherry-tomatoes",
+         "name": "Tomate Cerise",
+-        "sprite": ""
++        "sprite": "sprites/items/cherry-tomatoes.png"
+       },
+       "blastoisinite": {
+         "id": "blastoisinite",
+@@ -56928,7 +56940,7 @@
+       "potato-tortilla": {
+         "id": "potato-tortilla",
+         "name": "Tortilla",
+-        "sprite": ""
++        "sprite": "sprites/items/potato-tortilla.png"
+       },
+       "full-heal": {
+         "id": "full-heal",
+@@ -56958,7 +56970,7 @@
+       "medicine-pocket": {
+         "id": "medicine-pocket",
+         "name": "Trousse de Soins",
+-        "sprite": ""
++        "sprite": "sprites/items/medicine-pocket.png"
+       },
+       "candy-truffle": {
+         "id": "candy-truffle",
+@@ -56968,17 +56980,17 @@
+       "clover-sweet": {
+         "id": "clover-sweet",
+         "name": "Trèfle en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/clover-sweet.png"
+       },
+       "murkrow-bauble": {
+         "id": "murkrow-bauble",
+         "name": "Trésor de Cornèbre",
+-        "sprite": ""
++        "sprite": "sprites/items/murkrow-bauble.png"
+       },
+       "pungent-root": {
+         "id": "pungent-root",
+         "name": "Tubercule",
+-        "sprite": ""
++        "sprite": "sprites/items/pungent-root.png"
+       },
+       "tyranitarite": {
+         "id": "tyranitarite",
+@@ -57003,77 +57015,77 @@
+       "steel-tera-shard": {
+         "id": "steel-tera-shard",
+         "name": "Téra-Éclat Acier",
+-        "sprite": ""
++        "sprite": "sprites/items/steel-tera-shard.png"
+       },
+       "fighting-tera-shard": {
+         "id": "fighting-tera-shard",
+         "name": "Téra-Éclat Combat",
+-        "sprite": ""
++        "sprite": "sprites/items/fighting-tera-shard.png"
+       },
+       "dragon-tera-shard": {
+         "id": "dragon-tera-shard",
+         "name": "Téra-Éclat Dragon",
+-        "sprite": ""
++        "sprite": "sprites/items/dragon-tera-shard.png"
+       },
+       "water-tera-shard": {
+         "id": "water-tera-shard",
+         "name": "Téra-Éclat Eau",
+-        "sprite": ""
++        "sprite": "sprites/items/water-tera-shard.png"
+       },
+       "fire-tera-shard": {
+         "id": "fire-tera-shard",
+         "name": "Téra-Éclat Feu",
+-        "sprite": ""
++        "sprite": "sprites/items/fire-tera-shard.png"
+       },
+       "fairy-tera-shard": {
+         "id": "fairy-tera-shard",
+         "name": "Téra-Éclat Fée",
+-        "sprite": ""
++        "sprite": "sprites/items/fairy-tera-shard.png"
+       },
+       "ice-tera-shard": {
+         "id": "ice-tera-shard",
+         "name": "Téra-Éclat Glace",
+-        "sprite": ""
++        "sprite": "sprites/items/ice-tera-shard.png"
+       },
+       "bug-tera-shard": {
+         "id": "bug-tera-shard",
+         "name": "Téra-Éclat Insecte",
+-        "sprite": ""
++        "sprite": "sprites/items/bug-tera-shard.png"
+       },
+       "normal-tera-shard": {
+         "id": "normal-tera-shard",
+         "name": "Téra-Éclat Normal",
+-        "sprite": ""
++        "sprite": "sprites/items/normal-tera-shard.png"
+       },
+       "grass-tera-shard": {
+         "id": "grass-tera-shard",
+         "name": "Téra-Éclat Plante",
+-        "sprite": ""
++        "sprite": "sprites/items/grass-tera-shard.png"
+       },
+       "poison-tera-shard": {
+         "id": "poison-tera-shard",
+         "name": "Téra-Éclat Poison",
+-        "sprite": ""
++        "sprite": "sprites/items/poison-tera-shard.png"
+       },
+       "psychic-tera-shard": {
+         "id": "psychic-tera-shard",
+         "name": "Téra-Éclat Psy",
+-        "sprite": ""
++        "sprite": "sprites/items/psychic-tera-shard.png"
+       },
+       "rock-tera-shard": {
+         "id": "rock-tera-shard",
+         "name": "Téra-Éclat Roche",
+-        "sprite": ""
++        "sprite": "sprites/items/rock-tera-shard.png"
+       },
+       "ground-tera-shard": {
+         "id": "ground-tera-shard",
+         "name": "Téra-Éclat Sol",
+-        "sprite": ""
++        "sprite": "sprites/items/ground-tera-shard.png"
+       },
+       "ghost-tera-shard": {
+         "id": "ghost-tera-shard",
+         "name": "Téra-Éclat Spectre",
+-        "sprite": ""
++        "sprite": "sprites/items/ghost-tera-shard.png"
+       },
+       "stellar-tera-shard": {
+         "id": "stellar-tera-shard",
+@@ -57083,17 +57095,17 @@
+       "dark-tera-shard": {
+         "id": "dark-tera-shard",
+         "name": "Téra-Éclat Ténèbres",
+-        "sprite": ""
++        "sprite": "sprites/items/dark-tera-shard.png"
+       },
+       "flying-tera-shard": {
+         "id": "flying-tera-shard",
+         "name": "Téra-Éclat Vol",
+-        "sprite": ""
++        "sprite": "sprites/items/flying-tera-shard.png"
+       },
+       "electric-tera-shard": {
+         "id": "electric-tera-shard",
+         "name": "Téra-Éclat Électrik",
+-        "sprite": ""
++        "sprite": "sprites/items/electric-tera-shard.png"
+       },
+       "beast-ball": {
+         "id": "beast-ball",
+@@ -57288,7 +57300,7 @@
+       "vinegar": {
+         "id": "vinegar",
+         "name": "Vinaigre",
+-        "sprite": ""
++        "sprite": "sprites/items/vinegar.png"
+       },
+       "colorful-screw": {
+         "id": "colorful-screw",
+@@ -57298,7 +57310,7 @@
+       "magnemite-screw": {
+         "id": "magnemite-screw",
+         "name": "Vis de Magnéti",
+-        "sprite": ""
++        "sprite": "sprites/items/magnemite-screw.png"
+       },
+       "x-speed": {
+         "id": "x-speed",
+@@ -57368,7 +57380,7 @@
+       "yogurt": {
+         "id": "yogurt",
+         "name": "Yaourt",
+-        "sprite": ""
++        "sprite": "sprites/items/yogurt.png"
+       },
+       "warding-charm-r": {
+         "id": "warding-charm-r",
+@@ -57398,7 +57410,7 @@
+       "zeraorite": {
+         "id": "zeraorite",
+         "name": "Zeraorite",
+-        "sprite": ""
++        "sprite": "sprites/items/zeraorite.png"
+       },
+       "zinc": {
+         "id": "zinc",
+@@ -57408,7 +57420,7 @@
+       "zygardite": {
+         "id": "zygardite",
+         "name": "Zygardite",
+-        "sprite": ""
++        "sprite": "sprites/items/zygardite.png"
+       },
+       "heart-scale": {
+         "id": "heart-scale",
+@@ -57433,77 +57445,77 @@
+       "feebas-scales": {
+         "id": "feebas-scales",
+         "name": "Écaille de Barpau",
+-        "sprite": ""
++        "sprite": "sprites/items/feebas-scales.png"
+       },
+       "jangmo-o-scales": {
+         "id": "jangmo-o-scales",
+         "name": "Écaille de Bébécaille",
+-        "sprite": ""
++        "sprite": "sprites/items/jangmo-o-scales.png"
+       },
+       "axew-scales": {
+         "id": "axew-scales",
+         "name": "Écaille de Coupenotte",
+-        "sprite": ""
++        "sprite": "sprites/items/axew-scales.png"
+       },
+       "bagon-scales": {
+         "id": "bagon-scales",
+         "name": "Écaille de Draby",
+-        "sprite": ""
++        "sprite": "sprites/items/bagon-scales.png"
+       },
+       "frigibax-scales": {
+         "id": "frigibax-scales",
+         "name": "Écaille de Frigodo",
+-        "sprite": ""
++        "sprite": "sprites/items/frigibax-scales.png"
+       },
+       "gible-scales": {
+         "id": "gible-scales",
+         "name": "Écaille de Griknot",
+-        "sprite": ""
++        "sprite": "sprites/items/gible-scales.png"
+       },
+       "luvdisc-scales": {
+         "id": "luvdisc-scales",
+         "name": "Écaille de Lovdisc",
+-        "sprite": ""
++        "sprite": "sprites/items/luvdisc-scales.png"
+       },
+       "magikarp-scales": {
+         "id": "magikarp-scales",
+         "name": "Écaille de Magicarpe",
+-        "sprite": ""
++        "sprite": "sprites/items/magikarp-scales.png"
+       },
+       "dratini-scales": {
+         "id": "dratini-scales",
+         "name": "Écaille de Minidraco",
+-        "sprite": ""
++        "sprite": "sprites/items/dratini-scales.png"
+       },
+       "cyclizar-scales": {
+         "id": "cyclizar-scales",
+         "name": "Écaille de Motorizard",
+-        "sprite": ""
++        "sprite": "sprites/items/cyclizar-scales.png"
+       },
+       "tatsugiri-scales": {
+         "id": "tatsugiri-scales",
+         "name": "Écaille de Nigirigon",
+-        "sprite": ""
++        "sprite": "sprites/items/tatsugiri-scales.png"
+       },
+       "deino-scales": {
+         "id": "deino-scales",
+         "name": "Écaille de Solochi",
+-        "sprite": ""
++        "sprite": "sprites/items/deino-scales.png"
+       },
+       "arrokuda-scales": {
+         "id": "arrokuda-scales",
+         "name": "Écaille d’Embrochet",
+-        "sprite": ""
++        "sprite": "sprites/items/arrokuda-scales.png"
+       },
+       "dunsparce-scales": {
+         "id": "dunsparce-scales",
+         "name": "Écaille d’Insolourdo",
+-        "sprite": ""
++        "sprite": "sprites/items/dunsparce-scales.png"
+       },
+       "finneon-scales": {
+         "id": "finneon-scales",
+         "name": "Écaille d’Écayon",
+-        "sprite": ""
++        "sprite": "sprites/items/finneon-scales.png"
+       },
+       "meteorite-shard": {
+         "id": "meteorite-shard",
+@@ -57523,7 +57535,7 @@
+       "pineco-husk": {
+         "id": "pineco-husk",
+         "name": "Écorce de Pomdepik",
+-        "sprite": ""
++        "sprite": "sprites/items/pineco-husk.png"
+       },
+       "kommonium-z--held": {
+         "id": "kommonium-z--held",
+@@ -57548,17 +57560,17 @@
+       "rotom-sparks": {
+         "id": "rotom-sparks",
+         "name": "Électricité de Motisma",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-sparks.png"
+       },
+       "toxel-sparks": {
+         "id": "toxel-sparks",
+         "name": "Électricité de Toxizap",
+-        "sprite": ""
++        "sprite": "sprites/items/toxel-sparks.png"
+       },
+       "voltorb-sparks": {
+         "id": "voltorb-sparks",
+         "name": "Électricité de Voltorbe",
+-        "sprite": ""
++        "sprite": "sprites/items/voltorb-sparks.png"
+       },
+       "electirizer": {
+         "id": "electirizer",
+@@ -57578,12 +57590,12 @@
+       "booster-energy": {
+         "id": "booster-energy",
+         "name": "Énergie Booster",
+-        "sprite": ""
++        "sprite": "sprites/items/booster-energy.png"
+       },
+       "chimechite": {
+         "id": "chimechite",
+         "name": "Éokite",
+-        "sprite": ""
++        "sprite": "sprites/items/chimechite.png"
+       },
+       "epice-noire": {
+         "id": "epice-noire",
+@@ -57593,72 +57605,72 @@
+       "sour-herba-mystica": {
+         "id": "sour-herba-mystica",
+         "name": "Épice Secrète Acide",
+-        "sprite": ""
++        "sprite": "sprites/items/sour-herba-mystica.png"
+       },
+       "bitter-herba-mystica": {
+         "id": "bitter-herba-mystica",
+         "name": "Épice Secrète Amère",
+-        "sprite": ""
++        "sprite": "sprites/items/bitter-herba-mystica.png"
+       },
+       "spicy-herba-mystica": {
+         "id": "spicy-herba-mystica",
+         "name": "Épice Secrète Corsée",
+-        "sprite": ""
++        "sprite": "sprites/items/spicy-herba-mystica.png"
+       },
+       "salty-herba-mystica": {
+         "id": "salty-herba-mystica",
+         "name": "Épice Secrète Salée",
+-        "sprite": ""
++        "sprite": "sprites/items/salty-herba-mystica.png"
+       },
+       "sweet-herba-mystica": {
+         "id": "sweet-herba-mystica",
+         "name": "Épice Secrète Sucrée",
+-        "sprite": ""
++        "sprite": "sprites/items/sweet-herba-mystica.png"
+       },
+       "spice-mix": {
+         "id": "spice-mix",
+         "name": "Épices",
+-        "sprite": ""
++        "sprite": "sprites/items/spice-mix.png"
+       },
+       "cacnea-needle": {
+         "id": "cacnea-needle",
+         "name": "Épine de Cacnea",
+-        "sprite": ""
++        "sprite": "sprites/items/cacnea-needle.png"
+       },
+       "qwilfish-spines": {
+         "id": "qwilfish-spines",
+         "name": "Épine de Qwilfish",
+-        "sprite": ""
++        "sprite": "sprites/items/qwilfish-spines.png"
+       },
+       "mareanie-spike": {
+         "id": "mareanie-spike",
+         "name": "Épine de Vorastérie",
+-        "sprite": ""
++        "sprite": "sprites/items/mareanie-spike.png"
+       },
+       "pincurchin-spines": {
+         "id": "pincurchin-spines",
+         "name": "Épine de Wattapik",
+-        "sprite": ""
++        "sprite": "sprites/items/pincurchin-spines.png"
+       },
+       "rusted-sword": {
+         "id": "rusted-sword",
+         "name": "Épée Rouillée",
+-        "sprite": ""
++        "sprite": "sprites/items/rusted-sword.png"
+       },
+       "wishing-star": {
+         "id": "wishing-star",
+         "name": "Étoile Vœu",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-star.png"
+       },
+       "star-sweet": {
+         "id": "star-sweet",
+         "name": "Étoile en Sucre",
+-        "sprite": ""
++        "sprite": "sprites/items/star-sweet.png"
+       },
+       "staraptite": {
+         "id": "staraptite",
+         "name": "Étouraptorite",
+-        "sprite": ""
++        "sprite": "sprites/items/staraptite.png"
+       },
+       "lastrange-ball": {
+         "id": "lastrange-ball",
+@@ -57683,7 +57695,7 @@
+       "egg": {
+         "id": "egg",
+         "name": "Œuf",
+-        "sprite": ""
++        "sprite": "sprites/items/egg.png"
+       },
+       "lucky-egg": {
+         "id": "lucky-egg",
+@@ -57693,7 +57705,7 @@
+       "boiled-egg": {
+         "id": "boiled-egg",
+         "name": "Œuf Dur",
+-        "sprite": ""
++        "sprite": "sprites/items/boiled-egg.png"
+       },
+       "mystery-egg": {
+         "id": "mystery-egg",
+@@ -68741,15 +68753,25 @@
+         "319": 319,
+         "323": 323,
+         "324": 324,
++        "326": 326,
++        "330": 330,
+         "334": 334,
++        "335": 335,
++        "336": 336,
+         "350": 350,
+         "351": 351,
++        "352": 352,
+         "354": 354,
+         "358": 358,
+         "359": 359,
+         "362": 362,
+         "373": 373,
+         "376": 376,
++        "377": 377,
++        "378": 378,
++        "379": 379,
++        "380": 380,
++        "381": 381,
+         "389": 389,
+         "392": 392,
+         "395": 395,
+@@ -68771,9 +68793,12 @@
+         "471": 471,
+         "472": 472,
+         "473": 473,
++        "474": 474,
+         "475": 475,
+         "478": 478,
+         "479": 479,
++        "485": 485,
++        "486": 486,
+         "497": 497,
+         "500": 500,
+         "503": 503,
+@@ -68799,10 +68824,14 @@
+         "604": 604,
+         "609": 609,
+         "614": 614,
++        "615": 615,
+         "618": 618,
+         "623": 623,
+         "635": 635,
+         "637": 637,
++        "638": 638,
++        "639": 639,
++        "640": 640,
+         "652": 652,
+         "655": 655,
+         "658": 658,
+@@ -68875,6 +68904,8 @@
+         "876": 876,
+         "877": 877,
+         "887": 887,
++        "894": 894,
++        "895": 895,
+         "899": 899,
+         "900": 900,
+         "902": 902,
+@@ -68892,6 +68923,7 @@
+         "937": 937,
+         "939": 939,
+         "943": 943,
++        "945": 945,
+         "952": 952,
+         "956": 956,
+         "959": 959,
+@@ -68899,6 +68931,9 @@
+         "968": 968,
+         "970": 970,
+         "972": 972,
++        "973": 973,
++        "977": 977,
++        "978": 978,
+         "979": 979,
+         "981": 981,
+         "983": 983,

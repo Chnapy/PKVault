@@ -1,2 +1,5904 @@
 --- This file displays changes of StaticOthers_zh-hant compressed file from previous changes
 
+--- ..\PKVault.Core\static-data\generated\diff-data\StaticOthers_zh_hant.diff
++++ ..\PKVault.Core\static-data\generated\diff-data\StaticOthers_zh_hant.diff
+@@ -197,7 +197,9 @@
+       "isGameVersion": true,
+       "children": [],
+       "generation": 3,
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -776,7 +778,9 @@
+       "isGameVersion": true,
+       "children": [],
+       "generation": 9,
+-      "region": [],
++      "region": [
++        "卡洛斯"
++      ],
+       "pokedexes": [
+         "national",
+         "lumiose-city",
+@@ -1025,7 +1029,9 @@
+       "name": "Colosseum",
+       "isGameVersion": true,
+       "children": [],
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -1038,7 +1044,9 @@
+       "name": "XD",
+       "isGameVersion": true,
+       "children": [],
+-      "region": [],
++      "region": [
++        "Orre"
++      ],
+       "pokedexes": [
+         "national"
+       ],
+@@ -1397,7 +1405,8 @@
+       "generation": 3,
+       "region": [
+         "豐緣",
+-        "關都"
++        "關都",
++        "Orre"
+       ],
+       "pokedexes": [
+         "national",
+@@ -1576,7 +1585,8 @@
+         53
+       ],
+       "region": [
+-        "帕底亞"
++        "帕底亞",
++        "卡洛斯"
+       ],
+       "pokedexes": [
+         "national",
+@@ -14284,8 +14294,10 @@
+       "dataUntilGeneration": [
+         {
+           "untilGeneration": 99,
+-          "type": 1,
+-          "category": 2
++          "type": 16,
++          "category": 1,
++          "power": 100,
++          "accuracy": 100
+         }
+       ]
+     }
+@@ -48083,12 +48095,12 @@
+       "tandemaus-fur": {
+         "id": "tandemaus-fur",
+         "name": "一對鼠的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/tandemaus-fur.png"
+       },
+       "normal-tera-shard": {
+         "id": "normal-tera-shard",
+         "name": "一般太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/normal-tera-shard.png"
+       },
+       "normal-gem": {
+         "id": "normal-gem",
+@@ -48108,7 +48120,7 @@
+       "lone-earring": {
+         "id": "lone-earring",
+         "name": "一邊的耳環",
+-        "sprite": ""
++        "sprite": "sprites/items/lone-earring.png"
+       },
+       "altarianite": {
+         "id": "altarianite",
+@@ -48118,12 +48130,12 @@
+       "sandwich": {
+         "id": "sandwich",
+         "name": "三明治",
+-        "sprite": ""
++        "sprite": "sprites/items/sandwich.png"
+       },
+       "combee-honey": {
+         "id": "combee-honey",
+         "name": "三蜜蜂的蜜",
+-        "sprite": ""
++        "sprite": "sprites/items/combee-honey.png"
+       },
+       "lock-capsule": {
+         "id": "lock-capsule",
+@@ -48138,7 +48150,7 @@
+       "croagunk-poison": {
+         "id": "croagunk-poison",
+         "name": "不良蛙的毒素",
+-        "sprite": ""
++        "sprite": "sprites/items/croagunk-poison.png"
+       },
+       "never-melt-ice": {
+         "id": "never-melt-ice",
+@@ -48198,22 +48210,22 @@
+       "vee-vee-pick": {
+         "id": "vee-vee-pick",
+         "name": "伊布三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/vee-vee-pick.png"
+       },
+       "eevee-cup": {
+         "id": "eevee-cup",
+         "name": "伊布水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-cup.png"
+       },
+       "eevee-fur": {
+         "id": "eevee-fur",
+         "name": "伊布的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-fur.png"
+       },
+       "eevee-candy": {
+         "id": "eevee-candy",
+         "name": "伊布的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/eevee-candy.png"
+       },
+       "eevium-z--held": {
+         "id": "eevium-z--held",
+@@ -48233,17 +48245,17 @@
+       "galarica-cuff": {
+         "id": "galarica-cuff",
+         "name": "伽勒荳蔻手環",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-cuff.png"
+       },
+       "galarica-twig": {
+         "id": "galarica-twig",
+         "name": "伽勒荳蔻枝",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-twig.png"
+       },
+       "galarica-wreath": {
+         "id": "galarica-wreath",
+         "name": "伽勒荳蔻花圈",
+-        "sprite": ""
++        "sprite": "sprites/items/galarica-wreath.png"
+       },
+       "kasib-berry": {
+         "id": "kasib-berry",
+@@ -48253,17 +48265,17 @@
+       "sinistea-chip": {
+         "id": "sinistea-chip",
+         "name": "來悲茶的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/sinistea-chip.png"
+       },
+       "alomomola-mucus": {
+         "id": "alomomola-mucus",
+         "name": "保母曼波的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/alomomola-mucus.png"
+       },
+       "delibird-parcel": {
+         "id": "delibird-parcel",
+         "name": "信使鳥的行李",
+-        "sprite": ""
++        "sprite": "sprites/items/delibird-parcel.png"
+       },
+       "storage-key-(dppt)": {
+         "id": "storage-key-(dppt)",
+@@ -48303,17 +48315,17 @@
+       "maschiff-fang": {
+         "id": "maschiff-fang",
+         "name": "偶叫獒的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/maschiff-fang.png"
+       },
+       "fomantis-leaf": {
+         "id": "fomantis-leaf",
+         "name": "偽螳草的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/fomantis-leaf.png"
+       },
+       "masterpiece-teacup": {
+         "id": "masterpiece-teacup",
+         "name": "傑作茶碗",
+-        "sprite": ""
++        "sprite": "sprites/items/masterpiece-teacup.png"
+       },
+       "squirt-bottle": {
+         "id": "squirt-bottle",
+@@ -48323,37 +48335,37 @@
+       "squirtle-candy": {
+         "id": "squirtle-candy",
+         "name": "傑尼龜的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/squirtle-candy.png"
+       },
+       "drowzee-fur": {
+         "id": "drowzee-fur",
+         "name": "催眠貘的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/drowzee-fur.png"
+       },
+       "drowzee-candy": {
+         "id": "drowzee-candy",
+         "name": "催眠貘的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/drowzee-candy.png"
+       },
+       "legend-plate": {
+         "id": "legend-plate",
+         "name": "傳說石板",
+-        "sprite": ""
++        "sprite": "sprites/items/legend-plate.png"
+       },
+       "legendary-clue-1": {
+         "id": "legendary-clue-1",
+         "name": "傳說筆記１",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-1.png"
+       },
+       "legendary-clue-2": {
+         "id": "legendary-clue-2",
+         "name": "傳說筆記２",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-2.png"
+       },
+       "legendary-clue-3": {
+         "id": "legendary-clue-3",
+         "name": "傳說筆記３",
+-        "sprite": ""
++        "sprite": "sprites/items/legendary-clue-3.png"
+       },
+       "legendary-clue?": {
+         "id": "legendary-clue?",
+@@ -48378,7 +48390,7 @@
+       "yogurt": {
+         "id": "yogurt",
+         "name": "優格",
+-        "sprite": ""
++        "sprite": "sprites/items/yogurt.png"
+       },
+       "energy-root": {
+         "id": "energy-root",
+@@ -48393,17 +48405,17 @@
+       "health-candy": {
+         "id": "health-candy",
+         "name": "元氣糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy.png"
+       },
+       "health-candy-l": {
+         "id": "health-candy-l",
+         "name": "元氣糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy-l.png"
+       },
+       "health-candy-xl": {
+         "id": "health-candy-xl",
+         "name": "元氣糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/health-candy-xl.png"
+       },
+       "cell-battery": {
+         "id": "cell-battery",
+@@ -48438,7 +48450,7 @@
+       "polished-mud-ball": {
+         "id": "polished-mud-ball",
+         "name": "光滑泥球",
+-        "sprite": ""
++        "sprite": "sprites/items/polished-mud-ball.png"
+       },
+       "bright-powder": {
+         "id": "bright-powder",
+@@ -48453,7 +48465,7 @@
+       "tadbulb-mucus": {
+         "id": "tadbulb-mucus",
+         "name": "光蚪仔的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/tadbulb-mucus.png"
+       },
+       "sparkling-stone": {
+         "id": "sparkling-stone",
+@@ -48463,7 +48475,7 @@
+       "radiant-petal": {
+         "id": "radiant-petal",
+         "name": "光輝花瓣",
+-        "sprite": ""
++        "sprite": "sprites/items/radiant-petal.png"
+       },
+       "coupon-1": {
+         "id": "coupon-1",
+@@ -48483,7 +48495,7 @@
+       "modest-mint": {
+         "id": "modest-mint",
+         "name": "內斂薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/modest-mint.png"
+       },
+       "holo-caster": {
+         "id": "holo-caster",
+@@ -48523,17 +48535,17 @@
+       "vulpix-fur": {
+         "id": "vulpix-fur",
+         "name": "六尾的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/vulpix-fur.png"
+       },
+       "vulpix-candy": {
+         "id": "vulpix-candy",
+         "name": "六尾的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/vulpix-candy.png"
+       },
+       "golisopite": {
+         "id": "golisopite",
+         "name": "具甲武者進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/golisopite.png"
+       },
+       "guidebook": {
+         "id": "guidebook",
+@@ -48563,12 +48575,12 @@
+       "ice-tera-shard": {
+         "id": "ice-tera-shard",
+         "name": "冰太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/ice-tera-shard.png"
+       },
+       "bergmite-ice": {
+         "id": "bergmite-ice",
+         "name": "冰寶的冰",
+-        "sprite": ""
++        "sprite": "sprites/items/bergmite-ice.png"
+       },
+       "icicle-plate": {
+         "id": "icicle-plate",
+@@ -48578,12 +48590,12 @@
+       "eiscue-down": {
+         "id": "eiscue-down",
+         "name": "冰砌鵝的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/eiscue-down.png"
+       },
+       "iceroot-carrot": {
+         "id": "iceroot-carrot",
+         "name": "冰蘿蔔",
+-        "sprite": ""
++        "sprite": "sprites/items/iceroot-carrot.png"
+       },
+       "ice-memory": {
+         "id": "ice-memory",
+@@ -48608,12 +48620,12 @@
+       "quiet-mint": {
+         "id": "quiet-mint",
+         "name": "冷靜薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/quiet-mint.png"
+       },
+       "unremarkable-teacup": {
+         "id": "unremarkable-teacup",
+         "name": "凡作茶碗",
+-        "sprite": ""
++        "sprite": "sprites/items/unremarkable-teacup.png"
+       },
+       "pinap-berry": {
+         "id": "pinap-berry",
+@@ -48623,7 +48635,7 @@
+       "pinsir-candy": {
+         "id": "pinsir-candy",
+         "name": "凱羅斯的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/pinsir-candy.png"
+       },
+       "pinsirite": {
+         "id": "pinsirite",
+@@ -48633,7 +48645,7 @@
+       "abra-candy": {
+         "id": "abra-candy",
+         "name": "凱西的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/abra-candy.png"
+       },
+       "rocky-helmet": {
+         "id": "rocky-helmet",
+@@ -48643,12 +48655,12 @@
+       "falinks-sweat": {
+         "id": "falinks-sweat",
+         "name": "列陣兵的汗",
+-        "sprite": ""
++        "sprite": "sprites/items/falinks-sweat.png"
+       },
+       "falinksite": {
+         "id": "falinksite",
+         "name": "列陣兵進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/falinksite.png"
+       },
+       "greet-mail": {
+         "id": "greet-mail",
+@@ -48663,17 +48675,17 @@
+       "riolu-fur": {
+         "id": "riolu-fur",
+         "name": "利歐路的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/riolu-fur.png"
+       },
+       "arrokuda-scales": {
+         "id": "arrokuda-scales",
+         "name": "刺梭魚的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/arrokuda-scales.png"
+       },
+       "cacnea-needle": {
+         "id": "cacnea-needle",
+         "name": "刺球仙人掌的刺",
+-        "sprite": ""
++        "sprite": "sprites/items/cacnea-needle.png"
+       },
+       "colbur-berry": {
+         "id": "colbur-berry",
+@@ -48733,17 +48745,17 @@
+       "mighty-candy": {
+         "id": "mighty-candy",
+         "name": "力量糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy.png"
+       },
+       "mighty-candy-l": {
+         "id": "mighty-candy-l",
+         "name": "力量糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy-l.png"
+       },
+       "mighty-candy-xl": {
+         "id": "mighty-candy-xl",
+         "name": "力量糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/mighty-candy-xl.png"
+       },
+       "power-belt": {
+         "id": "power-belt",
+@@ -48778,7 +48790,7 @@
+       "mienfoo-claw": {
+         "id": "mienfoo-claw",
+         "name": "功夫鼬的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/mienfoo-claw.png"
+       },
+       "roto-boost": {
+         "id": "roto-boost",
+@@ -48798,12 +48810,12 @@
+       "brave-mint": {
+         "id": "brave-mint",
+         "name": "勇敢薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/brave-mint.png"
+       },
+       "heroic-sword-pick": {
+         "id": "heroic-sword-pick",
+         "name": "勇者之劍三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/heroic-sword-pick.png"
+       },
+       "cobalion-treat": {
+         "id": "cobalion-treat",
+@@ -48813,7 +48825,7 @@
+       "sableye-gem": {
+         "id": "sableye-gem",
+         "name": "勾魂眼的寶石",
+-        "sprite": ""
++        "sprite": "sprites/items/sableye-gem.png"
+       },
+       "sablenite": {
+         "id": "sablenite",
+@@ -48843,17 +48855,17 @@
+       "fossilized-dino": {
+         "id": "fossilized-dino",
+         "name": "化石海獸",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-dino.png"
+       },
+       "kabuto-candy": {
+         "id": "kabuto-candy",
+         "name": "化石盔的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/kabuto-candy.png"
+       },
+       "aerodactyl-candy": {
+         "id": "aerodactyl-candy",
+         "name": "化石翼龍的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/aerodactyl-candy.png"
+       },
+       "aerodactylite": {
+         "id": "aerodactylite",
+@@ -48863,17 +48875,17 @@
+       "fossilized-fish": {
+         "id": "fossilized-fish",
+         "name": "化石魚",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-fish.png"
+       },
+       "fossilized-bird": {
+         "id": "fossilized-bird",
+         "name": "化石鳥",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-bird.png"
+       },
+       "fossilized-drake": {
+         "id": "fossilized-drake",
+         "name": "化石龍",
+-        "sprite": ""
++        "sprite": "sprites/items/fossilized-drake.png"
+       },
+       "stealth-spray": {
+         "id": "stealth-spray",
+@@ -48888,7 +48900,7 @@
+       "qwilfish-spines": {
+         "id": "qwilfish-spines",
+         "name": "千針魚的刺",
+-        "sprite": ""
++        "sprite": "sprites/items/qwilfish-spines.png"
+       },
+       "passho-berry": {
+         "id": "passho-berry",
+@@ -48903,7 +48915,7 @@
+       "tropical-shell": {
+         "id": "tropical-shell",
+         "name": "南國貝殼",
+-        "sprite": ""
++        "sprite": "sprites/items/tropical-shell.png"
+       },
+       "profs-letter": {
+         "id": "profs-letter",
+@@ -48928,12 +48940,12 @@
+       "cubone-candy": {
+         "id": "cubone-candy",
+         "name": "卡拉卡拉的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/cubone-candy.png"
+       },
+       "snorlax-candy": {
+         "id": "snorlax-candy",
+         "name": "卡比獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/snorlax-candy.png"
+       },
+       "snorlium-z--held": {
+         "id": "snorlium-z--held",
+@@ -48963,12 +48975,12 @@
+       "growlithe-fur": {
+         "id": "growlithe-fur",
+         "name": "卡蒂狗的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/growlithe-fur.png"
+       },
+       "growlithe-candy": {
+         "id": "growlithe-candy",
+         "name": "卡蒂狗的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/growlithe-candy.png"
+       },
+       "xtransceiver-(f)": {
+         "id": "xtransceiver-(f)",
+@@ -48983,27 +48995,27 @@
+       "packaged-curry": {
+         "id": "packaged-curry",
+         "name": "即食咖哩",
+-        "sprite": ""
++        "sprite": "sprites/items/packaged-curry.png"
+       },
+       "precooked-burger": {
+         "id": "precooked-burger",
+         "name": "即食肉排",
+-        "sprite": ""
++        "sprite": "sprites/items/precooked-burger.png"
+       },
+       "instant-noodles": {
+         "id": "instant-noodles",
+         "name": "即食麵",
+-        "sprite": ""
++        "sprite": "sprites/items/instant-noodles.png"
+       },
+       "heavy-duty-boots": {
+         "id": "heavy-duty-boots",
+         "name": "厚底靴",
+-        "sprite": ""
++        "sprite": "sprites/items/heavy-duty-boots.png"
+       },
+       "toedscool-flaps": {
+         "id": "toedscool-flaps",
+         "name": "原野水母的薄片",
+-        "sprite": ""
++        "sprite": "sprites/items/toedscool-flaps.png"
+       },
+       "superb-remedy": {
+         "id": "superb-remedy",
+@@ -49033,7 +49045,7 @@
+       "hi-tech-earbuds": {
+         "id": "hi-tech-earbuds",
+         "name": "厲害耳塞",
+-        "sprite": ""
++        "sprite": "sprites/items/hi-tech-earbuds.png"
+       },
+       "super-rod": {
+         "id": "super-rod",
+@@ -49088,7 +49100,7 @@
+       "cramorant-down": {
+         "id": "cramorant-down",
+         "name": "古月鳥的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/cramorant-down.png"
+       },
+       "old-journal": {
+         "id": "old-journal",
+@@ -49208,12 +49220,12 @@
+       "psyduck-candy": {
+         "id": "psyduck-candy",
+         "name": "可達鴨的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/psyduck-candy.png"
+       },
+       "psyduck-down": {
+         "id": "psyduck-down",
+         "name": "可達鴨的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/psyduck-down.png"
+       },
+       "leftovers": {
+         "id": "leftovers",
+@@ -49223,7 +49235,7 @@
+       "dondozo-whisker": {
+         "id": "dondozo-whisker",
+         "name": "吃吼霸的鬍鬚",
+-        "sprite": ""
++        "sprite": "sprites/items/dondozo-whisker.png"
+       },
+       "surprise-mulch": {
+         "id": "surprise-mulch",
+@@ -49238,7 +49250,7 @@
+       "chansey-candy": {
+         "id": "chansey-candy",
+         "name": "吉利蛋的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/chansey-candy.png"
+       },
+       "synchro-machine": {
+         "id": "synchro-machine",
+@@ -49248,7 +49260,7 @@
+       "bread": {
+         "id": "bread",
+         "name": "吐司麵包",
+-        "sprite": ""
++        "sprite": "sprites/items/bread.png"
+       },
+       "fluffy-tail": {
+         "id": "fluffy-tail",
+@@ -49258,7 +49270,7 @@
+       "sunkern-leaf": {
+         "id": "sunkern-leaf",
+         "name": "向日種子的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/sunkern-leaf.png"
+       },
+       "wailmer-pail": {
+         "id": "wailmer-pail",
+@@ -49268,17 +49280,17 @@
+       "slowpoke-cup": {
+         "id": "slowpoke-cup",
+         "name": "呆呆獸水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-cup.png"
+       },
+       "slowpoke-claw": {
+         "id": "slowpoke-claw",
+         "name": "呆呆獸的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-claw.png"
+       },
+       "slowpoke-candy": {
+         "id": "slowpoke-candy",
+         "name": "呆呆獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/slowpoke-candy.png"
+       },
+       "slowbronite": {
+         "id": "slowbronite",
+@@ -49288,7 +49300,7 @@
+       "numel-lava": {
+         "id": "numel-lava",
+         "name": "呆火駝的熔岩",
+-        "sprite": ""
++        "sprite": "sprites/items/numel-lava.png"
+       },
+       "x-accuracy": {
+         "id": "x-accuracy",
+@@ -49318,22 +49330,22 @@
+       "curry-powder": {
+         "id": "curry-powder",
+         "name": "咖哩粉",
+-        "sprite": ""
++        "sprite": "sprites/items/curry-powder.png"
+       },
+       "dedenne-fur": {
+         "id": "dedenne-fur",
+         "name": "咚咚鼠的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/dedenne-fur.png"
+       },
+       "mareep-wool": {
+         "id": "mareep-wool",
+         "name": "咩利羊的毛球",
+-        "sprite": ""
++        "sprite": "sprites/items/mareep-wool.png"
+       },
+       "chewtle-claw": {
+         "id": "chewtle-claw",
+         "name": "咬咬龜的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/chewtle-claw.png"
+       },
+       "hondew-berry": {
+         "id": "hondew-berry",
+@@ -49343,12 +49355,12 @@
+       "foongus-spores": {
+         "id": "foongus-spores",
+         "name": "哎呀球菇的孢子",
+-        "sprite": ""
++        "sprite": "sprites/items/foongus-spores.png"
+       },
+       "moomoo-cheese": {
+         "id": "moomoo-cheese",
+         "name": "哞哞乳酪",
+-        "sprite": ""
++        "sprite": "sprites/items/moomoo-cheese.png"
+       },
+       "moomoo-milk": {
+         "id": "moomoo-milk",
+@@ -49358,27 +49370,27 @@
+       "gothita-eyelash": {
+         "id": "gothita-eyelash",
+         "name": "哥德寶寶的睫毛",
+-        "sprite": ""
++        "sprite": "sprites/items/gothita-eyelash.png"
+       },
+       "applin-juice": {
+         "id": "applin-juice",
+         "name": "啃果蟲的果汁",
+-        "sprite": ""
++        "sprite": "sprites/items/applin-juice.png"
+       },
+       "pincurchin-spines": {
+         "id": "pincurchin-spines",
+         "name": "啪嚓海膽的針",
+-        "sprite": ""
++        "sprite": "sprites/items/pincurchin-spines.png"
+       },
+       "bellsprout-candy": {
+         "id": "bellsprout-candy",
+         "name": "喇叭芽的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/bellsprout-candy.png"
+       },
+       "bellsprout-vine": {
+         "id": "bellsprout-vine",
+         "name": "喇叭芽的藤蔓",
+-        "sprite": ""
++        "sprite": "sprites/items/bellsprout-vine.png"
+       },
+       "favored-mail": {
+         "id": "favored-mail",
+@@ -49393,22 +49405,22 @@
+       "deino-scales": {
+         "id": "deino-scales",
+         "name": "單首龍的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/deino-scales.png"
+       },
+       "meowth-fur": {
+         "id": "meowth-fur",
+         "name": "喵喵的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/meowth-fur.png"
+       },
+       "meowth-candy": {
+         "id": "meowth-candy",
+         "name": "喵喵的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/meowth-candy.png"
+       },
+       "noibat-fur": {
+         "id": "noibat-fur",
+         "name": "嗡蝠的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/noibat-fur.png"
+       },
+       "jaboca-berry": {
+         "id": "jaboca-berry",
+@@ -49418,7 +49430,7 @@
+       "doduo-candy": {
+         "id": "doduo-candy",
+         "name": "嘟嘟的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/doduo-candy.png"
+       },
+       "doduo-down": {
+         "id": "doduo-down",
+@@ -49428,12 +49440,12 @@
+       "varoom-fume": {
+         "id": "varoom-fume",
+         "name": "噗隆隆的氣體",
+-        "sprite": ""
++        "sprite": "sprites/items/varoom-fume.png"
+       },
+       "cubchoo-fur": {
+         "id": "cubchoo-fur",
+         "name": "噴嚏熊的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/cubchoo-fur.png"
+       },
+       "cameruptite": {
+         "id": "cameruptite",
+@@ -49453,12 +49465,12 @@
+       "deerling-hair": {
+         "id": "deerling-hair",
+         "name": "四季鹿的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/deerling-hair.png"
+       },
+       "medicine-pocket": {
+         "id": "medicine-pocket",
+         "name": "回復口袋",
+-        "sprite": ""
++        "sprite": "sprites/items/medicine-pocket.png"
+       },
+       "reply-mail": {
+         "id": "reply-mail",
+@@ -49468,7 +49480,7 @@
+       "adamant-mint": {
+         "id": "adamant-mint",
+         "name": "固執薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/adamant-mint.png"
+       },
+       "groudon-treat": {
+         "id": "groudon-treat",
+@@ -49488,22 +49500,22 @@
+       "kricketot-shell": {
+         "id": "kricketot-shell",
+         "name": "圓法師的蛻殼",
+-        "sprite": ""
++        "sprite": "sprites/items/kricketot-shell.png"
+       },
+       "spinarak-thread": {
+         "id": "spinarak-thread",
+         "name": "圓絲蛛的絲",
+-        "sprite": ""
++        "sprite": "sprites/items/spinarak-thread.png"
+       },
+       "gible-scales": {
+         "id": "gible-scales",
+         "name": "圓陸鯊的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/gible-scales.png"
+       },
+       "polka-dot-tablecloth": {
+         "id": "polka-dot-tablecloth",
+         "name": "圓點桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-tablecloth.png"
+       },
+       "polka-dot-chairs": {
+         "id": "polka-dot-chairs",
+@@ -49513,12 +49525,12 @@
+       "polka-dot-bottle": {
+         "id": "polka-dot-bottle",
+         "name": "圓點水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-bottle.png"
+       },
+       "polka-dot-cup": {
+         "id": "polka-dot-cup",
+         "name": "圓點水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/polka-dot-cup.png"
+       },
+       "smeargle-paint": {
+         "id": "smeargle-paint",
+@@ -49528,17 +49540,17 @@
+       "tarountula-thread": {
+         "id": "tarountula-thread",
+         "name": "團珠蛛的絲",
+-        "sprite": ""
++        "sprite": "sprites/items/tarountula-thread.png"
+       },
+       "poochyena-fang": {
+         "id": "poochyena-fang",
+         "name": "土狼犬的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/poochyena-fang.png"
+       },
+       "dunsparce-scales": {
+         "id": "dunsparce-scales",
+         "name": "土龍弟弟的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/dunsparce-scales.png"
+       },
+       "basement-key-(hg/ss)": {
+         "id": "basement-key-(hg/ss)",
+@@ -49553,7 +49565,7 @@
+       "ground-tera-shard": {
+         "id": "ground-tera-shard",
+         "name": "地面太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/ground-tera-shard.png"
+       },
+       "ground-gem": {
+         "id": "ground-gem",
+@@ -49573,22 +49585,22 @@
+       "diglett-dirt": {
+         "id": "diglett-dirt",
+         "name": "地鼠的土",
+-        "sprite": ""
++        "sprite": "sprites/items/diglett-dirt.png"
+       },
+       "diglett-candy": {
+         "id": "diglett-candy",
+         "name": "地鼠的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/diglett-candy.png"
+       },
+       "skiddo-leaf": {
+         "id": "skiddo-leaf",
+         "name": "坐騎小羊的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/skiddo-leaf.png"
+       },
+       "skrelp-kelp": {
+         "id": "skrelp-kelp",
+         "name": "垃垃藻的碎藻",
+-        "sprite": ""
++        "sprite": "sprites/items/skrelp-kelp.png"
+       },
+       "johto-slate": {
+         "id": "johto-slate",
+@@ -49623,7 +49635,7 @@
+       "zygardite": {
+         "id": "zygardite",
+         "name": "基格爾德進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/zygardite.png"
+       },
+       "crunchy-salt": {
+         "id": "crunchy-salt",
+@@ -49633,7 +49645,7 @@
+       "greavard-wax": {
+         "id": "greavard-wax",
+         "name": "墓仔狗的蠟",
+-        "sprite": ""
++        "sprite": "sprites/items/greavard-wax.png"
+       },
+       "horsea-ink": {
+         "id": "horsea-ink",
+@@ -49643,7 +49655,7 @@
+       "horsea-candy": {
+         "id": "horsea-candy",
+         "name": "墨海馬的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/horsea-candy.png"
+       },
+       "bluk-berry": {
+         "id": "bluk-berry",
+@@ -49653,7 +49665,7 @@
+       "sunset-flower-pick": {
+         "id": "sunset-flower-pick",
+         "name": "夕陽花三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/sunset-flower-pick.png"
+       },
+       "porygon-fragment": {
+         "id": "porygon-fragment",
+@@ -49663,7 +49675,7 @@
+       "porygon-candy": {
+         "id": "porygon-candy",
+         "name": "多邊獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/porygon-candy.png"
+       },
+       "aux-powerguard": {
+         "id": "aux-powerguard",
+@@ -49678,17 +49690,17 @@
+       "dreepy-powder": {
+         "id": "dreepy-powder",
+         "name": "多龍梅西亞的粉",
+-        "sprite": ""
++        "sprite": "sprites/items/dreepy-powder.png"
+       },
+       "duskull-fragment": {
+         "id": "duskull-fragment",
+         "name": "夜巡靈的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/duskull-fragment.png"
+       },
+       "salandit-gas": {
+         "id": "salandit-gas",
+         "name": "夜盜火蜥的氣體",
+-        "sprite": ""
++        "sprite": "sprites/items/salandit-gas.png"
+       },
+       "dream-ball": {
+         "id": "dream-ball",
+@@ -49698,12 +49710,12 @@
+       "misdreavus-tears": {
+         "id": "misdreavus-tears",
+         "name": "夢妖的眼淚",
+-        "sprite": ""
++        "sprite": "sprites/items/misdreavus-tears.png"
+       },
+       "mew-candy": {
+         "id": "mew-candy",
+         "name": "夢幻的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/mew-candy.png"
+       },
+       "mewnium-z--held": {
+         "id": "mewnium-z--held",
+@@ -49718,7 +49730,7 @@
+       "feraligite": {
+         "id": "feraligite",
+         "name": "大力鱷進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/feraligite.png"
+       },
+       "mawilite": {
+         "id": "mawilite",
+@@ -49743,7 +49755,7 @@
+       "onix-candy": {
+         "id": "onix-candy",
+         "name": "大岩蛇的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/onix-candy.png"
+       },
+       "supreme-butter": {
+         "id": "supreme-butter",
+@@ -49783,32 +49795,32 @@
+       "lustrous-globe": {
+         "id": "lustrous-globe",
+         "name": "大白寶玉",
+-        "sprite": ""
++        "sprite": "sprites/items/lustrous-globe.png"
+       },
+       "griseous-core": {
+         "id": "griseous-core",
+         "name": "大白金寶玉",
+-        "sprite": ""
++        "sprite": "sprites/items/griseous-core.png"
+       },
+       "big-bamboo-shoot": {
+         "id": "big-bamboo-shoot",
+         "name": "大竹筍",
+-        "sprite": ""
++        "sprite": "sprites/items/big-bamboo-shoot.png"
+       },
+       "meganiumite": {
+         "id": "meganiumite",
+         "name": "大竺葵進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/meganiumite.png"
+       },
+       "bold-mint": {
+         "id": "bold-mint",
+         "name": "大膽薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/bold-mint.png"
+       },
+       "leafy-tablecloth": {
+         "id": "leafy-tablecloth",
+         "name": "大自然桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/leafy-tablecloth.png"
+       },
+       "leafy-chairs": {
+         "id": "leafy-chairs",
+@@ -49818,17 +49830,17 @@
+       "shellder-pearl": {
+         "id": "shellder-pearl",
+         "name": "大舌貝的珍珠",
+-        "sprite": ""
++        "sprite": "sprites/items/shellder-pearl.png"
+       },
+       "shellder-candy": {
+         "id": "shellder-candy",
+         "name": "大舌貝的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/shellder-candy.png"
+       },
+       "lickitung-candy": {
+         "id": "lickitung-candy",
+         "name": "大舌頭的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/lickitung-candy.png"
+       },
+       "stick": {
+         "id": "stick",
+@@ -49838,7 +49850,7 @@
+       "farfetchd-candy": {
+         "id": "farfetchd-candy",
+         "name": "大蔥鴨的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/farfetchd-candy.png"
+       },
+       "big-mushroom": {
+         "id": "big-mushroom",
+@@ -49848,7 +49860,7 @@
+       "adamant-crystal": {
+         "id": "adamant-crystal",
+         "name": "大金剛寶玉",
+-        "sprite": ""
++        "sprite": "sprites/items/adamant-crystal.png"
+       },
+       "beedrillite": {
+         "id": "beedrillite",
+@@ -49858,7 +49870,7 @@
+       "krabby-candy": {
+         "id": "krabby-candy",
+         "name": "大鉗蟹的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/krabby-candy.png"
+       },
+       "steelixite": {
+         "id": "steelixite",
+@@ -49878,7 +49890,7 @@
+       "victreebelite": {
+         "id": "victreebelite",
+         "name": "大食花進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/victreebelite.png"
+       },
+       "big-malasada": {
+         "id": "big-malasada",
+@@ -49893,7 +49905,7 @@
+       "naive-mint": {
+         "id": "naive-mint",
+         "name": "天真薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/naive-mint.png"
+       },
+       "stratospheric-slate": {
+         "id": "stratospheric-slate",
+@@ -49908,12 +49920,12 @@
+       "gligar-fang": {
+         "id": "gligar-fang",
+         "name": "天蠍的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/gligar-fang.png"
+       },
+       "tera-orb": {
+         "id": "tera-orb",
+         "name": "太晶珠",
+-        "sprite": ""
++        "sprite": "sprites/items/tera-orb.png"
+       },
+       "sun-flute": {
+         "id": "sun-flute",
+@@ -49928,7 +49940,7 @@
+       "kiwi": {
+         "id": "kiwi",
+         "name": "奇異果片",
+-        "sprite": ""
++        "sprite": "sprites/items/kiwi.png"
+       },
+       "lastrange-ball": {
+         "id": "lastrange-ball",
+@@ -50003,12 +50015,12 @@
+       "butter": {
+         "id": "butter",
+         "name": "奶油",
+-        "sprite": ""
++        "sprite": "sprites/items/butter.png"
+       },
+       "cream-cheese": {
+         "id": "cream-cheese",
+         "name": "奶油起司",
+-        "sprite": ""
++        "sprite": "sprites/items/cream-cheese.png"
+       },
+       "fine-remedy": {
+         "id": "fine-remedy",
+@@ -50033,12 +50045,12 @@
+       "crabominite": {
+         "id": "crabominite",
+         "name": "好勝毛蟹進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/crabominite.png"
+       },
+       "crabrawler-shell": {
+         "id": "crabrawler-shell",
+         "name": "好勝蟹的殼",
+-        "sprite": ""
++        "sprite": "sprites/items/crabrawler-shell.png"
+       },
+       "inkay-ink": {
+         "id": "inkay-ink",
+@@ -50048,7 +50060,7 @@
+       "mareanie-spike": {
+         "id": "mareanie-spike",
+         "name": "好壞星的刺",
+-        "sprite": ""
++        "sprite": "sprites/items/mareanie-spike.png"
+       },
+       "good-rod": {
+         "id": "good-rod",
+@@ -50063,7 +50075,7 @@
+       "delphoxite": {
+         "id": "delphoxite",
+         "name": "妖火紅狐進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/delphoxite.png"
+       },
+       "fairy-wing": {
+         "id": "fairy-wing",
+@@ -50073,7 +50085,7 @@
+       "fairy-tera-shard": {
+         "id": "fairy-tera-shard",
+         "name": "妖精太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/fairy-tera-shard.png"
+       },
+       "fairy-gem": {
+         "id": "fairy-gem",
+@@ -50108,7 +50120,7 @@
+       "bulbasaur-candy": {
+         "id": "bulbasaur-candy",
+         "name": "妙蛙種子的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/bulbasaur-candy.png"
+       },
+       "venusaurite": {
+         "id": "venusaurite",
+@@ -50123,7 +50135,7 @@
+       "staraptite": {
+         "id": "staraptite",
+         "name": "姆克鷹進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/staraptite.png"
+       },
+       "shalour-sable": {
+         "id": "shalour-sable",
+@@ -50143,17 +50155,17 @@
+       "tough-candy": {
+         "id": "tough-candy",
+         "name": "守護糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy.png"
+       },
+       "tough-candy-l": {
+         "id": "tough-candy-l",
+         "name": "守護糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy-l.png"
+       },
+       "tough-candy-xl": {
+         "id": "tough-candy-xl",
+         "name": "守護糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/tough-candy-xl.png"
+       },
+       "survival-charm-r": {
+         "id": "survival-charm-r",
+@@ -50188,7 +50200,7 @@
+       "room-service": {
+         "id": "room-service",
+         "name": "客房服務",
+-        "sprite": ""
++        "sprite": "sprites/items/room-service.png"
+       },
+       "hometown-muffin": {
+         "id": "hometown-muffin",
+@@ -50198,12 +50210,12 @@
+       "miraidons-poke-ball": {
+         "id": "miraidons-poke-ball",
+         "name": "密勒頓的球",
+-        "sprite": ""
++        "sprite": "sprites/items/miraidons-poke-ball.png"
+       },
+       "covert-cloak": {
+         "id": "covert-cloak",
+         "name": "密探斗篷",
+-        "sprite": ""
++        "sprite": "sprites/items/covert-cloak.png"
+       },
+       "lumiosian-butter": {
+         "id": "lumiosian-butter",
+@@ -50263,7 +50275,7 @@
+       "igglybuff-fluff": {
+         "id": "igglybuff-fluff",
+         "name": "寶寶丁的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/igglybuff-fluff.png"
+       },
+       "loot-sack": {
+         "id": "loot-sack",
+@@ -50273,7 +50285,7 @@
+       "starminite": {
+         "id": "starminite",
+         "name": "寶石海星進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/starminite.png"
+       },
+       "poffin-case": {
+         "id": "poffin-case",
+@@ -50283,12 +50295,12 @@
+       "bagon-scales": {
+         "id": "bagon-scales",
+         "name": "寶貝龍的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/bagon-scales.png"
+       },
+       "battle-pocket": {
+         "id": "battle-pocket",
+         "name": "對戰口袋",
+-        "sprite": ""
++        "sprite": "sprites/items/battle-pocket.png"
+       },
+       "vs-seeker": {
+         "id": "vs-seeker",
+@@ -50303,7 +50315,7 @@
+       "battle-tablecloth": {
+         "id": "battle-tablecloth",
+         "name": "對決桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/battle-tablecloth.png"
+       },
+       "battle-chairs": {
+         "id": "battle-chairs",
+@@ -50323,42 +50335,42 @@
+       "munchlax-fang": {
+         "id": "munchlax-fang",
+         "name": "小卡比獸的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/munchlax-fang.png"
+       },
+       "small-bouquet": {
+         "id": "small-bouquet",
+         "name": "小小花束",
+-        "sprite": ""
++        "sprite": "sprites/items/small-bouquet.png"
+       },
+       "phanpy-nail": {
+         "id": "phanpy-nail",
+         "name": "小小象的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/phanpy-nail.png"
+       },
+       "swinub-hair": {
+         "id": "swinub-hair",
+         "name": "小山豬的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/swinub-hair.png"
+       },
+       "rattata-candy": {
+         "id": "rattata-candy",
+         "name": "小拉達的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/rattata-candy.png"
+       },
+       "geodude-fragment": {
+         "id": "geodude-fragment",
+         "name": "小拳石的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/geodude-fragment.png"
+       },
+       "geodude-candy": {
+         "id": "geodude-candy",
+         "name": "小拳石的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/geodude-candy.png"
+       },
+       "phantump-twig": {
+         "id": "phantump-twig",
+         "name": "小木靈的枝條",
+-        "sprite": ""
++        "sprite": "sprites/items/phantump-twig.png"
+       },
+       "seel-fur": {
+         "id": "seel-fur",
+@@ -50368,32 +50380,32 @@
+       "seel-candy": {
+         "id": "seel-candy",
+         "name": "小海獅的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/seel-candy.png"
+       },
+       "ponyta-candy": {
+         "id": "ponyta-candy",
+         "name": "小火馬的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/ponyta-candy.png"
+       },
+       "charmander-candy": {
+         "id": "charmander-candy",
+         "name": "小火龍的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/charmander-candy.png"
+       },
+       "rolycoly-coal": {
+         "id": "rolycoly-coal",
+         "name": "小炭仔的煤炭",
+-        "sprite": ""
++        "sprite": "sprites/items/rolycoly-coal.png"
+       },
+       "litleo-tuft": {
+         "id": "litleo-tuft",
+         "name": "小獅獅的鬃毛",
+-        "sprite": ""
++        "sprite": "sprites/items/litleo-tuft.png"
+       },
+       "cherry-tomatoes": {
+         "id": "cherry-tomatoes",
+         "name": "小番茄塊",
+-        "sprite": ""
++        "sprite": "sprites/items/cherry-tomatoes.png"
+       },
+       "pebble": {
+         "id": "pebble",
+@@ -50403,27 +50415,27 @@
+       "carbink-jewel": {
+         "id": "carbink-jewel",
+         "name": "小碎鑽的寶石",
+-        "sprite": ""
++        "sprite": "sprites/items/carbink-jewel.png"
+       },
+       "magnemite-candy": {
+         "id": "magnemite-candy",
+         "name": "小磁怪的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/magnemite-candy.png"
+       },
+       "magnemite-screw": {
+         "id": "magnemite-screw",
+         "name": "小磁怪的螺絲",
+-        "sprite": ""
++        "sprite": "sprites/items/magnemite-screw.png"
+       },
+       "happiny-dust": {
+         "id": "happiny-dust",
+         "name": "小福蛋的掉落物",
+-        "sprite": ""
++        "sprite": "sprites/items/happiny-dust.png"
+       },
+       "tiny-bamboo-shoot": {
+         "id": "tiny-bamboo-shoot",
+         "name": "小竹筍",
+-        "sprite": ""
++        "sprite": "sprites/items/tiny-bamboo-shoot.png"
+       },
+       "fletchling-wing": {
+         "id": "fletchling-wing",
+@@ -50443,17 +50455,17 @@
+       "shinx-fang": {
+         "id": "shinx-fang",
+         "name": "小貓怪的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/shinx-fang.png"
+       },
+       "jalapeno": {
+         "id": "jalapeno",
+         "name": "小辣椒",
+-        "sprite": ""
++        "sprite": "sprites/items/jalapeno.png"
+       },
+       "tinkatink-hair": {
+         "id": "tinkatink-hair",
+         "name": "小鍛匠的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/tinkatink-hair.png"
+       },
+       "minior-shell": {
+         "id": "minior-shell",
+@@ -50463,22 +50475,22 @@
+       "cucumber": {
+         "id": "cucumber",
+         "name": "小黃瓜片",
+-        "sprite": ""
++        "sprite": "sprites/items/cucumber.png"
+       },
+       "nidoran-m-candy": {
+         "id": "nidoran-m-candy",
+         "name": "尼多朗的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/nidoran-m-candy.png"
+       },
+       "nidoran-f-candy": {
+         "id": "nidoran-f-candy",
+         "name": "尼多蘭的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/nidoran-f-candy.png"
+       },
+       "sentret-fur": {
+         "id": "sentret-fur",
+         "name": "尾立的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/sentret-fur.png"
+       },
+       "mountain-balm": {
+         "id": "mountain-balm",
+@@ -50488,12 +50500,12 @@
+       "rockruff-rock": {
+         "id": "rockruff-rock",
+         "name": "岩狗狗的岩石",
+-        "sprite": ""
++        "sprite": "sprites/items/rockruff-rock.png"
+       },
+       "rock-tera-shard": {
+         "id": "rock-tera-shard",
+         "name": "岩石太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/rock-tera-shard.png"
+       },
+       "rock-gem": {
+         "id": "rock-gem",
+@@ -50563,7 +50575,7 @@
+       "stonjourner-stone": {
+         "id": "stonjourner-stone",
+         "name": "巨石丁的岩石",
+-        "sprite": ""
++        "sprite": "sprites/items/stonjourner-stone.png"
+       },
+       "lagigaton-ball": {
+         "id": "lagigaton-ball",
+@@ -50593,17 +50605,17 @@
+       "bachs-food-tin": {
+         "id": "bachs-food-tin",
+         "name": "巴哈罐頭",
+-        "sprite": ""
++        "sprite": "sprites/items/bachs-food-tin.png"
+       },
+       "pawmi-fur": {
+         "id": "pawmi-fur",
+         "name": "布撥的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/pawmi-fur.png"
+       },
+       "chesnaughtite": {
+         "id": "chesnaughtite",
+         "name": "布里卡隆進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/chesnaughtite.png"
+       },
+       "snubbull-hair": {
+         "id": "snubbull-hair",
+@@ -50613,7 +50625,7 @@
+       "pachirisu-fur": {
+         "id": "pachirisu-fur",
+         "name": "帕奇利茲的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/pachirisu-fur.png"
+       },
+       "looker-ticket": {
+         "id": "looker-ticket",
+@@ -50623,7 +50635,7 @@
+       "heatranite": {
+         "id": "heatranite",
+         "name": "席多藍恩進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/heatranite.png"
+       },
+       "common-stone": {
+         "id": "common-stone",
+@@ -50633,12 +50645,12 @@
+       "makuhita-sweat": {
+         "id": "makuhita-sweat",
+         "name": "幕下力士的汗",
+-        "sprite": ""
++        "sprite": "sprites/items/makuhita-sweat.png"
+       },
+       "clover-sweet": {
+         "id": "clover-sweet",
+         "name": "幸運草糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/clover-sweet.png"
+       },
+       "luck-incense": {
+         "id": "luck-incense",
+@@ -50658,7 +50670,7 @@
+       "whimsical-tablecloth": {
+         "id": "whimsical-tablecloth",
+         "name": "幻彩桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/whimsical-tablecloth.png"
+       },
+       "whimsical-chairs": {
+         "id": "whimsical-chairs",
+@@ -50668,7 +50680,7 @@
+       "larvitar-claw": {
+         "id": "larvitar-claw",
+         "name": "幼基拉斯的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/larvitar-claw.png"
+       },
+       "basculegion-food": {
+         "id": "basculegion-food",
+@@ -50678,7 +50690,7 @@
+       "ghost-tera-shard": {
+         "id": "ghost-tera-shard",
+         "name": "幽靈太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/ghost-tera-shard.png"
+       },
+       "ghost-gem": {
+         "id": "ghost-gem",
+@@ -50703,7 +50715,7 @@
+       "cryogonal-ice": {
+         "id": "cryogonal-ice",
+         "name": "幾何雪花的冰",
+-        "sprite": ""
++        "sprite": "sprites/items/cryogonal-ice.png"
+       },
+       "wide-lens": {
+         "id": "wide-lens",
+@@ -50718,7 +50730,7 @@
+       "lure": {
+         "id": "lure",
+         "name": "引蟲香水",
+-        "sprite": ""
++        "sprite": "sprites/items/lure.png"
+       },
+       "weakness-policy": {
+         "id": "weakness-policy",
+@@ -50738,12 +50750,12 @@
+       "power-up-pocket": {
+         "id": "power-up-pocket",
+         "name": "強化口袋",
+-        "sprite": ""
++        "sprite": "sprites/items/power-up-pocket.png"
+       },
+       "grubbin-thread": {
+         "id": "grubbin-thread",
+         "name": "強顎雞母蟲的絲",
+-        "sprite": ""
++        "sprite": "sprites/items/grubbin-thread.png"
+       },
+       "caster-fern": {
+         "id": "caster-fern",
+@@ -50753,7 +50765,7 @@
+       "marble": {
+         "id": "marble",
+         "name": "彈珠",
+-        "sprite": ""
++        "sprite": "sprites/items/marble.png"
+       },
+       "twisted-spoon": {
+         "id": "twisted-spoon",
+@@ -50828,17 +50840,17 @@
+       "courage-candy": {
+         "id": "courage-candy",
+         "name": "心靈糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy.png"
+       },
+       "courage-candy-l": {
+         "id": "courage-candy-l",
+         "name": "心靈糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy-l.png"
+       },
+       "courage-candy-xl": {
+         "id": "courage-candy-xl",
+         "name": "心靈糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/courage-candy-xl.png"
+       },
+       "mental-herb": {
+         "id": "mental-herb",
+@@ -50848,17 +50860,17 @@
+       "jangmo-o-scales": {
+         "id": "jangmo-o-scales",
+         "name": "心鱗寶的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/jangmo-o-scales.png"
+       },
+       "hitmonchan-candy": {
+         "id": "hitmonchan-candy",
+         "name": "快拳郎的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/hitmonchan-candy.png"
+       },
+       "dragoninite": {
+         "id": "dragoninite",
+         "name": "快龍進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/dragoninite.png"
+       },
+       "squawkabilly-wing": {
+         "id": "squawkabilly-wing",
+@@ -50868,12 +50880,12 @@
+       "lonely-mint": {
+         "id": "lonely-mint",
+         "name": "怕寂寞薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/lonely-mint.png"
+       },
+       "articuno-candy": {
+         "id": "articuno-candy",
+         "name": "急凍鳥的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/articuno-candy.png"
+       },
+       "articuno-treat": {
+         "id": "articuno-treat",
+@@ -50883,17 +50895,17 @@
+       "hasty-mint": {
+         "id": "hasty-mint",
+         "name": "急躁薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/hasty-mint.png"
+       },
+       "shuppet-scrap": {
+         "id": "shuppet-scrap",
+         "name": "怨影娃娃的殘片",
+-        "sprite": ""
++        "sprite": "sprites/items/shuppet-scrap.png"
+       },
+       "monstrous-tablecloth": {
+         "id": "monstrous-tablecloth",
+         "name": "怪獸桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/monstrous-tablecloth.png"
+       },
+       "monstrous-chairs": {
+         "id": "monstrous-chairs",
+@@ -50908,7 +50920,7 @@
+       "relaxed-mint": {
+         "id": "relaxed-mint",
+         "name": "悠閒薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/relaxed-mint.png"
+       },
+       "lax-incense": {
+         "id": "lax-incense",
+@@ -50923,12 +50935,12 @@
+       "scroll-of-darkness": {
+         "id": "scroll-of-darkness",
+         "name": "惡之掛軸",
+-        "sprite": ""
++        "sprite": "sprites/items/scroll-of-darkness.png"
+       },
+       "dark-tera-shard": {
+         "id": "dark-tera-shard",
+         "name": "惡太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/dark-tera-shard.png"
+       },
+       "dread-plate": {
+         "id": "dread-plate",
+@@ -50948,22 +50960,22 @@
+       "lechonk-hair": {
+         "id": "lechonk-hair",
+         "name": "愛吃豚的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/lechonk-hair.png"
+       },
+       "love-sweet": {
+         "id": "love-sweet",
+         "name": "愛心糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/love-sweet.png"
+       },
+       "luvdisc-scales": {
+         "id": "luvdisc-scales",
+         "name": "愛心魚的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/luvdisc-scales.png"
+       },
+       "indeedee-fur": {
+         "id": "indeedee-fur",
+         "name": "愛管侍的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/indeedee-fur.png"
+       },
+       "thanks-mail": {
+         "id": "thanks-mail",
+@@ -50973,17 +50985,17 @@
+       "careful-mint": {
+         "id": "careful-mint",
+         "name": "慎重薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/careful-mint.png"
+       },
+       "mild-mint": {
+         "id": "mild-mint",
+         "name": "慢吞吞薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/mild-mint.png"
+       },
+       "auspicious-armor": {
+         "id": "auspicious-armor",
+         "name": "慶祝之鎧",
+-        "sprite": ""
++        "sprite": "sprites/items/auspicious-armor.png"
+       },
+       "rage-candy-bar": {
+         "id": "rage-candy-bar",
+@@ -50998,12 +51010,12 @@
+       "slakoth-fur": {
+         "id": "slakoth-fur",
+         "name": "懶人獺的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/slakoth-fur.png"
+       },
+       "baxcalibrite": {
+         "id": "baxcalibrite",
+         "name": "戟脊龍進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/baxcalibrite.png"
+       },
+       "fighting-memory": {
+         "id": "fighting-memory",
+@@ -51013,7 +51025,7 @@
+       "houndour-fang": {
+         "id": "houndour-fang",
+         "name": "戴魯比的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/houndour-fang.png"
+       },
+       "suite-key": {
+         "id": "suite-key",
+@@ -51028,17 +51040,17 @@
+       "rotom-phone": {
+         "id": "rotom-phone",
+         "name": "手機洛托姆",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-phone.png"
+       },
+       "blunder-policy": {
+         "id": "blunder-policy",
+         "name": "打空保險",
+-        "sprite": ""
++        "sprite": "sprites/items/blunder-policy.png"
+       },
+       "passimian-fur": {
+         "id": "passimian-fur",
+         "name": "投擲猴的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/passimian-fur.png"
+       },
+       "discount-coupon": {
+         "id": "discount-coupon",
+@@ -51053,7 +51065,7 @@
+       "resist-mochi": {
+         "id": "resist-mochi",
+         "name": "抵抗糬",
+-        "sprite": ""
++        "sprite": "sprites/items/resist-mochi.png"
+       },
+       "latias-treat": {
+         "id": "latias-treat",
+@@ -51083,17 +51095,17 @@
+       "lapras-candy": {
+         "id": "lapras-candy",
+         "name": "拉普拉斯的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/lapras-candy.png"
+       },
+       "ralts-dust": {
+         "id": "ralts-dust",
+         "name": "拉魯拉絲的掉落物",
+-        "sprite": ""
++        "sprite": "sprites/items/ralts-dust.png"
+       },
+       "orthworm-tarnish": {
+         "id": "orthworm-tarnish",
+         "name": "拖拖蚓的鏽",
+-        "sprite": ""
++        "sprite": "sprites/items/orthworm-tarnish.png"
+       },
+       "tm-case": {
+         "id": "tm-case",
+@@ -52258,507 +52270,507 @@
+       "tr00": {
+         "id": "tr00",
+         "name": "招式紀錄００",
+-        "sprite": ""
++        "sprite": "sprites/items/tr00.png"
+       },
+       "tr01": {
+         "id": "tr01",
+         "name": "招式紀錄０１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr01.png"
+       },
+       "tr02": {
+         "id": "tr02",
+         "name": "招式紀錄０２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr02.png"
+       },
+       "tr03": {
+         "id": "tr03",
+         "name": "招式紀錄０３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr03.png"
+       },
+       "tr04": {
+         "id": "tr04",
+         "name": "招式紀錄０４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr04.png"
+       },
+       "tr05": {
+         "id": "tr05",
+         "name": "招式紀錄０５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr05.png"
+       },
+       "tr06": {
+         "id": "tr06",
+         "name": "招式紀錄０６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr06.png"
+       },
+       "tr07": {
+         "id": "tr07",
+         "name": "招式紀錄０７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr07.png"
+       },
+       "tr08": {
+         "id": "tr08",
+         "name": "招式紀錄０８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr08.png"
+       },
+       "tr09": {
+         "id": "tr09",
+         "name": "招式紀錄０９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr09.png"
+       },
+       "tr10": {
+         "id": "tr10",
+         "name": "招式紀錄１０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr10.png"
+       },
+       "tr11": {
+         "id": "tr11",
+         "name": "招式紀錄１１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr11.png"
+       },
+       "tr12": {
+         "id": "tr12",
+         "name": "招式紀錄１２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr12.png"
+       },
+       "tr13": {
+         "id": "tr13",
+         "name": "招式紀錄１３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr13.png"
+       },
+       "tr14": {
+         "id": "tr14",
+         "name": "招式紀錄１４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr14.png"
+       },
+       "tr15": {
+         "id": "tr15",
+         "name": "招式紀錄１５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr15.png"
+       },
+       "tr16": {
+         "id": "tr16",
+         "name": "招式紀錄１６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr16.png"
+       },
+       "tr17": {
+         "id": "tr17",
+         "name": "招式紀錄１７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr17.png"
+       },
+       "tr18": {
+         "id": "tr18",
+         "name": "招式紀錄１８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr18.png"
+       },
+       "tr19": {
+         "id": "tr19",
+         "name": "招式紀錄１９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr19.png"
+       },
+       "tr20": {
+         "id": "tr20",
+         "name": "招式紀錄２０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr20.png"
+       },
+       "tr21": {
+         "id": "tr21",
+         "name": "招式紀錄２１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr21.png"
+       },
+       "tr22": {
+         "id": "tr22",
+         "name": "招式紀錄２２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr22.png"
+       },
+       "tr23": {
+         "id": "tr23",
+         "name": "招式紀錄２３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr23.png"
+       },
+       "tr24": {
+         "id": "tr24",
+         "name": "招式紀錄２４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr24.png"
+       },
+       "tr25": {
+         "id": "tr25",
+         "name": "招式紀錄２５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr25.png"
+       },
+       "tr26": {
+         "id": "tr26",
+         "name": "招式紀錄２６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr26.png"
+       },
+       "tr27": {
+         "id": "tr27",
+         "name": "招式紀錄２７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr27.png"
+       },
+       "tr28": {
+         "id": "tr28",
+         "name": "招式紀錄２８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr28.png"
+       },
+       "tr29": {
+         "id": "tr29",
+         "name": "招式紀錄２９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr29.png"
+       },
+       "tr30": {
+         "id": "tr30",
+         "name": "招式紀錄３０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr30.png"
+       },
+       "tr31": {
+         "id": "tr31",
+         "name": "招式紀錄３１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr31.png"
+       },
+       "tr32": {
+         "id": "tr32",
+         "name": "招式紀錄３２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr32.png"
+       },
+       "tr33": {
+         "id": "tr33",
+         "name": "招式紀錄３３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr33.png"
+       },
+       "tr34": {
+         "id": "tr34",
+         "name": "招式紀錄３４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr34.png"
+       },
+       "tr35": {
+         "id": "tr35",
+         "name": "招式紀錄３５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr35.png"
+       },
+       "tr36": {
+         "id": "tr36",
+         "name": "招式紀錄３６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr36.png"
+       },
+       "tr37": {
+         "id": "tr37",
+         "name": "招式紀錄３７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr37.png"
+       },
+       "tr38": {
+         "id": "tr38",
+         "name": "招式紀錄３８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr38.png"
+       },
+       "tr39": {
+         "id": "tr39",
+         "name": "招式紀錄３９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr39.png"
+       },
+       "tr40": {
+         "id": "tr40",
+         "name": "招式紀錄４０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr40.png"
+       },
+       "tr41": {
+         "id": "tr41",
+         "name": "招式紀錄４１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr41.png"
+       },
+       "tr42": {
+         "id": "tr42",
+         "name": "招式紀錄４２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr42.png"
+       },
+       "tr43": {
+         "id": "tr43",
+         "name": "招式紀錄４３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr43.png"
+       },
+       "tr44": {
+         "id": "tr44",
+         "name": "招式紀錄４４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr44.png"
+       },
+       "tr45": {
+         "id": "tr45",
+         "name": "招式紀錄４５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr45.png"
+       },
+       "tr46": {
+         "id": "tr46",
+         "name": "招式紀錄４６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr46.png"
+       },
+       "tr47": {
+         "id": "tr47",
+         "name": "招式紀錄４７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr47.png"
+       },
+       "tr48": {
+         "id": "tr48",
+         "name": "招式紀錄４８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr48.png"
+       },
+       "tr49": {
+         "id": "tr49",
+         "name": "招式紀錄４９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr49.png"
+       },
+       "tr50": {
+         "id": "tr50",
+         "name": "招式紀錄５０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr50.png"
+       },
+       "tr51": {
+         "id": "tr51",
+         "name": "招式紀錄５１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr51.png"
+       },
+       "tr52": {
+         "id": "tr52",
+         "name": "招式紀錄５２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr52.png"
+       },
+       "tr53": {
+         "id": "tr53",
+         "name": "招式紀錄５３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr53.png"
+       },
+       "tr54": {
+         "id": "tr54",
+         "name": "招式紀錄５４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr54.png"
+       },
+       "tr55": {
+         "id": "tr55",
+         "name": "招式紀錄５５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr55.png"
+       },
+       "tr56": {
+         "id": "tr56",
+         "name": "招式紀錄５６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr56.png"
+       },
+       "tr57": {
+         "id": "tr57",
+         "name": "招式紀錄５７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr57.png"
+       },
+       "tr58": {
+         "id": "tr58",
+         "name": "招式紀錄５８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr58.png"
+       },
+       "tr59": {
+         "id": "tr59",
+         "name": "招式紀錄５９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr59.png"
+       },
+       "tr60": {
+         "id": "tr60",
+         "name": "招式紀錄６０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr60.png"
+       },
+       "tr61": {
+         "id": "tr61",
+         "name": "招式紀錄６１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr61.png"
+       },
+       "tr62": {
+         "id": "tr62",
+         "name": "招式紀錄６２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr62.png"
+       },
+       "tr63": {
+         "id": "tr63",
+         "name": "招式紀錄６３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr63.png"
+       },
+       "tr64": {
+         "id": "tr64",
+         "name": "招式紀錄６４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr64.png"
+       },
+       "tr65": {
+         "id": "tr65",
+         "name": "招式紀錄６５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr65.png"
+       },
+       "tr66": {
+         "id": "tr66",
+         "name": "招式紀錄６６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr66.png"
+       },
+       "tr67": {
+         "id": "tr67",
+         "name": "招式紀錄６７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr67.png"
+       },
+       "tr68": {
+         "id": "tr68",
+         "name": "招式紀錄６８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr68.png"
+       },
+       "tr69": {
+         "id": "tr69",
+         "name": "招式紀錄６９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr69.png"
+       },
+       "tr70": {
+         "id": "tr70",
+         "name": "招式紀錄７０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr70.png"
+       },
+       "tr71": {
+         "id": "tr71",
+         "name": "招式紀錄７１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr71.png"
+       },
+       "tr72": {
+         "id": "tr72",
+         "name": "招式紀錄７２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr72.png"
+       },
+       "tr73": {
+         "id": "tr73",
+         "name": "招式紀錄７３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr73.png"
+       },
+       "tr74": {
+         "id": "tr74",
+         "name": "招式紀錄７４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr74.png"
+       },
+       "tr75": {
+         "id": "tr75",
+         "name": "招式紀錄７５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr75.png"
+       },
+       "tr76": {
+         "id": "tr76",
+         "name": "招式紀錄７６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr76.png"
+       },
+       "tr77": {
+         "id": "tr77",
+         "name": "招式紀錄７７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr77.png"
+       },
+       "tr78": {
+         "id": "tr78",
+         "name": "招式紀錄７８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr78.png"
+       },
+       "tr79": {
+         "id": "tr79",
+         "name": "招式紀錄７９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr79.png"
+       },
+       "tr80": {
+         "id": "tr80",
+         "name": "招式紀錄８０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr80.png"
+       },
+       "tr81": {
+         "id": "tr81",
+         "name": "招式紀錄８１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr81.png"
+       },
+       "tr82": {
+         "id": "tr82",
+         "name": "招式紀錄８２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr82.png"
+       },
+       "tr83": {
+         "id": "tr83",
+         "name": "招式紀錄８３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr83.png"
+       },
+       "tr84": {
+         "id": "tr84",
+         "name": "招式紀錄８４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr84.png"
+       },
+       "tr85": {
+         "id": "tr85",
+         "name": "招式紀錄８５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr85.png"
+       },
+       "tr86": {
+         "id": "tr86",
+         "name": "招式紀錄８６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr86.png"
+       },
+       "tr87": {
+         "id": "tr87",
+         "name": "招式紀錄８７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr87.png"
+       },
+       "tr88": {
+         "id": "tr88",
+         "name": "招式紀錄８８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr88.png"
+       },
+       "tr89": {
+         "id": "tr89",
+         "name": "招式紀錄８９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr89.png"
+       },
+       "tr90": {
+         "id": "tr90",
+         "name": "招式紀錄９０",
+-        "sprite": ""
++        "sprite": "sprites/items/tr90.png"
+       },
+       "tr91": {
+         "id": "tr91",
+         "name": "招式紀錄９１",
+-        "sprite": ""
++        "sprite": "sprites/items/tr91.png"
+       },
+       "tr92": {
+         "id": "tr92",
+         "name": "招式紀錄９２",
+-        "sprite": ""
++        "sprite": "sprites/items/tr92.png"
+       },
+       "tr93": {
+         "id": "tr93",
+         "name": "招式紀錄９３",
+-        "sprite": ""
++        "sprite": "sprites/items/tr93.png"
+       },
+       "tr94": {
+         "id": "tr94",
+         "name": "招式紀錄９４",
+-        "sprite": ""
++        "sprite": "sprites/items/tr94.png"
+       },
+       "tr95": {
+         "id": "tr95",
+         "name": "招式紀錄９５",
+-        "sprite": ""
++        "sprite": "sprites/items/tr95.png"
+       },
+       "tr96": {
+         "id": "tr96",
+         "name": "招式紀錄９６",
+-        "sprite": ""
++        "sprite": "sprites/items/tr96.png"
+       },
+       "tr97": {
+         "id": "tr97",
+         "name": "招式紀錄９７",
+-        "sprite": ""
++        "sprite": "sprites/items/tr97.png"
+       },
+       "tr98": {
+         "id": "tr98",
+         "name": "招式紀錄９８",
+-        "sprite": ""
++        "sprite": "sprites/items/tr98.png"
+       },
+       "tr99": {
+         "id": "tr99",
+         "name": "招式紀錄９９",
+-        "sprite": ""
++        "sprite": "sprites/items/tr99.png"
+       },
+       "punching-glove": {
+         "id": "punching-glove",
+         "name": "拳擊手套",
+-        "sprite": ""
++        "sprite": "sprites/items/punching-glove.png"
+       },
+       "fist-plate": {
+         "id": "fist-plate",
+@@ -52773,7 +52785,7 @@
+       "catching-pocket": {
+         "id": "catching-pocket",
+         "name": "捕捉口袋",
+-        "sprite": ""
++        "sprite": "sprites/items/catching-pocket.png"
+       },
+       "roto-catch": {
+         "id": "roto-catch",
+@@ -52793,7 +52805,7 @@
+       "zeraorite": {
+         "id": "zeraorite",
+         "name": "捷拉奧拉進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/zeraorite.png"
+       },
+       "dowsing-machine": {
+         "id": "dowsing-machine",
+@@ -52818,7 +52830,7 @@
+       "endorsement": {
+         "id": "endorsement",
+         "name": "推薦函",
+-        "sprite": ""
++        "sprite": "sprites/items/endorsement.png"
+       },
+       "like-mail": {
+         "id": "like-mail",
+@@ -52828,32 +52840,32 @@
+       "clothing-trunk": {
+         "id": "clothing-trunk",
+         "name": "換裝箱",
+-        "sprite": ""
++        "sprite": "sprites/items/clothing-trunk.png"
+       },
+       "impidimp-hair": {
+         "id": "impidimp-hair",
+         "name": "搗蛋小妖的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/impidimp-hair.png"
+       },
+       "timburr-sweat": {
+         "id": "timburr-sweat",
+         "name": "搬運小匠的汗",
+-        "sprite": ""
++        "sprite": "sprites/items/timburr-sweat.png"
+       },
+       "hawlucha-down": {
+         "id": "hawlucha-down",
+         "name": "摔角鷹人的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/hawlucha-down.png"
+       },
+       "hawluchanite": {
+         "id": "hawluchanite",
+         "name": "摔角鷹人進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/hawluchanite.png"
+       },
+       "cyclizar-scales": {
+         "id": "cyclizar-scales",
+         "name": "摩托蜥的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/cyclizar-scales.png"
+       },
+       "protein": {
+         "id": "protein",
+@@ -52863,22 +52875,22 @@
+       "koraidons-poke-ball": {
+         "id": "koraidons-poke-ball",
+         "name": "故勒頓的球",
+-        "sprite": ""
++        "sprite": "sprites/items/koraidons-poke-ball.png"
+       },
+       "quick-candy": {
+         "id": "quick-candy",
+         "name": "敏捷糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy.png"
+       },
+       "quick-candy-l": {
+         "id": "quick-candy-l",
+         "name": "敏捷糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy-l.png"
+       },
+       "quick-candy-xl": {
+         "id": "quick-candy-xl",
+         "name": "敏捷糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/quick-candy-xl.png"
+       },
+       "sitrus-berry": {
+         "id": "sitrus-berry",
+@@ -52893,7 +52905,7 @@
+       "poltchageist-powder": {
+         "id": "poltchageist-powder",
+         "name": "斯魔茶的粉",
+-        "sprite": ""
++        "sprite": "sprites/items/poltchageist-powder.png"
+       },
+       "lunar-wing": {
+         "id": "lunar-wing",
+@@ -52928,7 +52940,7 @@
+       "star-sweet": {
+         "id": "star-sweet",
+         "name": "星星糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/star-sweet.png"
+       },
+       "stellar-tera-shard": {
+         "id": "stellar-tera-shard",
+@@ -52948,22 +52960,22 @@
+       "style-card": {
+         "id": "style-card",
+         "name": "時尚名人卡",
+-        "sprite": ""
++        "sprite": "sprites/items/style-card.png"
+       },
+       "blue-sky-flower-pick": {
+         "id": "blue-sky-flower-pick",
+         "name": "晴空花三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-sky-flower-pick.png"
+       },
+       "glimmoranite": {
+         "id": "glimmoranite",
+         "name": "晶光花進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmoranite.png"
+       },
+       "glimmet-crystal": {
+         "id": "glimmet-crystal",
+         "name": "晶光芽的結晶",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmet-crystal.png"
+       },
+       "dazzling-honey": {
+         "id": "dazzling-honey",
+@@ -52973,7 +52985,7 @@
+       "glimmering-charm": {
+         "id": "glimmering-charm",
+         "name": "晶耀護符",
+-        "sprite": ""
++        "sprite": "sprites/items/glimmering-charm.png"
+       },
+       "genius-wing": {
+         "id": "genius-wing",
+@@ -52983,12 +52995,12 @@
+       "genius-mochi": {
+         "id": "genius-mochi",
+         "name": "智力糬",
+-        "sprite": ""
++        "sprite": "sprites/items/genius-mochi.png"
+       },
+       "oranguru-fur": {
+         "id": "oranguru-fur",
+         "name": "智揮猩的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/oranguru-fur.png"
+       },
+       "pikashunium-z--held": {
+         "id": "pikashunium-z--held",
+@@ -53078,12 +53090,12 @@
+       "nosepass-fragment": {
+         "id": "nosepass-fragment",
+         "name": "朝北鼻的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/nosepass-fragment.png"
+       },
+       "sunrise-flower-pick": {
+         "id": "sunrise-flower-pick",
+         "name": "朝霞花三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/sunrise-flower-pick.png"
+       },
+       "lum-berry": {
+         "id": "lum-berry",
+@@ -53108,7 +53120,7 @@
+       "wooden-crown": {
+         "id": "wooden-crown",
+         "name": "木雕王冠",
+-        "sprite": ""
++        "sprite": "sprites/items/wooden-crown.png"
+       },
+       "unown-report": {
+         "id": "unown-report",
+@@ -53258,7 +53270,7 @@
+       "fighting-tera-shard": {
+         "id": "fighting-tera-shard",
+         "name": "格鬥太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/fighting-tera-shard.png"
+       },
+       "fighting-gem": {
+         "id": "fighting-gem",
+@@ -53288,7 +53300,7 @@
+       "striped-tablecloth": {
+         "id": "striped-tablecloth",
+         "name": "條紋桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-tablecloth.png"
+       },
+       "striped-chairs": {
+         "id": "striped-chairs",
+@@ -53298,7 +53310,7 @@
+       "striped-bottle": {
+         "id": "striped-bottle",
+         "name": "條紋水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-bottle.png"
+       },
+       "old-gateau": {
+         "id": "old-gateau",
+@@ -53318,7 +53330,7 @@
+       "coconut-milk": {
+         "id": "coconut-milk",
+         "name": "椰奶",
+-        "sprite": ""
++        "sprite": "sprites/items/coconut-milk.png"
+       },
+       "pamtre-berry": {
+         "id": "pamtre-berry",
+@@ -53333,32 +53345,32 @@
+       "max-honey": {
+         "id": "max-honey",
+         "name": "極巨甜蜜",
+-        "sprite": ""
++        "sprite": "sprites/items/max-honey.png"
+       },
+       "dynamax-candy": {
+         "id": "dynamax-candy",
+         "name": "極巨糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/dynamax-candy.png"
+       },
+       "dynamax-band": {
+         "id": "dynamax-band",
+         "name": "極巨腕帶",
+-        "sprite": ""
++        "sprite": "sprites/items/dynamax-band.png"
+       },
+       "max-mushrooms": {
+         "id": "max-mushrooms",
+         "name": "極巨菇菇",
+-        "sprite": ""
++        "sprite": "sprites/items/max-mushrooms.png"
+       },
+       "dynite-ore": {
+         "id": "dynite-ore",
+         "name": "極礦石",
+-        "sprite": ""
++        "sprite": "sprites/items/dynite-ore.png"
+       },
+       "pineco-husk": {
+         "id": "pineco-husk",
+         "name": "榛果球的殼",
+-        "sprite": ""
++        "sprite": "sprites/items/pineco-husk.png"
+       },
+       "pomeg-berry": {
+         "id": "pomeg-berry",
+@@ -53368,12 +53380,12 @@
+       "band-autograph": {
+         "id": "band-autograph",
+         "name": "樂團的簽名",
+-        "sprite": ""
++        "sprite": "sprites/items/band-autograph.png"
+       },
+       "lax-mint": {
+         "id": "lax-mint",
+         "name": "樂天薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/lax-mint.png"
+       },
+       "aguav-berry": {
+         "id": "aguav-berry",
+@@ -53388,12 +53400,12 @@
+       "mirror-herb": {
+         "id": "mirror-herb",
+         "name": "模仿香草",
+-        "sprite": ""
++        "sprite": "sprites/items/mirror-herb.png"
+       },
+       "komala-claw": {
+         "id": "komala-claw",
+         "name": "樹枕尾熊的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/komala-claw.png"
+       },
+       "berry-juice": {
+         "id": "berry-juice",
+@@ -53418,7 +53430,7 @@
+       "olive-oil": {
+         "id": "olive-oil",
+         "name": "橄欖油",
+-        "sprite": ""
++        "sprite": "sprites/items/olive-oil.png"
+       },
+       "bridge-mail-t": {
+         "id": "bridge-mail-t",
+@@ -53448,7 +53460,7 @@
+       "marmalade": {
+         "id": "marmalade",
+         "name": "橘子醬",
+-        "sprite": ""
++        "sprite": "sprites/items/marmalade.png"
+       },
+       "surge-badge": {
+         "id": "surge-badge",
+@@ -53458,7 +53470,7 @@
+       "orange-dish": {
+         "id": "orange-dish",
+         "name": "橘色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/orange-dish.png"
+       },
+       "oran-berry": {
+         "id": "oran-berry",
+@@ -53478,12 +53490,12 @@
+       "seedot-stem": {
+         "id": "seedot-stem",
+         "name": "橡實果的枝條",
+-        "sprite": ""
++        "sprite": "sprites/items/seedot-stem.png"
+       },
+       "barred-cup": {
+         "id": "barred-cup",
+         "name": "橫條紋水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/barred-cup.png"
+       },
+       "nomel-berry": {
+         "id": "nomel-berry",
+@@ -53513,12 +53525,12 @@
+       "poison-tera-shard": {
+         "id": "poison-tera-shard",
+         "name": "毒太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/poison-tera-shard.png"
+       },
+       "dragalgite": {
+         "id": "dragalgite",
+         "name": "毒藻龍進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/dragalgite.png"
+       },
+       "poison-memory": {
+         "id": "poison-memory",
+@@ -53533,7 +53545,7 @@
+       "toxel-sparks": {
+         "id": "toxel-sparks",
+         "name": "毒電嬰的電力",
+-        "sprite": ""
++        "sprite": "sprites/items/toxel-sparks.png"
+       },
+       "poisonium-z--held": {
+         "id": "poisonium-z--held",
+@@ -53553,27 +53565,27 @@
+       "klawf-stick": {
+         "id": "klawf-stick",
+         "name": "毛崖蟹棒",
+-        "sprite": ""
++        "sprite": "sprites/items/klawf-stick.png"
+       },
+       "klawf-claw": {
+         "id": "klawf-claw",
+         "name": "毛崖蟹的鉗子",
+-        "sprite": ""
++        "sprite": "sprites/items/klawf-claw.png"
+       },
+       "venonat-fang": {
+         "id": "venonat-fang",
+         "name": "毛球的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/venonat-fang.png"
+       },
+       "venonat-candy": {
+         "id": "venonat-candy",
+         "name": "毛球的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/venonat-candy.png"
+       },
+       "yarn-ball": {
+         "id": "yarn-ball",
+         "name": "毛線球",
+-        "sprite": ""
++        "sprite": "sprites/items/yarn-ball.png"
+       },
+       "rufflet-wing": {
+         "id": "rufflet-wing",
+@@ -53583,7 +53595,7 @@
+       "hoppip-leaf": {
+         "id": "hoppip-leaf",
+         "name": "毽子草的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/hoppip-leaf.png"
+       },
+       "focus-sash": {
+         "id": "focus-sash",
+@@ -53608,7 +53620,7 @@
+       "scroll-of-waters": {
+         "id": "scroll-of-waters",
+         "name": "水之掛軸",
+-        "sprite": ""
++        "sprite": "sprites/items/scroll-of-waters.png"
+       },
+       "water-stone": {
+         "id": "water-stone",
+@@ -53618,7 +53630,7 @@
+       "wellspring-mask": {
+         "id": "wellspring-mask",
+         "name": "水井面具",
+-        "sprite": ""
++        "sprite": "sprites/items/wellspring-mask.png"
+       },
+       "suicune-treat": {
+         "id": "suicune-treat",
+@@ -53628,12 +53640,12 @@
+       "water-tera-shard": {
+         "id": "water-tera-shard",
+         "name": "水太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/water-tera-shard.png"
+       },
+       "chandelurite": {
+         "id": "chandelurite",
+         "name": "水晶燈火靈進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/chandelurite.png"
+       },
+       "douse-drive": {
+         "id": "douse-drive",
+@@ -53648,12 +53660,12 @@
+       "boiled-egg": {
+         "id": "boiled-egg",
+         "name": "水煮蛋",
+-        "sprite": ""
++        "sprite": "sprites/items/boiled-egg.png"
+       },
+       "egg": {
+         "id": "egg",
+         "name": "水煮蛋片",
+-        "sprite": ""
++        "sprite": "sprites/items/egg.png"
+       },
+       "blastoisinite": {
+         "id": "blastoisinite",
+@@ -53663,7 +53675,7 @@
+       "pungent-root": {
+         "id": "pungent-root",
+         "name": "水邊香草",
+-        "sprite": ""
++        "sprite": "sprites/items/pungent-root.png"
+       },
+       "waterium-z--held": {
+         "id": "waterium-z--held",
+@@ -53698,12 +53710,12 @@
+       "sandygast-sand": {
+         "id": "sandygast-sand",
+         "name": "沙丘娃的沙",
+-        "sprite": ""
++        "sprite": "sprites/items/sandygast-sand.png"
+       },
+       "silicobra-sand": {
+         "id": "silicobra-sand",
+         "name": "沙包蛇的沙",
+-        "sprite": ""
++        "sprite": "sprites/items/silicobra-sand.png"
+       },
+       "gardevoirite": {
+         "id": "gardevoirite",
+@@ -53718,7 +53730,7 @@
+       "hippopotas-sand": {
+         "id": "hippopotas-sand",
+         "name": "沙河馬的沙",
+-        "sprite": ""
++        "sprite": "sprites/items/hippopotas-sand.png"
+       },
+       "sand-radish": {
+         "id": "sand-radish",
+@@ -53758,12 +53770,12 @@
+       "finizen-mucus": {
+         "id": "finizen-mucus",
+         "name": "波普海豚的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/finizen-mucus.png"
+       },
+       "pidgey-candy": {
+         "id": "pidgey-candy",
+         "name": "波波的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/pidgey-candy.png"
+       },
+       "ball-of-mud": {
+         "id": "ball-of-mud",
+@@ -53778,32 +53790,32 @@
+       "golurkite": {
+         "id": "golurkite",
+         "name": "泥偶巨人進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/golurkite.png"
+       },
+       "barboach-slime": {
+         "id": "barboach-slime",
+         "name": "泥泥鰍的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/barboach-slime.png"
+       },
+       "peat-block": {
+         "id": "peat-block",
+         "name": "泥炭塊",
+-        "sprite": ""
++        "sprite": "sprites/items/peat-block.png"
+       },
+       "mudbray-mud": {
+         "id": "mudbray-mud",
+         "name": "泥驢仔的泥巴",
+-        "sprite": ""
++        "sprite": "sprites/items/mudbray-mud.png"
+       },
+       "buizel-fur": {
+         "id": "buizel-fur",
+         "name": "泳圈鼬的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/buizel-fur.png"
+       },
+       "onion": {
+         "id": "onion",
+         "name": "洋蔥片",
+-        "sprite": ""
++        "sprite": "sprites/items/onion.png"
+       },
+       "lugia-treat": {
+         "id": "lugia-treat",
+@@ -53813,12 +53825,12 @@
+       "rotom-catalog": {
+         "id": "rotom-catalog",
+         "name": "洛托姆型錄",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-catalog.png"
+       },
+       "rotom-sparks": {
+         "id": "rotom-sparks",
+         "name": "洛托姆的電力",
+-        "sprite": ""
++        "sprite": "sprites/items/rotom-sparks.png"
+       },
+       "rotom-bike-(1)": {
+         "id": "rotom-bike-(1)",
+@@ -53843,7 +53855,7 @@
+       "roto-stick": {
+         "id": "roto-stick",
+         "name": "洛拍棒",
+-        "sprite": ""
++        "sprite": "sprites/items/roto-stick.png"
+       },
+       "roseli-berry": {
+         "id": "roseli-berry",
+@@ -53883,22 +53895,22 @@
+       "paras-candy": {
+         "id": "paras-candy",
+         "name": "派拉斯的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/paras-candy.png"
+       },
+       "wiglett-sand": {
+         "id": "wiglett-sand",
+         "name": "海地鼠的沙",
+-        "sprite": ""
++        "sprite": "sprites/items/wiglett-sand.png"
+       },
+       "kofus-wallet": {
+         "id": "kofus-wallet",
+         "name": "海岱的錢包",
+-        "sprite": ""
++        "sprite": "sprites/items/kofus-wallet.png"
+       },
+       "staryu-candy": {
+         "id": "staryu-candy",
+         "name": "海星星的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/staryu-candy.png"
+       },
+       "aqua-suit": {
+         "id": "aqua-suit",
+@@ -53918,27 +53930,27 @@
+       "beach-glass": {
+         "id": "beach-glass",
+         "name": "海邊的玻璃",
+-        "sprite": ""
++        "sprite": "sprites/items/beach-glass.png"
+       },
+       "frigibax-scales": {
+         "id": "frigibax-scales",
+         "name": "涼脊龍的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/frigibax-scales.png"
+       },
+       "impish-mint": {
+         "id": "impish-mint",
+         "name": "淘氣薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/impish-mint.png"
+       },
+       "blank-plate": {
+         "id": "blank-plate",
+         "name": "淨空石板",
+-        "sprite": ""
++        "sprite": "sprites/items/blank-plate.png"
+       },
+       "fresh-start-mochi": {
+         "id": "fresh-start-mochi",
+         "name": "淨空糬",
+-        "sprite": ""
++        "sprite": "sprites/items/fresh-start-mochi.png"
+       },
+       "deep-sea-tooth": {
+         "id": "deep-sea-tooth",
+@@ -53953,7 +53965,7 @@
+       "pewter-crunchies": {
+         "id": "pewter-crunchies",
+         "name": "深灰米果",
+-        "sprite": ""
++        "sprite": "sprites/items/pewter-crunchies.png"
+       },
+       "shoal-salt": {
+         "id": "shoal-salt",
+@@ -53968,7 +53980,7 @@
+       "mint-tablecloth": {
+         "id": "mint-tablecloth",
+         "name": "淺綠桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/mint-tablecloth.png"
+       },
+       "mint-chairs": {
+         "id": "mint-chairs",
+@@ -53983,7 +53995,7 @@
+       "clear-amulet": {
+         "id": "clear-amulet",
+         "name": "清淨墜飾",
+-        "sprite": ""
++        "sprite": "sprites/items/clear-amulet.png"
+       },
+       "oval-stone": {
+         "id": "oval-stone",
+@@ -53998,27 +54010,27 @@
+       "surskit-syrup": {
+         "id": "surskit-syrup",
+         "name": "溜溜糖球的蜜",
+-        "sprite": ""
++        "sprite": "sprites/items/surskit-syrup.png"
+       },
+       "calm-mint": {
+         "id": "calm-mint",
+         "name": "溫和薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/calm-mint.png"
+       },
+       "gentle-mint": {
+         "id": "gentle-mint",
+         "name": "溫順薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/gentle-mint.png"
+       },
+       "gulpin-mucus": {
+         "id": "gulpin-mucus",
+         "name": "溶食獸的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/gulpin-mucus.png"
+       },
+       "shroodle-ink": {
+         "id": "shroodle-ink",
+         "name": "滋汁鼴的墨汁",
+-        "sprite": ""
++        "sprite": "sprites/items/shroodle-ink.png"
+       },
+       "scraggy-sweat": {
+         "id": "scraggy-sweat",
+@@ -54048,7 +54060,7 @@
+       "hamburger": {
+         "id": "hamburger",
+         "name": "漢堡排",
+-        "sprite": ""
++        "sprite": "sprites/items/hamburger.png"
+       },
+       "wave-incense": {
+         "id": "wave-incense",
+@@ -54093,7 +54105,7 @@
+       "fire-tera-shard": {
+         "id": "fire-tera-shard",
+         "name": "火太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/fire-tera-shard.png"
+       },
+       "volcano-balm": {
+         "id": "volcano-balm",
+@@ -54108,12 +54120,12 @@
+       "hearthflame-mask": {
+         "id": "hearthflame-mask",
+         "name": "火灶面具",
+-        "sprite": ""
++        "sprite": "sprites/items/hearthflame-mask.png"
+       },
+       "pyroarite": {
+         "id": "pyroarite",
+         "name": "火炎獅進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/pyroarite.png"
+       },
+       "burn-drive": {
+         "id": "burn-drive",
+@@ -54128,7 +54140,7 @@
+       "fire-pattern-cup": {
+         "id": "fire-pattern-cup",
+         "name": "火焰水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/fire-pattern-cup.png"
+       },
+       "fire-memory": {
+         "id": "fire-memory",
+@@ -54143,7 +54155,7 @@
+       "moltres-candy": {
+         "id": "moltres-candy",
+         "name": "火焰鳥的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/moltres-candy.png"
+       },
+       "moltres-treat": {
+         "id": "moltres-treat",
+@@ -54158,7 +54170,7 @@
+       "ham": {
+         "id": "ham",
+         "name": "火腿片",
+-        "sprite": ""
++        "sprite": "sprites/items/ham.png"
+       },
+       "firium-z--held": {
+         "id": "firium-z--held",
+@@ -54183,22 +54195,22 @@
+       "emboarite": {
+         "id": "emboarite",
+         "name": "炎武王進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/emboarite.png"
+       },
+       "charcadet-soot": {
+         "id": "charcadet-soot",
+         "name": "炭小侍的煤灰",
+-        "sprite": ""
++        "sprite": "sprites/items/charcadet-soot.png"
+       },
+       "fried-food": {
+         "id": "fried-food",
+         "name": "炸物拼盤",
+-        "sprite": ""
++        "sprite": "sprites/items/fried-food.png"
+       },
+       "fried-fillet": {
+         "id": "fried-fillet",
+         "name": "炸魚片",
+-        "sprite": ""
++        "sprite": "sprites/items/fried-fillet.png"
+       },
+       "garchompite": {
+         "id": "garchompite",
+@@ -54208,7 +54220,7 @@
+       "garchompite-z": {
+         "id": "garchompite-z",
+         "name": "烈咬陸鯊進化石Ｚ",
+-        "sprite": ""
++        "sprite": "sprites/items/garchompite-z.png"
+       },
+       "rayquaza-treat": {
+         "id": "rayquaza-treat",
+@@ -54218,27 +54230,27 @@
+       "spearow-candy": {
+         "id": "spearow-candy",
+         "name": "烈雀的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/spearow-candy.png"
+       },
+       "wooper-slime": {
+         "id": "wooper-slime",
+         "name": "烏波的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/wooper-slime.png"
+       },
+       "malamarite": {
+         "id": "malamarite",
+         "name": "烏賊王進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/malamarite.png"
+       },
+       "potato-tortilla": {
+         "id": "potato-tortilla",
+         "name": "烘蛋",
+-        "sprite": ""
++        "sprite": "sprites/items/potato-tortilla.png"
+       },
+       "shellos-mucus": {
+         "id": "shellos-mucus",
+         "name": "無殼海兔的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/shellos-mucus.png"
+       },
+       "tyrogue-sweat": {
+         "id": "tyrogue-sweat",
+@@ -54263,12 +54275,12 @@
+       "bacon": {
+         "id": "bacon",
+         "name": "煎培根",
+-        "sprite": ""
++        "sprite": "sprites/items/bacon.png"
+       },
+       "chorizo": {
+         "id": "chorizo",
+         "name": "煎辣香腸",
+-        "sprite": ""
++        "sprite": "sprites/items/chorizo.png"
+       },
+       "smoke-bomb": {
+         "id": "smoke-bomb",
+@@ -54283,17 +54295,17 @@
+       "party-sparkler-pick": {
+         "id": "party-sparkler-pick",
+         "name": "煙火祝慶三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/party-sparkler-pick.png"
+       },
+       "smoke-poke-tail": {
+         "id": "smoke-poke-tail",
+         "name": "煙燻尾巴",
+-        "sprite": ""
++        "sprite": "sprites/items/smoke-poke-tail.png"
+       },
+       "smoked-fillet": {
+         "id": "smoked-fillet",
+         "name": "煙燻魚片",
+-        "sprite": ""
++        "sprite": "sprites/items/smoked-fillet.png"
+       },
+       "sootfoot-root": {
+         "id": "sootfoot-root",
+@@ -54308,12 +54320,12 @@
+       "torkoal-coal": {
+         "id": "torkoal-coal",
+         "name": "煤炭龜的煤炭",
+-        "sprite": ""
++        "sprite": "sprites/items/torkoal-coal.png"
+       },
+       "teddiursa-claw": {
+         "id": "teddiursa-claw",
+         "name": "熊寶寶的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/teddiursa-claw.png"
+       },
+       "kubfu-treat": {
+         "id": "kubfu-treat",
+@@ -54328,7 +54340,7 @@
+       "slugma-lava": {
+         "id": "slugma-lava",
+         "name": "熔岩蟲的熔岩",
+-        "sprite": ""
++        "sprite": "sprites/items/slugma-lava.png"
+       },
+       "magma-suit": {
+         "id": "magma-suit",
+@@ -54338,12 +54350,12 @@
+       "tropius-leaf": {
+         "id": "tropius-leaf",
+         "name": "熱帶龍的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/tropius-leaf.png"
+       },
+       "capsakid-seed": {
+         "id": "capsakid-seed",
+         "name": "熱辣娃的種子",
+-        "sprite": ""
++        "sprite": "sprites/items/capsakid-seed.png"
+       },
+       "incinium-z--held": {
+         "id": "incinium-z--held",
+@@ -54363,7 +54375,7 @@
+       "larvesta-fuzz": {
+         "id": "larvesta-fuzz",
+         "name": "燃燒蟲的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/larvesta-fuzz.png"
+       },
+       "chilan-berry": {
+         "id": "chilan-berry",
+@@ -54378,7 +54390,7 @@
+       "litwick-soot": {
+         "id": "litwick-soot",
+         "name": "燭光靈的煤灰",
+-        "sprite": ""
++        "sprite": "sprites/items/litwick-soot.png"
+       },
+       "wacan-berry": {
+         "id": "wacan-berry",
+@@ -54393,17 +54405,17 @@
+       "throat-spray": {
+         "id": "throat-spray",
+         "name": "爽喉噴霧",
+-        "sprite": ""
++        "sprite": "sprites/items/throat-spray.png"
+       },
+       "jolly-mint": {
+         "id": "jolly-mint",
+         "name": "爽朗薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/jolly-mint.png"
+       },
+       "axew-scales": {
+         "id": "axew-scales",
+         "name": "牙牙的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/axew-scales.png"
+       },
+       "prop-case": {
+         "id": "prop-case",
+@@ -54413,7 +54425,7 @@
+       "ability-patch": {
+         "id": "ability-patch",
+         "name": "特性膏藥",
+-        "sprite": ""
++        "sprite": "sprites/items/ability-patch.png"
+       },
+       "ability-capsule": {
+         "id": "ability-capsule",
+@@ -54423,7 +54435,7 @@
+       "ability-shield": {
+         "id": "ability-shield",
+         "name": "特性護具",
+-        "sprite": ""
++        "sprite": "sprites/items/ability-shield.png"
+       },
+       "calcium": {
+         "id": "calcium",
+@@ -54453,7 +54465,7 @@
+       "fancy-apple": {
+         "id": "fancy-apple",
+         "name": "特選蘋果",
+-        "sprite": ""
++        "sprite": "sprites/items/fancy-apple.png"
+       },
+       "zinc": {
+         "id": "zinc",
+@@ -54498,12 +54510,12 @@
+       "sneasel-claw": {
+         "id": "sneasel-claw",
+         "name": "狃拉的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/sneasel-claw.png"
+       },
+       "fidough-fur": {
+         "id": "fidough-fur",
+         "name": "狗仔包的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/fidough-fur.png"
+       },
+       "decidium-z--held": {
+         "id": "decidium-z--held",
+@@ -54518,7 +54530,7 @@
+       "scovillainite": {
+         "id": "scovillainite",
+         "name": "狠辣椒進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/scovillainite.png"
+       },
+       "safari-ball": {
+         "id": "safari-ball",
+@@ -54528,12 +54540,12 @@
+       "mankey-fur": {
+         "id": "mankey-fur",
+         "name": "猴怪的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/mankey-fur.png"
+       },
+       "mankey-candy": {
+         "id": "mankey-candy",
+         "name": "猴怪的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/mankey-candy.png"
+       },
+       "medal-box": {
+         "id": "medal-box",
+@@ -54548,12 +54560,12 @@
+       "rhyhorn-candy": {
+         "id": "rhyhorn-candy",
+         "name": "獨角犀牛的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/rhyhorn-candy.png"
+       },
+       "weedle-candy": {
+         "id": "weedle-candy",
+         "name": "獨角蟲的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/weedle-candy.png"
+       },
+       "tumblestone": {
+         "id": "tumblestone",
+@@ -54573,7 +54585,7 @@
+       "crown-pass": {
+         "id": "crown-pass",
+         "name": "王冠車票",
+-        "sprite": ""
++        "sprite": "sprites/items/crown-pass.png"
+       },
+       "kings-rock": {
+         "id": "kings-rock",
+@@ -54618,12 +54630,12 @@
+       "exercise-ball": {
+         "id": "exercise-ball",
+         "name": "瑜伽球",
+-        "sprite": ""
++        "sprite": "sprites/items/exercise-ball.png"
+       },
+       "marill-ball": {
+         "id": "marill-ball",
+         "name": "瑪力露球",
+-        "sprite": ""
++        "sprite": "sprites/items/marill-ball.png"
+       },
+       "marshadium-z--held": {
+         "id": "marshadium-z--held",
+@@ -54638,17 +54650,17 @@
+       "magearnite": {
+         "id": "magearnite",
+         "name": "瑪機雅娜進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/magearnite.png"
+       },
+       "meditite-sweat": {
+         "id": "meditite-sweat",
+         "name": "瑪沙那的汗",
+-        "sprite": ""
++        "sprite": "sprites/items/meditite-sweat.png"
+       },
+       "tentacool-candy": {
+         "id": "tentacool-candy",
+         "name": "瑪瑙水母的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/tentacool-candy.png"
+       },
+       "tentacool-stinger": {
+         "id": "tentacool-stinger",
+@@ -54663,12 +54675,12 @@
+       "koffing-gas": {
+         "id": "koffing-gas",
+         "name": "瓦斯彈的氣體",
+-        "sprite": ""
++        "sprite": "sprites/items/koffing-gas.png"
+       },
+       "koffing-candy": {
+         "id": "koffing-candy",
+         "name": "瓦斯彈的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/koffing-candy.png"
+       },
+       "candy-truffle": {
+         "id": "candy-truffle",
+@@ -54678,7 +54690,7 @@
+       "sweet-apple": {
+         "id": "sweet-apple",
+         "name": "甜甜蘋果",
+-        "sprite": ""
++        "sprite": "sprites/items/sweet-apple.png"
+       },
+       "honey": {
+         "id": "honey",
+@@ -54688,12 +54700,12 @@
+       "illumise-fluid": {
+         "id": "illumise-fluid",
+         "name": "甜甜螢的汁液",
+-        "sprite": ""
++        "sprite": "sprites/items/illumise-fluid.png"
+       },
+       "bounsweet-sweat": {
+         "id": "bounsweet-sweat",
+         "name": "甜竹竹的汗",
+-        "sprite": ""
++        "sprite": "sprites/items/bounsweet-sweat.png"
+       },
+       "love-ball": {
+         "id": "love-ball",
+@@ -54708,12 +54720,12 @@
+       "prosciutto": {
+         "id": "prosciutto",
+         "name": "生火腿",
+-        "sprite": ""
++        "sprite": "sprites/items/prosciutto.png"
+       },
+       "lettuce": {
+         "id": "lettuce",
+         "name": "生菜",
+-        "sprite": ""
++        "sprite": "sprites/items/lettuce.png"
+       },
+       "uxies-claw": {
+         "id": "uxies-claw",
+@@ -54728,7 +54740,7 @@
+       "greninjite": {
+         "id": "greninjite",
+         "name": "甲賀忍蛙進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/greninjite.png"
+       },
+       "left-poke-ball": {
+         "id": "left-poke-ball",
+@@ -54743,12 +54755,12 @@
+       "tomato": {
+         "id": "tomato",
+         "name": "番茄片",
+-        "sprite": ""
++        "sprite": "sprites/items/tomato.png"
+       },
+       "ketchup": {
+         "id": "ketchup",
+         "name": "番茄醬",
+-        "sprite": ""
++        "sprite": "sprites/items/ketchup.png"
+       },
+       "yache-berry": {
+         "id": "yache-berry",
+@@ -54963,7 +54975,7 @@
+       "white-dish": {
+         "id": "white-dish",
+         "name": "白色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/white-dish.png"
+       },
+       "white-herb": {
+         "id": "white-herb",
+@@ -54973,7 +54985,7 @@
+       "white-mane-hair": {
+         "id": "white-mane-hair",
+         "name": "白色鬃毛",
+-        "sprite": ""
++        "sprite": "sprites/items/white-mane-hair.png"
+       },
+       "griseous-orb": {
+         "id": "griseous-orb",
+@@ -54988,22 +55000,22 @@
+       "super-lure": {
+         "id": "super-lure",
+         "name": "白銀香水",
+-        "sprite": ""
++        "sprite": "sprites/items/super-lure.png"
+       },
+       "petilil-leaf": {
+         "id": "petilil-leaf",
+         "name": "百合根娃娃的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/petilil-leaf.png"
+       },
+       "ditto-candy": {
+         "id": "ditto-candy",
+         "name": "百變怪的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/ditto-candy.png"
+       },
+       "ditto-goo": {
+         "id": "ditto-goo",
+         "name": "百變怪的黏糊",
+-        "sprite": ""
++        "sprite": "sprites/items/ditto-goo.png"
+       },
+       "kings-leaf": {
+         "id": "kings-leaf",
+@@ -55013,22 +55025,22 @@
+       "pichu-fur": {
+         "id": "pichu-fur",
+         "name": "皮丘的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/pichu-fur.png"
+       },
+       "pika-pika-pick": {
+         "id": "pika-pika-pick",
+         "name": "皮卡丘三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/pika-pika-pick.png"
+       },
+       "pikachu-cup": {
+         "id": "pikachu-cup",
+         "name": "皮卡丘水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/pikachu-cup.png"
+       },
+       "pikachu-candy": {
+         "id": "pikachu-candy",
+         "name": "皮卡丘的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/pikachu-candy.png"
+       },
+       "pikanium-z--held": {
+         "id": "pikanium-z--held",
+@@ -55043,12 +55055,12 @@
+       "clefablite": {
+         "id": "clefablite",
+         "name": "皮可西進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/clefablite.png"
+       },
+       "cleffa-fur": {
+         "id": "cleffa-fur",
+         "name": "皮寶寶的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/cleffa-fur.png"
+       },
+       "poke-doll": {
+         "id": "poke-doll",
+@@ -55058,12 +55070,12 @@
+       "clefairy-candy": {
+         "id": "clefairy-candy",
+         "name": "皮皮的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/clefairy-candy.png"
+       },
+       "bonsly-tears": {
+         "id": "bonsly-tears",
+         "name": "盆才怪的眼淚",
+-        "sprite": ""
++        "sprite": "sprites/items/bonsly-tears.png"
+       },
+       "skarmory-wing": {
+         "id": "skarmory-wing",
+@@ -55073,12 +55085,12 @@
+       "skarmorite": {
+         "id": "skarmorite",
+         "name": "盔甲鳥進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/skarmorite.png"
+       },
+       "striped-cup": {
+         "id": "striped-cup",
+         "name": "直條紋水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/striped-cup.png"
+       },
+       "photo-album": {
+         "id": "photo-album",
+@@ -55103,7 +55115,7 @@
+       "winking-pika-pick": {
+         "id": "winking-pika-pick",
+         "name": "眨眼皮卡丘三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/winking-pika-pick.png"
+       },
+       "swift-wing": {
+         "id": "swift-wing",
+@@ -55113,22 +55125,22 @@
+       "swift-mochi": {
+         "id": "swift-mochi",
+         "name": "瞬發糬",
+-        "sprite": ""
++        "sprite": "sprites/items/swift-mochi.png"
+       },
+       "smart-candy": {
+         "id": "smart-candy",
+         "name": "知識糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy.png"
+       },
+       "smart-candy-l": {
+         "id": "smart-candy-l",
+         "name": "知識糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy-l.png"
+       },
+       "smart-candy-xl": {
+         "id": "smart-candy-xl",
+         "name": "知識糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/smart-candy-xl.png"
+       },
+       "wall-fragment": {
+         "id": "wall-fragment",
+@@ -55163,7 +55175,7 @@
+       "cracked-pot": {
+         "id": "cracked-pot",
+         "name": "破裂的茶壺",
+-        "sprite": ""
++        "sprite": "sprites/items/cracked-pot.png"
+       },
+       "hard-stone": {
+         "id": "hard-stone",
+@@ -55178,7 +55190,7 @@
+       "teal-style-card": {
+         "id": "teal-style-card",
+         "name": "碧之時尚名人卡",
+-        "sprite": ""
++        "sprite": "sprites/items/teal-style-card.png"
+       },
+       "meadow-plate": {
+         "id": "meadow-plate",
+@@ -55188,7 +55200,7 @@
+       "teal-mask": {
+         "id": "teal-mask",
+         "name": "碧草面具",
+-        "sprite": ""
++        "sprite": "sprites/items/teal-mask.png"
+       },
+       "rich-mulch": {
+         "id": "rich-mulch",
+@@ -55208,12 +55220,12 @@
+       "bruxish-tooth": {
+         "id": "bruxish-tooth",
+         "name": "磨牙彩皮魚的牙齒",
+-        "sprite": ""
++        "sprite": "sprites/items/bruxish-tooth.png"
+       },
+       "cornerstone-mask": {
+         "id": "cornerstone-mask",
+         "name": "礎石面具",
+-        "sprite": ""
++        "sprite": "sprites/items/cornerstone-mask.png"
+       },
+       "salt-cake": {
+         "id": "salt-cake",
+@@ -55333,27 +55345,27 @@
+       "sweet-herba-mystica": {
+         "id": "sweet-herba-mystica",
+         "name": "秘傳：甜味料",
+-        "sprite": ""
++        "sprite": "sprites/items/sweet-herba-mystica.png"
+       },
+       "bitter-herba-mystica": {
+         "id": "bitter-herba-mystica",
+         "name": "秘傳：苦味料",
+-        "sprite": ""
++        "sprite": "sprites/items/bitter-herba-mystica.png"
+       },
+       "spicy-herba-mystica": {
+         "id": "spicy-herba-mystica",
+         "name": "秘傳：辣味料",
+-        "sprite": ""
++        "sprite": "sprites/items/spicy-herba-mystica.png"
+       },
+       "sour-herba-mystica": {
+         "id": "sour-herba-mystica",
+         "name": "秘傳：酸味料",
+-        "sprite": ""
++        "sprite": "sprites/items/sour-herba-mystica.png"
+       },
+       "salty-herba-mystica": {
+         "id": "salty-herba-mystica",
+         "name": "秘傳：鹹味料",
+-        "sprite": ""
++        "sprite": "sprites/items/salty-herba-mystica.png"
+       },
+       "old-amber": {
+         "id": "old-amber",
+@@ -55418,12 +55430,12 @@
+       "sandshrew-claw": {
+         "id": "sandshrew-claw",
+         "name": "穿山鼠的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/sandshrew-claw.png"
+       },
+       "sandshrew-candy": {
+         "id": "sandshrew-candy",
+         "name": "穿山鼠的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/sandshrew-candy.png"
+       },
+       "assault-vest": {
+         "id": "assault-vest",
+@@ -55438,7 +55450,7 @@
+       "smiling-vee-pick": {
+         "id": "smiling-vee-pick",
+         "name": "笑臉伊布三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/smiling-vee-pick.png"
+       },
+       "level-ball": {
+         "id": "level-ball",
+@@ -55468,17 +55480,17 @@
+       "tatsugiri-scales": {
+         "id": "tatsugiri-scales",
+         "name": "米立龍的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/tatsugiri-scales.png"
+       },
+       "tatsugirinite": {
+         "id": "tatsugirinite",
+         "name": "米立龍進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/tatsugirinite.png"
+       },
+       "peach-tablecloth": {
+         "id": "peach-tablecloth",
+         "name": "米色桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/peach-tablecloth.png"
+       },
+       "peach-chairs": {
+         "id": "peach-chairs",
+@@ -55488,7 +55500,7 @@
+       "rice": {
+         "id": "rice",
+         "name": "米飯",
+-        "sprite": ""
++        "sprite": "sprites/items/rice.png"
+       },
+       "pink-apricorn": {
+         "id": "pink-apricorn",
+@@ -55498,12 +55510,12 @@
+       "chalky-stone": {
+         "id": "chalky-stone",
+         "name": "粉筆石",
+-        "sprite": ""
++        "sprite": "sprites/items/chalky-stone.png"
+       },
+       "pink-tablecloth": {
+         "id": "pink-tablecloth",
+         "name": "粉紅桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-tablecloth.png"
+       },
+       "pink-chairs": {
+         "id": "pink-chairs",
+@@ -55513,12 +55525,12 @@
+       "pink-bottle": {
+         "id": "pink-bottle",
+         "name": "粉紅水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-bottle.png"
+       },
+       "pink-cup": {
+         "id": "pink-cup",
+         "name": "粉紅水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/pink-cup.png"
+       },
+       "pink-canari-plush-(1)": {
+         "id": "pink-canari-plush-(1)",
+@@ -55548,17 +55560,17 @@
+       "scatterbug-powder": {
+         "id": "scatterbug-powder",
+         "name": "粉蝶蟲的粉",
+-        "sprite": ""
++        "sprite": "sprites/items/scatterbug-powder.png"
+       },
+       "large-leek": {
+         "id": "large-leek",
+         "name": "粗枝大蔥",
+-        "sprite": ""
++        "sprite": "sprites/items/large-leek.png"
+       },
+       "sausages": {
+         "id": "sausages",
+         "name": "粗絞肉香腸",
+-        "sprite": ""
++        "sprite": "sprites/items/sausages.png"
+       },
+       "thick-club": {
+         "id": "thick-club",
+@@ -55578,7 +55590,7 @@
+       "clever-mochi": {
+         "id": "clever-mochi",
+         "name": "精神糬",
+-        "sprite": ""
++        "sprite": "sprites/items/clever-mochi.png"
+       },
+       "psychic-memory": {
+         "id": "psychic-memory",
+@@ -55618,7 +55630,7 @@
+       "candy-jar": {
+         "id": "candy-jar",
+         "name": "糖果罐",
+-        "sprite": ""
++        "sprite": "sprites/items/candy-jar.png"
+       },
+       "springy-mushroom": {
+         "id": "springy-mushroom",
+@@ -55643,17 +55655,17 @@
+       "red-flag-pick": {
+         "id": "red-flag-pick",
+         "name": "紅旗子三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/red-flag-pick.png"
+       },
+       "red-bell-pepper": {
+         "id": "red-bell-pepper",
+         "name": "紅椒片",
+-        "sprite": ""
++        "sprite": "sprites/items/red-bell-pepper.png"
+       },
+       "red-onion": {
+         "id": "red-onion",
+         "name": "紅洋蔥",
+-        "sprite": ""
++        "sprite": "sprites/items/red-onion.png"
+       },
+       "red-card": {
+         "id": "red-card",
+@@ -55663,7 +55675,7 @@
+       "red-poke-ball-pick": {
+         "id": "red-poke-ball-pick",
+         "name": "紅珠珠三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/red-poke-ball-pick.png"
+       },
+       "red-apricorn": {
+         "id": "red-apricorn",
+@@ -55713,7 +55725,7 @@
+       "red-dish": {
+         "id": "red-dish",
+         "name": "紅色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/red-dish.png"
+       },
+       "red-shard": {
+         "id": "red-shard",
+@@ -55743,12 +55755,12 @@
+       "bramblin-twig": {
+         "id": "bramblin-twig",
+         "name": "納噬草的枝條",
+-        "sprite": ""
++        "sprite": "sprites/items/bramblin-twig.png"
+       },
+       "sonias-book": {
+         "id": "sonias-book",
+         "name": "索妮亞的書",
+-        "sprite": ""
++        "sprite": "sprites/items/sonias-book.png"
+       },
+       "solgaleo-treat": {
+         "id": "solgaleo-treat",
+@@ -55768,12 +55780,12 @@
+       "zorua-fur": {
+         "id": "zorua-fur",
+         "name": "索羅亞的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/zorua-fur.png"
+       },
+       "gimmighoul-coin": {
+         "id": "gimmighoul-coin",
+         "name": "索財靈的硬幣",
+-        "sprite": ""
++        "sprite": "sprites/items/gimmighoul-coin.png"
+       },
+       "violet-book-(1)": {
+         "id": "violet-book-(1)",
+@@ -55788,7 +55800,7 @@
+       "lilac-tablecloth": {
+         "id": "lilac-tablecloth",
+         "name": "紫色桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/lilac-tablecloth.png"
+       },
+       "lilac-chairs": {
+         "id": "lilac-chairs",
+@@ -55803,12 +55815,12 @@
+       "brittle-bones": {
+         "id": "brittle-bones",
+         "name": "細骨",
+-        "sprite": ""
++        "sprite": "sprites/items/brittle-bones.png"
+       },
+       "crystal-cluster": {
+         "id": "crystal-cluster",
+         "name": "結晶碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/crystal-cluster.png"
+       },
+       "letter": {
+         "id": "letter",
+@@ -55828,42 +55840,42 @@
+       "exp-candy-l": {
+         "id": "exp-candy-l",
+         "name": "經驗糖果Ｌ",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-l.png"
+       },
+       "exp-candy-m": {
+         "id": "exp-candy-m",
+         "name": "經驗糖果Ｍ",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-m.png"
+       },
+       "exp-candy-s": {
+         "id": "exp-candy-s",
+         "name": "經驗糖果Ｓ",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-s.png"
+       },
+       "exp-candy-xl": {
+         "id": "exp-candy-xl",
+         "name": "經驗糖果ＸＬ",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-xl.png"
+       },
+       "exp-candy-xs": {
+         "id": "exp-candy-xs",
+         "name": "經驗糖果ＸＳ",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-candy-xs.png"
+       },
+       "exp-charm": {
+         "id": "exp-charm",
+         "name": "經驗護符",
+-        "sprite": ""
++        "sprite": "sprites/items/exp-charm.png"
+       },
+       "caterpie-candy": {
+         "id": "caterpie-candy",
+         "name": "綠毛蟲的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/caterpie-candy.png"
+       },
+       "green-poke-ball-pick": {
+         "id": "green-poke-ball-pick",
+         "name": "綠珠珠三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/green-poke-ball-pick.png"
+       },
+       "green-apricorn": {
+         "id": "green-apricorn",
+@@ -55888,7 +55900,7 @@
+       "green-dish": {
+         "id": "green-dish",
+         "name": "綠色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/green-dish.png"
+       },
+       "green-shard": {
+         "id": "green-shard",
+@@ -55918,17 +55930,17 @@
+       "flamigo-down": {
+         "id": "flamigo-down",
+         "name": "纏紅鶴的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/flamigo-down.png"
+       },
+       "chipped-pot": {
+         "id": "chipped-pot",
+         "name": "缺損的茶壺",
+-        "sprite": ""
++        "sprite": "sprites/items/chipped-pot.png"
+       },
+       "basil": {
+         "id": "basil",
+         "name": "羅勒",
+-        "sprite": ""
++        "sprite": "sprites/items/basil.png"
+       },
+       "rindo-berry": {
+         "id": "rindo-berry",
+@@ -55938,7 +55950,7 @@
+       "mayonnaise": {
+         "id": "mayonnaise",
+         "name": "美乃滋",
+-        "sprite": ""
++        "sprite": "sprites/items/mayonnaise.png"
+       },
+       "fresh-water": {
+         "id": "fresh-water",
+@@ -55958,7 +55970,7 @@
+       "meltan-candy": {
+         "id": "meltan-candy",
+         "name": "美錄坦的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/meltan-candy.png"
+       },
+       "pretty-wing": {
+         "id": "pretty-wing",
+@@ -55983,12 +55995,12 @@
+       "loaded-dice": {
+         "id": "loaded-dice",
+         "name": "老千骰子",
+-        "sprite": ""
++        "sprite": "sprites/items/loaded-dice.png"
+       },
+       "drampanite": {
+         "id": "drampanite",
+         "name": "老翁龍進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/drampanite.png"
+       },
+       "gengarite": {
+         "id": "gengarite",
+@@ -56003,7 +56015,7 @@
+       "linking-cord": {
+         "id": "linking-cord",
+         "name": "聯繫繩",
+-        "sprite": ""
++        "sprite": "sprites/items/linking-cord.png"
+       },
+       "scatter-bang": {
+         "id": "scatter-bang",
+@@ -56023,17 +56035,17 @@
+       "muscle-mochi": {
+         "id": "muscle-mochi",
+         "name": "肌力糬",
+-        "sprite": ""
++        "sprite": "sprites/items/muscle-mochi.png"
+       },
+       "tauros-hair": {
+         "id": "tauros-hair",
+         "name": "肯泰羅的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/tauros-hair.png"
+       },
+       "tauros-candy": {
+         "id": "tauros-candy",
+         "name": "肯泰羅的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/tauros-candy.png"
+       },
+       "cover-fossil": {
+         "id": "cover-fossil",
+@@ -56043,7 +56055,7 @@
+       "jigglypuff-candy": {
+         "id": "jigglypuff-candy",
+         "name": "胖丁的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/jigglypuff-candy.png"
+       },
+       "alakazite": {
+         "id": "alakazite",
+@@ -56053,7 +56065,7 @@
+       "pepper": {
+         "id": "pepper",
+         "name": "胡椒",
+-        "sprite": ""
++        "sprite": "sprites/items/pepper.png"
+       },
+       "guard-spec": {
+         "id": "guard-spec",
+@@ -56063,17 +56075,17 @@
+       "rusted-sword": {
+         "id": "rusted-sword",
+         "name": "腐朽的劍",
+-        "sprite": ""
++        "sprite": "sprites/items/rusted-sword.png"
+       },
+       "rusted-shield": {
+         "id": "rusted-shield",
+         "name": "腐朽的盾",
+-        "sprite": ""
++        "sprite": "sprites/items/rusted-shield.png"
+       },
+       "machop-candy": {
+         "id": "machop-candy",
+         "name": "腕力的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/machop-candy.png"
+       },
+       "shuca-berry": {
+         "id": "shuca-berry",
+@@ -56083,7 +56095,7 @@
+       "timid-mint": {
+         "id": "timid-mint",
+         "name": "膽小薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/timid-mint.png"
+       },
+       "adrenaline-orb": {
+         "id": "adrenaline-orb",
+@@ -56093,7 +56105,7 @@
+       "sassy-mint": {
+         "id": "sassy-mint",
+         "name": "自大薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/sassy-mint.png"
+       },
+       "liberty-pass": {
+         "id": "liberty-pass",
+@@ -56113,17 +56125,17 @@
+       "grimer-toxin": {
+         "id": "grimer-toxin",
+         "name": "臭泥的毒素",
+-        "sprite": ""
++        "sprite": "sprites/items/grimer-toxin.png"
+       },
+       "grimer-candy": {
+         "id": "grimer-candy",
+         "name": "臭泥的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/grimer-candy.png"
+       },
+       "stunky-fur": {
+         "id": "stunky-fur",
+         "name": "臭鼬噗的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/stunky-fur.png"
+       },
+       "ss-ticket-(gp/ge)": {
+         "id": "ss-ticket-(gp/ge)",
+@@ -56158,7 +56170,7 @@
+       "wasabi": {
+         "id": "wasabi",
+         "name": "芥末醬",
+-        "sprite": ""
++        "sprite": "sprites/items/wasabi.png"
+       },
+       "iapapa-berry": {
+         "id": "iapapa-berry",
+@@ -56168,22 +56180,22 @@
+       "hopo-berry": {
+         "id": "hopo-berry",
+         "name": "花啤果",
+-        "sprite": ""
++        "sprite": "sprites/items/hopo-berry.png"
+       },
+       "spiritomb-fragment": {
+         "id": "spiritomb-fragment",
+         "name": "花岩怪的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/spiritomb-fragment.png"
+       },
+       "flower-pattern-cup": {
+         "id": "flower-pattern-cup",
+         "name": "花朵水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/flower-pattern-cup.png"
+       },
+       "flower-sweet": {
+         "id": "flower-sweet",
+         "name": "花朵糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/flower-sweet.png"
+       },
+       "rose-incense": {
+         "id": "rose-incense",
+@@ -56193,7 +56205,7 @@
+       "peanut-butter": {
+         "id": "peanut-butter",
+         "name": "花生醬",
+-        "sprite": ""
++        "sprite": "sprites/items/peanut-butter.png"
+       },
+       "comfey-flower": {
+         "id": "comfey-flower",
+@@ -56208,12 +56220,12 @@
+       "floettite": {
+         "id": "floettite",
+         "name": "花葉蒂進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/floettite.png"
+       },
+       "flabebe-pollen": {
+         "id": "flabebe-pollen",
+         "name": "花蓓蓓的花粉",
+-        "sprite": ""
++        "sprite": "sprites/items/flabebe-pollen.png"
+       },
+       "balm-mushroom": {
+         "id": "balm-mushroom",
+@@ -56248,7 +56260,7 @@
+       "grass-tera-shard": {
+         "id": "grass-tera-shard",
+         "name": "草太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/grass-tera-shard.png"
+       },
+       "jade-orb": {
+         "id": "jade-orb",
+@@ -56258,12 +56270,12 @@
+       "strawberry": {
+         "id": "strawberry",
+         "name": "草莓片",
+-        "sprite": ""
++        "sprite": "sprites/items/strawberry.png"
+       },
+       "strawberry-sweet": {
+         "id": "strawberry-sweet",
+         "name": "草莓糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/strawberry-sweet.png"
+       },
+       "charti-berry": {
+         "id": "charti-berry",
+@@ -56283,7 +56295,7 @@
+       "jam": {
+         "id": "jam",
+         "name": "莓果醬",
+-        "sprite": ""
++        "sprite": "sprites/items/jam.png"
+       },
+       "haban-berry": {
+         "id": "haban-berry",
+@@ -56298,7 +56310,7 @@
+       "morpeko-snack": {
+         "id": "morpeko-snack",
+         "name": "莫魯貝可的種子",
+-        "sprite": ""
++        "sprite": "sprites/items/morpeko-snack.png"
+       },
+       "mushroom-cake": {
+         "id": "mushroom-cake",
+@@ -56313,7 +56325,7 @@
+       "omanyte-candy": {
+         "id": "omanyte-candy",
+         "name": "菊石獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/omanyte-candy.png"
+       },
+       "contest-pass": {
+         "id": "contest-pass",
+@@ -56323,7 +56335,7 @@
+       "diamond-tablecloth": {
+         "id": "diamond-tablecloth",
+         "name": "菱紋桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-tablecloth.png"
+       },
+       "diamond-chairs": {
+         "id": "diamond-chairs",
+@@ -56333,12 +56345,12 @@
+       "diamond-bottle": {
+         "id": "diamond-bottle",
+         "name": "菱紋水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-bottle.png"
+       },
+       "diamond-pattern-cup": {
+         "id": "diamond-pattern-cup",
+         "name": "菱紋水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/diamond-pattern-cup.png"
+       },
+       "grepa-berry": {
+         "id": "grepa-berry",
+@@ -56353,12 +56365,12 @@
+       "cutiefly-powder": {
+         "id": "cutiefly-powder",
+         "name": "萌虻的粉",
+-        "sprite": ""
++        "sprite": "sprites/items/cutiefly-powder.png"
+       },
+       "utility-umbrella": {
+         "id": "utility-umbrella",
+         "name": "萬能傘",
+-        "sprite": ""
++        "sprite": "sprites/items/utility-umbrella.png"
+       },
+       "heal-powder": {
+         "id": "heal-powder",
+@@ -56403,7 +56415,7 @@
+       "lotad-leaf": {
+         "id": "lotad-leaf",
+         "name": "蓮葉童子的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/lotad-leaf.png"
+       },
+       "chople-berry": {
+         "id": "chople-berry",
+@@ -56418,7 +56430,7 @@
+       "tangela-candy": {
+         "id": "tangela-candy",
+         "name": "蔓藤怪的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/tangela-candy.png"
+       },
+       "nanab-berry": {
+         "id": "nanab-berry",
+@@ -56453,12 +56465,12 @@
+       "blue-flag-pick": {
+         "id": "blue-flag-pick",
+         "name": "藍旗子三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-flag-pick.png"
+       },
+       "blue-poke-ball-pick": {
+         "id": "blue-poke-ball-pick",
+         "name": "藍珠珠三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-poke-ball-pick.png"
+       },
+       "blue-apricorn": {
+         "id": "blue-apricorn",
+@@ -56498,7 +56510,7 @@
+       "blue-tablecloth": {
+         "id": "blue-tablecloth",
+         "name": "藍色桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-tablecloth.png"
+       },
+       "blue-chairs": {
+         "id": "blue-chairs",
+@@ -56508,12 +56520,12 @@
+       "blue-bottle": {
+         "id": "blue-bottle",
+         "name": "藍色水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-bottle.png"
+       },
+       "blue-cup": {
+         "id": "blue-cup",
+         "name": "藍色水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-cup.png"
+       },
+       "blue-flute": {
+         "id": "blue-flute",
+@@ -56523,7 +56535,7 @@
+       "blue-dish": {
+         "id": "blue-dish",
+         "name": "藍色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/blue-dish.png"
+       },
+       "blue-shard": {
+         "id": "blue-shard",
+@@ -56558,7 +56570,7 @@
+       "apple": {
+         "id": "apple",
+         "name": "蘋果片",
+-        "sprite": ""
++        "sprite": "sprites/items/apple.png"
+       },
+       "leppa-berry": {
+         "id": "leppa-berry",
+@@ -56568,7 +56580,7 @@
+       "shroomish-spores": {
+         "id": "shroomish-spores",
+         "name": "蘑蘑菇的孢子",
+-        "sprite": ""
++        "sprite": "sprites/items/shroomish-spores.png"
+       },
+       "purple-nectar": {
+         "id": "purple-nectar",
+@@ -56583,7 +56595,7 @@
+       "carrot-seeds": {
+         "id": "carrot-seeds",
+         "name": "蘿蔔種子",
+-        "sprite": ""
++        "sprite": "sprites/items/carrot-seeds.png"
+       },
+       "rainbow-wing": {
+         "id": "rainbow-wing",
+@@ -56598,12 +56610,12 @@
+       "poliwag-candy": {
+         "id": "poliwag-candy",
+         "name": "蚊香蝌蚪的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/poliwag-candy.png"
+       },
+       "poliwag-slime": {
+         "id": "poliwag-slime",
+         "name": "蚊香蝌蚪的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/poliwag-slime.png"
+       },
+       "spoiled-apricorn": {
+         "id": "spoiled-apricorn",
+@@ -56618,17 +56630,17 @@
+       "exeggcute-candy": {
+         "id": "exeggcute-candy",
+         "name": "蛋蛋的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/exeggcute-candy.png"
+       },
+       "scolipite": {
+         "id": "scolipite",
+         "name": "蜈蚣王進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/scolipite.png"
+       },
+       "syrupy-apple": {
+         "id": "syrupy-apple",
+         "name": "蜜汁蘋果",
+-        "sprite": ""
++        "sprite": "sprites/items/syrupy-apple.png"
+       },
+       "honey-cake": {
+         "id": "honey-cake",
+@@ -56648,17 +56660,17 @@
+       "yanma-spike": {
+         "id": "yanma-spike",
+         "name": "蜻蜻蜓的刺",
+-        "sprite": ""
++        "sprite": "sprites/items/yanma-spike.png"
+       },
+       "ribbon-sweet": {
+         "id": "ribbon-sweet",
+         "name": "蝴蝶結糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/ribbon-sweet.png"
+       },
+       "finneon-scales": {
+         "id": "finneon-scales",
+         "name": "螢光魚的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/finneon-scales.png"
+       },
+       "drilbur-claw": {
+         "id": "drilbur-claw",
+@@ -56673,7 +56685,7 @@
+       "bug-tera-shard": {
+         "id": "bug-tera-shard",
+         "name": "蟲太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/bug-tera-shard.png"
+       },
+       "bug-memory": {
+         "id": "bug-memory",
+@@ -56683,12 +56695,12 @@
+       "sewaddle-leaf": {
+         "id": "sewaddle-leaf",
+         "name": "蟲寶包的葉片",
+-        "sprite": ""
++        "sprite": "sprites/items/sewaddle-leaf.png"
+       },
+       "rellor-mud": {
+         "id": "rellor-mud",
+         "name": "蟲滾泥的泥巴",
+-        "sprite": ""
++        "sprite": "sprites/items/rellor-mud.png"
+       },
+       "buginium-z--held": {
+         "id": "buginium-z--held",
+@@ -56708,7 +56720,7 @@
+       "kangaskhan-candy": {
+         "id": "kangaskhan-candy",
+         "name": "袋獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/kangaskhan-candy.png"
+       },
+       "kangaskhanite": {
+         "id": "kangaskhanite",
+@@ -56718,27 +56730,27 @@
+       "fruit-bunch": {
+         "id": "fruit-bunch",
+         "name": "袋裝果實",
+-        "sprite": ""
++        "sprite": "sprites/items/fruit-bunch.png"
+       },
+       "pack-of-potatoes": {
+         "id": "pack-of-potatoes",
+         "name": "袋裝洋芋",
+-        "sprite": ""
++        "sprite": "sprites/items/pack-of-potatoes.png"
+       },
+       "salad-mix": {
+         "id": "salad-mix",
+         "name": "袋裝蔬菜",
+-        "sprite": ""
++        "sprite": "sprites/items/salad-mix.png"
+       },
+       "mixed-mushrooms": {
+         "id": "mixed-mushrooms",
+         "name": "袋裝蕈菇",
+-        "sprite": ""
++        "sprite": "sprites/items/mixed-mushrooms.png"
+       },
+       "metal-alloy": {
+         "id": "metal-alloy",
+         "name": "複合金屬",
+-        "sprite": ""
++        "sprite": "sprites/items/metal-alloy.png"
+       },
+       "wepear-berry": {
+         "id": "wepear-berry",
+@@ -56808,7 +56820,7 @@
+       "goldeen-candy": {
+         "id": "goldeen-candy",
+         "name": "角金魚的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/goldeen-candy.png"
+       },
+       "ice-heal": {
+         "id": "ice-heal",
+@@ -56843,17 +56855,17 @@
+       "wishing-star": {
+         "id": "wishing-star",
+         "name": "許願星",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-star.png"
+       },
+       "wishing-piece": {
+         "id": "wishing-piece",
+         "name": "許願星塊",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-piece.png"
+       },
+       "wishing-chip": {
+         "id": "wishing-chip",
+         "name": "許願星碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/wishing-chip.png"
+       },
+       "spell-tag": {
+         "id": "spell-tag",
+@@ -56863,7 +56875,7 @@
+       "malicious-armor": {
+         "id": "malicious-armor",
+         "name": "詛咒之鎧",
+-        "sprite": ""
++        "sprite": "sprites/items/malicious-armor.png"
+       },
+       "banettite": {
+         "id": "banettite",
+@@ -56878,7 +56890,7 @@
+       "serious-mint": {
+         "id": "serious-mint",
+         "name": "認真薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/serious-mint.png"
+       },
+       "cake-lure-base": {
+         "id": "cake-lure-base",
+@@ -56908,7 +56920,7 @@
+       "mimikyu-scrap": {
+         "id": "mimikyu-scrap",
+         "name": "謎擬Ｑ的殘片",
+-        "sprite": ""
++        "sprite": "sprites/items/mimikyu-scrap.png"
+       },
+       "mimikium-z--held": {
+         "id": "mimikium-z--held",
+@@ -56953,7 +56965,7 @@
+       "mark-charm": {
+         "id": "mark-charm",
+         "name": "證章護符",
+-        "sprite": ""
++        "sprite": "sprites/items/mark-charm.png"
+       },
+       "protector": {
+         "id": "protector",
+@@ -56968,22 +56980,22 @@
+       "tin-of-beans": {
+         "id": "tin-of-beans",
+         "name": "豆子罐頭",
+-        "sprite": ""
++        "sprite": "sprites/items/tin-of-beans.png"
+       },
+       "watercress": {
+         "id": "watercress",
+         "name": "豆瓣菜",
+-        "sprite": ""
++        "sprite": "sprites/items/watercress.png"
+       },
+       "tofu": {
+         "id": "tofu",
+         "name": "豆腐",
+-        "sprite": ""
++        "sprite": "sprites/items/tofu.png"
+       },
+       "nymble-claw": {
+         "id": "nymble-claw",
+         "name": "豆蟋蟀的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/nymble-claw.png"
+       },
+       "bean-cake": {
+         "id": "bean-cake",
+@@ -57008,12 +57020,12 @@
+       "yungoos-fur": {
+         "id": "yungoos-fur",
+         "name": "貓鼬少的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/yungoos-fur.png"
+       },
+       "zangoose-claw": {
+         "id": "zangoose-claw",
+         "name": "貓鼬斬的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/zangoose-claw.png"
+       },
+       "shell-bell": {
+         "id": "shell-bell",
+@@ -57033,7 +57045,7 @@
+       "skwovet-fur": {
+         "id": "skwovet-fur",
+         "name": "貪心栗鼠的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/skwovet-fur.png"
+       },
+       "cherish-ball": {
+         "id": "cherish-ball",
+@@ -57193,7 +57205,7 @@
+       "heracross-claw": {
+         "id": "heracross-claw",
+         "name": "赫拉克羅斯的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/heracross-claw.png"
+       },
+       "heracronite": {
+         "id": "heracronite",
+@@ -57203,7 +57215,7 @@
+       "oddish-candy": {
+         "id": "oddish-candy",
+         "name": "走路草的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/oddish-candy.png"
+       },
+       "oddish-leaf": {
+         "id": "oddish-leaf",
+@@ -57213,12 +57225,12 @@
+       "cetoddle-grease": {
+         "id": "cetoddle-grease",
+         "name": "走鯨的油脂",
+-        "sprite": ""
++        "sprite": "sprites/items/cetoddle-grease.png"
+       },
+       "cheese": {
+         "id": "cheese",
+         "name": "起司片",
+-        "sprite": ""
++        "sprite": "sprites/items/cheese.png"
+       },
+       "laorigin-ball": {
+         "id": "laorigin-ball",
+@@ -57233,7 +57245,7 @@
+       "mewtwo-candy": {
+         "id": "mewtwo-candy",
+         "name": "超夢的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/mewtwo-candy.png"
+       },
+       "mewtwonite-x": {
+         "id": "mewtwonite-x",
+@@ -57253,7 +57265,7 @@
+       "gigantamix": {
+         "id": "gigantamix",
+         "name": "超極粉",
+-        "sprite": ""
++        "sprite": "sprites/items/gigantamix.png"
+       },
+       "mega-pendant": {
+         "id": "mega-pendant",
+@@ -57338,7 +57350,7 @@
+       "psychic-tera-shard": {
+         "id": "psychic-tera-shard",
+         "name": "超能力太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/psychic-tera-shard.png"
+       },
+       "psychic-gem": {
+         "id": "psychic-gem",
+@@ -57358,7 +57370,7 @@
+       "meowsticite": {
+         "id": "meowsticite",
+         "name": "超能妙喵進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/meowsticite.png"
+       },
+       "laleaden-ball": {
+         "id": "laleaden-ball",
+@@ -57373,7 +57385,7 @@
+       "zubat-candy": {
+         "id": "zubat-candy",
+         "name": "超音蝠的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/zubat-candy.png"
+       },
+       "acro-bike": {
+         "id": "acro-bike",
+@@ -57388,12 +57400,12 @@
+       "lucarionite-z": {
+         "id": "lucarionite-z",
+         "name": "路卡利歐進化石Ｚ",
+-        "sprite": ""
++        "sprite": "sprites/items/lucarionite-z.png"
+       },
+       "spoink-pearl": {
+         "id": "spoink-pearl",
+         "name": "跳跳豬的珍珠",
+-        "sprite": ""
++        "sprite": "sprites/items/spoink-pearl.png"
+       },
+       "float-stone": {
+         "id": "float-stone",
+@@ -57403,42 +57415,42 @@
+       "veluza-fillet": {
+         "id": "veluza-fillet",
+         "name": "輕身鱈的魚片",
+-        "sprite": ""
++        "sprite": "sprites/items/veluza-fillet.png"
+       },
+       "horseradish": {
+         "id": "horseradish",
+         "name": "辣根",
+-        "sprite": ""
++        "sprite": "sprites/items/horseradish.png"
+       },
+       "chili-sauce": {
+         "id": "chili-sauce",
+         "name": "辣醬",
+-        "sprite": ""
++        "sprite": "sprites/items/chili-sauce.png"
+       },
+       "smoliv-oil": {
+         "id": "smoliv-oil",
+         "name": "迷你芙的油",
+-        "sprite": ""
++        "sprite": "sprites/items/smoliv-oil.png"
+       },
+       "dratini-candy": {
+         "id": "dratini-candy",
+         "name": "迷你龍的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/dratini-candy.png"
+       },
+       "dratini-scales": {
+         "id": "dratini-scales",
+         "name": "迷你龍的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/dratini-scales.png"
+       },
+       "jynx-candy": {
+         "id": "jynx-candy",
+         "name": "迷唇姐的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/jynx-candy.png"
+       },
+       "hatenna-dust": {
+         "id": "hatenna-dust",
+         "name": "迷布莉姆的掉落物",
+-        "sprite": ""
++        "sprite": "sprites/items/hatenna-dust.png"
+       },
+       "eject-button": {
+         "id": "eject-button",
+@@ -57453,7 +57465,7 @@
+       "pasta": {
+         "id": "pasta",
+         "name": "通心麵",
+-        "sprite": ""
++        "sprite": "sprites/items/pasta.png"
+       },
+       "kebia-berry": {
+         "id": "kebia-berry",
+@@ -57523,7 +57535,7 @@
+       "darkranite": {
+         "id": "darkranite",
+         "name": "達克萊伊進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/darkranite.png"
+       },
+       "lost-item-(hg/ss)": {
+         "id": "lost-item-(hg/ss)",
+@@ -57543,7 +57555,7 @@
+       "eject-pack": {
+         "id": "eject-pack",
+         "name": "避難背包",
+-        "sprite": ""
++        "sprite": "sprites/items/eject-pack.png"
+       },
+       "rsvp-mail": {
+         "id": "rsvp-mail",
+@@ -57578,27 +57590,27 @@
+       "avocado": {
+         "id": "avocado",
+         "name": "酪梨",
+-        "sprite": ""
++        "sprite": "sprites/items/avocado.png"
+       },
+       "tart-apple": {
+         "id": "tart-apple",
+         "name": "酸酸蘋果",
+-        "sprite": ""
++        "sprite": "sprites/items/tart-apple.png"
+       },
+       "pickle": {
+         "id": "pickle",
+         "name": "酸黃瓜片",
+-        "sprite": ""
++        "sprite": "sprites/items/pickle.png"
+       },
+       "vinegar": {
+         "id": "vinegar",
+         "name": "醋",
+-        "sprite": ""
++        "sprite": "sprites/items/vinegar.png"
+       },
+       "feebas-scales": {
+         "id": "feebas-scales",
+         "name": "醜醜魚的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/feebas-scales.png"
+       },
+       "pass-orb": {
+         "id": "pass-orb",
+@@ -57623,17 +57635,17 @@
+       "berry-sweet": {
+         "id": "berry-sweet",
+         "name": "野莓糖飾",
+-        "sprite": ""
++        "sprite": "sprites/items/berry-sweet.png"
+       },
+       "basculin-fang": {
+         "id": "basculin-fang",
+         "name": "野蠻鱸魚的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/basculin-fang.png"
+       },
+       "picnic-set": {
+         "id": "picnic-set",
+         "name": "野餐組合",
+-        "sprite": ""
++        "sprite": "sprites/items/picnic-set.png"
+       },
+       "gold-teeth": {
+         "id": "gold-teeth",
+@@ -57668,12 +57680,12 @@
+       "gold-pick": {
+         "id": "gold-pick",
+         "name": "金色三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-pick.png"
+       },
+       "golden-pinap-berry": {
+         "id": "golden-pinap-berry",
+         "name": "金色凰梨果",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-pinap-berry.png"
+       },
+       "gold-canari-plush-(1)": {
+         "id": "gold-canari-plush-(1)",
+@@ -57698,27 +57710,27 @@
+       "gold-leaf": {
+         "id": "gold-leaf",
+         "name": "金葉",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-leaf.png"
+       },
+       "golden-razz-berry": {
+         "id": "golden-razz-berry",
+         "name": "金色蔓莓果",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-razz-berry.png"
+       },
+       "golden-nanab-berry": {
+         "id": "golden-nanab-berry",
+         "name": "金色蕉香果",
+-        "sprite": ""
++        "sprite": "sprites/items/golden-nanab-berry.png"
+       },
+       "gold-bottle": {
+         "id": "gold-bottle",
+         "name": "金鈦水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-bottle.png"
+       },
+       "gold-cup": {
+         "id": "gold-cup",
+         "name": "金鈦水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/gold-cup.png"
+       },
+       "yellow-nectar": {
+         "id": "yellow-nectar",
+@@ -57743,7 +57755,7 @@
+       "chingling-fragment": {
+         "id": "chingling-fragment",
+         "name": "鈴鐺響的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/chingling-fragment.png"
+       },
+       "galactic-key": {
+         "id": "galactic-key",
+@@ -57758,7 +57770,7 @@
+       "silver-pick": {
+         "id": "silver-pick",
+         "name": "銀色三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-pick.png"
+       },
+       "silver-wing": {
+         "id": "silver-wing",
+@@ -57768,7 +57780,7 @@
+       "silver-pinap-berry": {
+         "id": "silver-pinap-berry",
+         "name": "銀色凰梨果",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-pinap-berry.png"
+       },
+       "bottle-cap": {
+         "id": "bottle-cap",
+@@ -57778,47 +57790,47 @@
+       "silver-leaf": {
+         "id": "silver-leaf",
+         "name": "銀葉",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-leaf.png"
+       },
+       "silver-razz-berry": {
+         "id": "silver-razz-berry",
+         "name": "銀色蔓莓果",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-razz-berry.png"
+       },
+       "silver-nanab-berry": {
+         "id": "silver-nanab-berry",
+         "name": "銀色蕉香果",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-nanab-berry.png"
+       },
+       "silver-bottle": {
+         "id": "silver-bottle",
+         "name": "銀鈦水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-bottle.png"
+       },
+       "silver-cup": {
+         "id": "silver-cup",
+         "name": "銀鈦水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/silver-cup.png"
+       },
+       "cufant-tarnish": {
+         "id": "cufant-tarnish",
+         "name": "銅象的鏽",
+-        "sprite": ""
++        "sprite": "sprites/items/cufant-tarnish.png"
+       },
+       "bronze-bottle": {
+         "id": "bronze-bottle",
+         "name": "銅鈦水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/bronze-bottle.png"
+       },
+       "bronze-cup": {
+         "id": "bronze-cup",
+         "name": "銅鈦水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/bronze-cup.png"
+       },
+       "bronzor-fragment": {
+         "id": "bronzor-fragment",
+         "name": "銅鏡怪的碎片",
+-        "sprite": ""
++        "sprite": "sprites/items/bronzor-fragment.png"
+       },
+       "razor-claw": {
+         "id": "razor-claw",
+@@ -57848,7 +57860,7 @@
+       "steel-tera-shard": {
+         "id": "steel-tera-shard",
+         "name": "鋼太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/steel-tera-shard.png"
+       },
+       "iron-plate": {
+         "id": "iron-plate",
+@@ -57873,12 +57885,12 @@
+       "armorite-ore": {
+         "id": "armorite-ore",
+         "name": "鎧甲礦石",
+-        "sprite": ""
++        "sprite": "sprites/items/armorite-ore.png"
+       },
+       "armor-pass": {
+         "id": "armor-pass",
+         "name": "鎧甲車票",
+-        "sprite": ""
++        "sprite": "sprites/items/armor-pass.png"
+       },
+       "mysterious-balm": {
+         "id": "mysterious-balm",
+@@ -57898,7 +57910,7 @@
+       "clauncher-claw": {
+         "id": "clauncher-claw",
+         "name": "鐵臂槍蝦的鉗子",
+-        "sprite": ""
++        "sprite": "sprites/items/clauncher-claw.png"
+       },
+       "card-key": {
+         "id": "card-key",
+@@ -57913,7 +57925,7 @@
+       "klefki-key": {
+         "id": "klefki-key",
+         "name": "鑰圈兒的鑰匙",
+-        "sprite": ""
++        "sprite": "sprites/items/klefki-key.png"
+       },
+       "key-stone": {
+         "id": "key-stone",
+@@ -57923,12 +57935,12 @@
+       "aipom-hair": {
+         "id": "aipom-hair",
+         "name": "長尾怪手的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/aipom-hair.png"
+       },
+       "baguette": {
+         "id": "baguette",
+         "name": "長棍麵包",
+-        "sprite": ""
++        "sprite": "sprites/items/baguette.png"
+       },
+       "wingull-wing": {
+         "id": "wingull-wing",
+@@ -57963,7 +57975,7 @@
+       "zapdos-candy": {
+         "id": "zapdos-candy",
+         "name": "閃電鳥的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/zapdos-candy.png"
+       },
+       "zapdos-treat": {
+         "id": "zapdos-treat",
+@@ -57993,7 +58005,7 @@
+       "catching-charm": {
+         "id": "catching-charm",
+         "name": "防晃護符",
+-        "sprite": ""
++        "sprite": "sprites/items/catching-charm.png"
+       },
+       "iron": {
+         "id": "iron",
+@@ -58033,17 +58045,17 @@
+       "absolite-z": {
+         "id": "absolite-z",
+         "name": "阿勃梭魯進化石Ｚ",
+-        "sprite": ""
++        "sprite": "sprites/items/absolite-z.png"
+       },
+       "ekans-fang": {
+         "id": "ekans-fang",
+         "name": "阿柏蛇的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/ekans-fang.png"
+       },
+       "ekans-candy": {
+         "id": "ekans-candy",
+         "name": "阿柏蛇的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/ekans-candy.png"
+       },
+       "aloraichium-z--held": {
+         "id": "aloraichium-z--held",
+@@ -58073,12 +58085,12 @@
+       "old-letter": {
+         "id": "old-letter",
+         "name": "陳舊的信",
+-        "sprite": ""
++        "sprite": "sprites/items/old-letter.png"
+       },
+       "parasol-pick": {
+         "id": "parasol-pick",
+         "name": "陽傘三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/parasol-pick.png"
+       },
+       "meteorite": {
+         "id": "meteorite",
+@@ -58158,12 +58170,12 @@
+       "snom-thread": {
+         "id": "snom-thread",
+         "name": "雪吞蟲的絲",
+-        "sprite": ""
++        "sprite": "sprites/items/snom-thread.png"
+       },
+       "froslassite": {
+         "id": "froslassite",
+         "name": "雪妖女進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/froslassite.png"
+       },
+       "glastrier-treat": {
+         "id": "glastrier-treat",
+@@ -58178,12 +58190,12 @@
+       "snorunt-fur": {
+         "id": "snorunt-fur",
+         "name": "雪童子的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/snorunt-fur.png"
+       },
+       "snover-berries": {
+         "id": "snover-berries",
+         "name": "雪笠怪的果實",
+-        "sprite": ""
++        "sprite": "sprites/items/snover-berries.png"
+       },
+       "briars-book": {
+         "id": "briars-book",
+@@ -58203,12 +58215,12 @@
+       "raichunite-x": {
+         "id": "raichunite-x",
+         "name": "雷丘進化石Ｘ",
+-        "sprite": ""
++        "sprite": "sprites/items/raichunite-x.png"
+       },
+       "raichunite-y": {
+         "id": "raichunite-y",
+         "name": "雷丘進化石Ｙ",
+-        "sprite": ""
++        "sprite": "sprites/items/raichunite-y.png"
+       },
+       "thunder-stone": {
+         "id": "thunder-stone",
+@@ -58243,7 +58255,7 @@
+       "electric-tera-shard": {
+         "id": "electric-tera-shard",
+         "name": "電太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/electric-tera-shard.png"
+       },
+       "electric-memory": {
+         "id": "electric-memory",
+@@ -58258,7 +58270,7 @@
+       "electabuzz-candy": {
+         "id": "electabuzz-candy",
+         "name": "電擊獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/electabuzz-candy.png"
+       },
+       "elevator-key": {
+         "id": "elevator-key",
+@@ -58288,12 +58300,12 @@
+       "cyber-ball": {
+         "id": "cyber-ball",
+         "name": "電競球",
+-        "sprite": ""
++        "sprite": "sprites/items/cyber-ball.png"
+       },
+       "volbeat-fluid": {
+         "id": "volbeat-fluid",
+         "name": "電螢蟲的汁液",
+-        "sprite": ""
++        "sprite": "sprites/items/volbeat-fluid.png"
+       },
+       "joltik-thread": {
+         "id": "joltik-thread",
+@@ -58323,7 +58335,7 @@
+       "azurill-fur": {
+         "id": "azurill-fur",
+         "name": "露力麗的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/azurill-fur.png"
+       },
+       "lunala-treat": {
+         "id": "lunala-treat",
+@@ -58343,7 +58355,7 @@
+       "camping-gear": {
+         "id": "camping-gear",
+         "name": "露營組合",
+-        "sprite": ""
++        "sprite": "sprites/items/camping-gear.png"
+       },
+       "babiri-berry": {
+         "id": "babiri-berry",
+@@ -58353,12 +58365,12 @@
+       "voltorb-candy": {
+         "id": "voltorb-candy",
+         "name": "霹靂電球的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/voltorb-candy.png"
+       },
+       "voltorb-sparks": {
+         "id": "voltorb-sparks",
+         "name": "霹靂電球的電力",
+-        "sprite": ""
++        "sprite": "sprites/items/voltorb-sparks.png"
+       },
+       "spectrier-treat": {
+         "id": "spectrier-treat",
+@@ -58373,12 +58385,12 @@
+       "green-bell-pepper": {
+         "id": "green-bell-pepper",
+         "name": "青椒片",
+-        "sprite": ""
++        "sprite": "sprites/items/green-bell-pepper.png"
+       },
+       "swablu-fluff": {
+         "id": "swablu-fluff",
+         "name": "青綿鳥的羽毛",
+-        "sprite": ""
++        "sprite": "sprites/items/swablu-fluff.png"
+       },
+       "grassy-seed": {
+         "id": "grassy-seed",
+@@ -58408,12 +58420,12 @@
+       "naughty-mint": {
+         "id": "naughty-mint",
+         "name": "頑皮薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/naughty-mint.png"
+       },
+       "scraftinite": {
+         "id": "scraftinite",
+         "name": "頭巾混混進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/scraftinite.png"
+       },
+       "skull-fossil": {
+         "id": "skull-fossil",
+@@ -58428,7 +58440,7 @@
+       "leaders-crest": {
+         "id": "leaders-crest",
+         "name": "頭領憑證",
+-        "sprite": ""
++        "sprite": "sprites/items/leaders-crest.png"
+       },
+       "jaw-fossil": {
+         "id": "jaw-fossil",
+@@ -58448,27 +58460,27 @@
+       "chimechite": {
+         "id": "chimechite",
+         "name": "風鈴鈴進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/chimechite.png"
+       },
+       "drifloon-gas": {
+         "id": "drifloon-gas",
+         "name": "飄飄球的氣體",
+-        "sprite": ""
++        "sprite": "sprites/items/drifloon-gas.png"
+       },
+       "flittle-down": {
+         "id": "flittle-down",
+         "name": "飄飄雛的羽絨",
+-        "sprite": ""
++        "sprite": "sprites/items/flittle-down.png"
+       },
+       "scyther-claw": {
+         "id": "scyther-claw",
+         "name": "飛天螳螂的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/scyther-claw.png"
+       },
+       "scyther-candy": {
+         "id": "scyther-candy",
+         "name": "飛天螳螂的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/scyther-candy.png"
+       },
+       "lajet-ball": {
+         "id": "lajet-ball",
+@@ -58508,12 +58520,12 @@
+       "hitmonlee-candy": {
+         "id": "hitmonlee-candy",
+         "name": "飛腿郎的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/hitmonlee-candy.png"
+       },
+       "flying-tera-shard": {
+         "id": "flying-tera-shard",
+         "name": "飛行太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/flying-tera-shard.png"
+       },
+       "flying-gem": {
+         "id": "flying-gem",
+@@ -58538,12 +58550,12 @@
+       "seviper-fang": {
+         "id": "seviper-fang",
+         "name": "飯匙蛇的牙",
+-        "sprite": ""
++        "sprite": "sprites/items/seviper-fang.png"
+       },
+       "bobs-food-tin": {
+         "id": "bobs-food-tin",
+         "name": "飽伯罐頭",
+-        "sprite": ""
++        "sprite": "sprites/items/bobs-food-tin.png"
+       },
+       "full-incense": {
+         "id": "full-incense",
+@@ -58558,7 +58570,7 @@
+       "spice-mix": {
+         "id": "spice-mix",
+         "name": "香料組合",
+-        "sprite": ""
++        "sprite": "sprites/items/spice-mix.png"
+       },
+       "maranga-berry": {
+         "id": "maranga-berry",
+@@ -58568,12 +58580,12 @@
+       "herbed-sausage": {
+         "id": "herbed-sausage",
+         "name": "香草香腸",
+-        "sprite": ""
++        "sprite": "sprites/items/herbed-sausage.png"
+       },
+       "banana": {
+         "id": "banana",
+         "name": "香蕉片",
+-        "sprite": ""
++        "sprite": "sprites/items/banana.png"
+       },
+       "sachet": {
+         "id": "sachet",
+@@ -58583,22 +58595,22 @@
+       "autograph": {
+         "id": "autograph",
+         "name": "馬志士的簽名",
+-        "sprite": ""
++        "sprite": "sprites/items/autograph.png"
+       },
+       "rash-mint": {
+         "id": "rash-mint",
+         "name": "馬虎薄荷",
+-        "sprite": ""
++        "sprite": "sprites/items/rash-mint.png"
+       },
+       "potato-salad": {
+         "id": "potato-salad",
+         "name": "馬鈴薯沙拉",
+-        "sprite": ""
++        "sprite": "sprites/items/potato-salad.png"
+       },
+       "pawniard-blade": {
+         "id": "pawniard-blade",
+         "name": "駒刀小兵的刀",
+-        "sprite": ""
++        "sprite": "sprites/items/pawniard-blade.png"
+       },
+       "ride-pager": {
+         "id": "ride-pager",
+@@ -58608,7 +58620,7 @@
+       "booster-energy": {
+         "id": "booster-energy",
+         "name": "驅勁能量",
+-        "sprite": ""
++        "sprite": "sprites/items/booster-energy.png"
+       },
+       "pop-pod": {
+         "id": "pop-pod",
+@@ -58618,7 +58630,7 @@
+       "stantler-hair": {
+         "id": "stantler-hair",
+         "name": "驚角鹿的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/stantler-hair.png"
+       },
+       "dirty-scarf": {
+         "id": "dirty-scarf",
+@@ -58638,7 +58650,7 @@
+       "health-mochi": {
+         "id": "health-mochi",
+         "name": "體力糬",
+-        "sprite": ""
++        "sprite": "sprites/items/health-mochi.png"
+       },
+       "great-butter": {
+         "id": "great-butter",
+@@ -58673,22 +58685,22 @@
+       "stretchy-spring": {
+         "id": "stretchy-spring",
+         "name": "鬆掉的彈簧",
+-        "sprite": ""
++        "sprite": "sprites/items/stretchy-spring.png"
+       },
+       "gastly-gas": {
+         "id": "gastly-gas",
+         "name": "鬼斯的氣體",
+-        "sprite": ""
++        "sprite": "sprites/items/gastly-gas.png"
+       },
+       "gastly-candy": {
+         "id": "gastly-candy",
+         "name": "鬼斯的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/gastly-candy.png"
+       },
+       "spooky-tablecloth": {
+         "id": "spooky-tablecloth",
+         "name": "鬼祟桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/spooky-tablecloth.png"
+       },
+       "spooky-chairs": {
+         "id": "spooky-chairs",
+@@ -58698,37 +58710,37 @@
+       "magical-star-pick": {
+         "id": "magical-star-pick",
+         "name": "魔法星星三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/magical-star-pick.png"
+       },
+       "magical-heart-pick": {
+         "id": "magical-heart-pick",
+         "name": "魔法甜心三明治籤",
+-        "sprite": ""
++        "sprite": "sprites/items/magical-heart-pick.png"
+       },
+       "mr-mime-candy": {
+         "id": "mr-mime-candy",
+         "name": "魔牆人偶的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/mr-mime-candy.png"
+       },
+       "whipped-cream": {
+         "id": "whipped-cream",
+         "name": "鮮奶油",
+-        "sprite": ""
++        "sprite": "sprites/items/whipped-cream.png"
+       },
+       "fresh-cream": {
+         "id": "fresh-cream",
+         "name": "鮮鮮奶油",
+-        "sprite": ""
++        "sprite": "sprites/items/fresh-cream.png"
+       },
+       "magikarp-candy": {
+         "id": "magikarp-candy",
+         "name": "鯉魚王的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/magikarp-candy.png"
+       },
+       "magikarp-scales": {
+         "id": "magikarp-scales",
+         "name": "鯉魚王的鱗片",
+-        "sprite": ""
++        "sprite": "sprites/items/magikarp-scales.png"
+       },
+       "sail-fossil": {
+         "id": "sail-fossil",
+@@ -58738,7 +58750,7 @@
+       "pineapple": {
+         "id": "pineapple",
+         "name": "鳳梨片",
+-        "sprite": ""
++        "sprite": "sprites/items/pineapple.png"
+       },
+       "ho-oh-treat": {
+         "id": "ho-oh-treat",
+@@ -58753,7 +58765,7 @@
+       "magmar-candy": {
+         "id": "magmar-candy",
+         "name": "鴨嘴火獸的糖果",
+-        "sprite": ""
++        "sprite": "sprites/items/magmar-candy.png"
+       },
+       "fiery-pick": {
+         "id": "fiery-pick",
+@@ -58768,37 +58780,37 @@
+       "salt": {
+         "id": "salt",
+         "name": "鹽",
+-        "sprite": ""
++        "sprite": "sprites/items/salt.png"
+       },
+       "nacli-salt": {
+         "id": "nacli-salt",
+         "name": "鹽石寶的鹽",
+-        "sprite": ""
++        "sprite": "sprites/items/nacli-salt.png"
+       },
+       "girafarig-fur": {
+         "id": "girafarig-fur",
+         "name": "麒麟奇的毛",
+-        "sprite": ""
++        "sprite": "sprites/items/girafarig-fur.png"
+       },
+       "noodles": {
+         "id": "noodles",
+         "name": "麵條",
+-        "sprite": ""
++        "sprite": "sprites/items/noodles.png"
+       },
+       "tynamo-slime": {
+         "id": "tynamo-slime",
+         "name": "麻麻小魚的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/tynamo-slime.png"
+       },
+       "eelektrossite": {
+         "id": "eelektrossite",
+         "name": "麻麻鰻魚王進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/eelektrossite.png"
+       },
+       "yellow-bell-pepper": {
+         "id": "yellow-bell-pepper",
+         "name": "黃椒片",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-bell-pepper.png"
+       },
+       "yellow-apricorn": {
+         "id": "yellow-apricorn",
+@@ -58823,7 +58835,7 @@
+       "yellow-tablecloth": {
+         "id": "yellow-tablecloth",
+         "name": "黃色桌巾",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-tablecloth.png"
+       },
+       "yellow-chairs": {
+         "id": "yellow-chairs",
+@@ -58833,12 +58845,12 @@
+       "yellow-bottle": {
+         "id": "yellow-bottle",
+         "name": "黃色水壺",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-bottle.png"
+       },
+       "yellow-cup": {
+         "id": "yellow-cup",
+         "name": "黃色水杯",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-cup.png"
+       },
+       "yellow-flute": {
+         "id": "yellow-flute",
+@@ -58848,7 +58860,7 @@
+       "yellow-dish": {
+         "id": "yellow-dish",
+         "name": "黃色盤子",
+-        "sprite": ""
++        "sprite": "sprites/items/yellow-dish.png"
+       },
+       "yellow-shard": {
+         "id": "yellow-shard",
+@@ -58868,7 +58880,7 @@
+       "mustard": {
+         "id": "mustard",
+         "name": "黃芥末醬",
+-        "sprite": ""
++        "sprite": "sprites/items/mustard.png"
+       },
+       "max-repel": {
+         "id": "max-repel",
+@@ -58878,7 +58890,7 @@
+       "max-lure": {
+         "id": "max-lure",
+         "name": "黃金香水",
+-        "sprite": ""
++        "sprite": "sprites/items/max-lure.png"
+       },
+       "sticky-glob": {
+         "id": "sticky-glob",
+@@ -58893,7 +58905,7 @@
+       "goomy-goo": {
+         "id": "goomy-goo",
+         "name": "黏黏寶的黏液",
+-        "sprite": ""
++        "sprite": "sprites/items/goomy-goo.png"
+       },
+       "gooey-mulch": {
+         "id": "gooey-mulch",
+@@ -58903,7 +58915,7 @@
+       "black-augurite": {
+         "id": "black-augurite",
+         "name": "黑奇石",
+-        "sprite": ""
++        "sprite": "sprites/items/black-augurite.png"
+       },
+       "black-belt": {
+         "id": "black-belt",
+@@ -58923,7 +58935,7 @@
+       "murkrow-bauble": {
+         "id": "murkrow-bauble",
+         "name": "黑暗鴉的寶物",
+-        "sprite": ""
++        "sprite": "sprites/items/murkrow-bauble.png"
+       },
+       "black-tumblestone": {
+         "id": "black-tumblestone",
+@@ -58943,7 +58955,7 @@
+       "sandile-claw": {
+         "id": "sandile-claw",
+         "name": "黑眼鱷的爪子",
+-        "sprite": ""
++        "sprite": "sprites/items/sandile-claw.png"
+       },
+       "black-sludge": {
+         "id": "black-sludge",
+@@ -58968,12 +58980,12 @@
+       "black-mane-hair": {
+         "id": "black-mane-hair",
+         "name": "黑色鬃毛",
+-        "sprite": ""
++        "sprite": "sprites/items/black-mane-hair.png"
+       },
+       "shaderoot-carrot": {
+         "id": "shaderoot-carrot",
+         "name": "黑蘿蔔",
+-        "sprite": ""
++        "sprite": "sprites/items/shaderoot-carrot.png"
+       },
+       "dark-stone": {
+         "id": "dark-stone",
+@@ -59023,7 +59035,7 @@
+       "dragon-tera-shard": {
+         "id": "dragon-tera-shard",
+         "name": "龍太晶碎塊",
+-        "sprite": ""
++        "sprite": "sprites/items/dragon-tera-shard.png"
+       },
+       "petaya-berry": {
+         "id": "petaya-berry",
+@@ -59038,7 +59050,7 @@
+       "corphish-shell": {
+         "id": "corphish-shell",
+         "name": "龍蝦小兵的殼",
+-        "sprite": ""
++        "sprite": "sprites/items/corphish-shell.png"
+       },
+       "dragon-memory": {
+         "id": "dragon-memory",
+@@ -59048,7 +59060,7 @@
+       "excadrite": {
+         "id": "excadrite",
+         "name": "龍頭地鼠進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/excadrite.png"
+       },
+       "dragonium-z--held": {
+         "id": "dragonium-z--held",
+@@ -59063,7 +59075,7 @@
+       "barbaracite": {
+         "id": "barbaracite",
+         "name": "龜足巨鎧進化石",
+-        "sprite": ""
++        "sprite": "sprites/items/barbaracite.png"
+       },
+       "key-to-room-1": {
+         "id": "key-to-room-1",
+@@ -68741,15 +68753,25 @@
+         "319": 319,
+         "323": 323,
+         "324": 324,
++        "326": 326,
++        "330": 330,
+         "334": 334,
++        "335": 335,
++        "336": 336,
+         "350": 350,
+         "351": 351,
++        "352": 352,
+         "354": 354,
+         "358": 358,
+         "359": 359,
+         "362": 362,
+         "373": 373,
+         "376": 376,
++        "377": 377,
++        "378": 378,
++        "379": 379,
++        "380": 380,
++        "381": 381,
+         "389": 389,
+         "392": 392,
+         "395": 395,
+@@ -68771,9 +68793,12 @@
+         "471": 471,
+         "472": 472,
+         "473": 473,
++        "474": 474,
+         "475": 475,
+         "478": 478,
+         "479": 479,
++        "485": 485,
++        "486": 486,
+         "497": 497,
+         "500": 500,
+         "503": 503,
+@@ -68799,10 +68824,14 @@
+         "604": 604,
+         "609": 609,
+         "614": 614,
++        "615": 615,
+         "618": 618,
+         "623": 623,
+         "635": 635,
+         "637": 637,
++        "638": 638,
++        "639": 639,
++        "640": 640,
+         "652": 652,
+         "655": 655,
+         "658": 658,
+@@ -68875,6 +68904,8 @@
+         "876": 876,
+         "877": 877,
+         "887": 887,
++        "894": 894,
++        "895": 895,
+         "899": 899,
+         "900": 900,
+         "902": 902,
+@@ -68892,6 +68923,7 @@
+         "937": 937,
+         "939": 939,
+         "943": 943,
++        "945": 945,
+         "952": 952,
+         "956": 956,
+         "959": 959,
+@@ -68899,6 +68931,9 @@
+         "968": 968,
+         "970": 970,
+         "972": 972,
++        "973": 973,
++        "977": 977,
++        "978": 978,
+         "979": 979,
+         "981": 981,
+         "983": 983,
