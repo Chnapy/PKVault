@@ -1,2 +1,312 @@
 --- This file displays changes of StaticEvolvesRich compressed file from previous changes
 
+--- ..\PKVault.Core\static-data\generated\diff-data\StaticEvolvesRich.diff
++++ ..\PKVault.Core\static-data\generated\diff-data\StaticEvolvesRich.diff
+@@ -1325,6 +1325,13 @@
+                 1
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "linking-cord",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -1375,6 +1382,13 @@
+                 1
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "linking-cord",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -1521,6 +1535,13 @@
+                 1
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "linking-cord",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -1742,7 +1763,8 @@
+                 4,
+                 5,
+                 6,
+-                7
++                7,
++                8
+               ]
+             },
+             {
+@@ -1971,6 +1993,13 @@
+                 1
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "linking-cord",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -2002,6 +2031,13 @@
+                 2
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "metal-coat",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -2404,6 +2440,13 @@
+                 4
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "protector",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -2433,6 +2476,14 @@
+               "timeOfDay": 0,
+               "contexts": [
+                 4
++              ]
++            },
++            {
++              "trigger": 2,
++              "item": "oval-stone",
++              "timeOfDay": 0,
++              "contexts": [
++                12
+               ]
+             }
+           ]
+@@ -2696,6 +2747,13 @@
+                 2
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "metal-coat",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         },
+@@ -2795,6 +2853,13 @@
+                 4
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "electirizer",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -2846,6 +2911,13 @@
+                 4
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "magmarizer",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -2997,7 +3069,8 @@
+                 4,
+                 5,
+                 6,
+-                7
++                7,
++                8
+               ]
+             },
+             {
+@@ -3019,7 +3092,8 @@
+                 4,
+                 5,
+                 6,
+-                7
++                7,
++                8
+               ]
+             },
+             {
+@@ -3134,6 +3208,13 @@
+                 2
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "up-grade",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -3156,6 +3237,13 @@
+                 4
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "dubious-disc",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -4261,6 +4349,14 @@
+               "contexts": [
+                 4
+               ]
++            },
++            {
++              "trigger": 2,
++              "item": "razor-fang",
++              "timeOfDay": 1,
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -4381,6 +4477,14 @@
+               "timeOfDay": 1,
+               "contexts": [
+                 4
++              ]
++            },
++            {
++              "trigger": 2,
++              "item": "razor-claw",
++              "timeOfDay": 1,
++              "contexts": [
++                12
+               ]
+             }
+           ]
+@@ -4396,11 +4500,19 @@
+           "evolveForm": 903,
+           "triggers": [
+             {
++              "trigger": 2,
+               "item": "razor-claw",
+               "timeOfDay": 0,
+               "contexts": [
+                 12
+               ]
++            },
++            {
++              "item": "razor-claw",
++              "timeOfDay": 0,
++              "contexts": [
++                9
++              ]
+             }
+           ]
+         }
+@@ -5658,7 +5770,8 @@
+                 4,
+                 5,
+                 6,
+-                7
++                7,
++                8
+               ]
+             },
+             {
+@@ -6348,7 +6461,8 @@
+               "minBeauty": 170,
+               "contexts": [
+                 3,
+-                6
++                6,
++                8
+               ]
+             },
+             {
+@@ -6356,6 +6470,14 @@
+               "item": "prism-scale",
+               "contexts": [
+                 5
++              ],
++              "evolutionIsPossible": true
++            },
++            {
++              "trigger": 1,
++              "item": "meteorite",
++              "contexts": [
++                8
+               ],
+               "evolutionIsPossible": true
+             }
+@@ -6450,6 +6572,13 @@
+                 4
+               ],
+               "evolutionIsPossible": true
++            },
++            {
++              "trigger": 2,
++              "item": "reaper-cloth",
++              "contexts": [
++                12
++              ]
+             }
+           ]
+         }
+@@ -9057,7 +9186,8 @@
+               "trigger": 8,
+               "minDamageTaken": 49,
+               "contexts": [
+-                8
++                8,
++                14
+               ]
+             }
+           ]

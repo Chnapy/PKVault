@@ -1,2 +1,393 @@
 --- This file displays changes of StaticSpecies_zh-hant compressed file from previous changes
 
+--- ..\PKVault.Core\static-data\generated\diff-data\StaticSpecies_zh_hant.diff
++++ ..\PKVault.Core\static-data\generated\diff-data\StaticSpecies_zh_hant.diff
+@@ -46402,7 +46402,8 @@
+       "updated-hoenn": 116,
+       "paldea": 112,
+       "kitakami": 126,
+-      "hyperspace": 85
++      "hyperspace": 85,
++      "champions": 326
+     }
+   },
+   "327": {
+@@ -46843,7 +46844,8 @@
+       "updated-alola": 306,
+       "updated-ulaula": 127,
+       "galar": 323,
+-      "blueberry": 46
++      "blueberry": 46,
++      "champions": 330
+     }
+   },
+   "331": {
+@@ -47444,7 +47446,8 @@
+       "updated-hoenn": 128,
+       "paldea": 217,
+       "blueberry": 70,
+-      "hyperspace": 106
++      "hyperspace": 106,
++      "champions": 335
+     }
+   },
+   "336": {
+@@ -47552,7 +47555,8 @@
+       "updated-hoenn": 129,
+       "paldea": 218,
+       "blueberry": 71,
+-      "hyperspace": 107
++      "hyperspace": 107,
++      "champions": 336
+     }
+   },
+   "337": {
+@@ -49563,7 +49567,8 @@
+       "updated-hoenn": 150,
+       "updated-alola": 214,
+       "updated-akala": 115,
+-      "hyperspace": 27
++      "hyperspace": 27,
++      "champions": 352
+     }
+   },
+   "353": {
+@@ -52508,7 +52513,8 @@
+       "national": 377,
+       "hoenn": 193,
+       "updated-hoenn": 202,
+-      "crown-tundra": 197
++      "crown-tundra": 197,
++      "champions": 377
+     }
+   },
+   "378": {
+@@ -52611,7 +52617,8 @@
+       "national": 378,
+       "hoenn": 194,
+       "updated-hoenn": 203,
+-      "crown-tundra": 198
++      "crown-tundra": 198,
++      "champions": 378
+     }
+   },
+   "379": {
+@@ -52715,7 +52722,8 @@
+       "hoenn": 195,
+       "conquest-gallery": 193,
+       "updated-hoenn": 204,
+-      "crown-tundra": 199
++      "crown-tundra": 199,
++      "champions": 379
+     }
+   },
+   "380": {
+@@ -52850,7 +52858,8 @@
+       "national": 380,
+       "hoenn": 196,
+       "updated-hoenn": 205,
+-      "hyperspace": 126
++      "hyperspace": 126,
++      "champions": 380
+     }
+   },
+   "381": {
+@@ -52985,7 +52994,8 @@
+       "national": 381,
+       "hoenn": 197,
+       "updated-hoenn": 206,
+-      "hyperspace": 127
++      "hyperspace": 127,
++      "champions": 381
+     }
+   },
+   "382": {
+@@ -64318,7 +64328,8 @@
+       "isle-of-armor": 210,
+       "hisui": 135,
+       "blueberry": 131,
+-      "hyperspace": 13
++      "hyperspace": 13,
++      "champions": 474
+     }
+   },
+   "475": {
+@@ -65808,7 +65819,8 @@
+     "pokedexIndexes": {
+       "national": 485,
+       "hisui": 228,
+-      "hyperspace": 113
++      "hyperspace": 113,
++      "champions": 485
+     }
+   },
+   "486": {
+@@ -65901,7 +65913,8 @@
+     },
+     "pokedexIndexes": {
+       "national": 486,
+-      "hisui": 229
++      "hisui": 229,
++      "champions": 486
+     }
+   },
+   "487": {
+@@ -79748,7 +79761,8 @@
+       "kalos-mountain": 111,
+       "crown-tundra": 30,
+       "paldea": 360,
+-      "hyperspace": 29
++      "hyperspace": 29,
++      "champions": 615
+     }
+   },
+   "616": {
+@@ -81948,7 +81962,8 @@
+       "original-unova": 144,
+       "updated-unova": 225,
+       "crown-tundra": 205,
+-      "hyperspace": 115
++      "hyperspace": 115,
++      "champions": 638
+     }
+   },
+   "639": {
+@@ -82037,7 +82052,8 @@
+       "updated-unova": 226,
+       "conquest-gallery": 191,
+       "crown-tundra": 206,
+-      "hyperspace": 116
++      "hyperspace": 116,
++      "champions": 639
+     }
+   },
+   "640": {
+@@ -82125,7 +82141,8 @@
+       "original-unova": 146,
+       "updated-unova": 227,
+       "crown-tundra": 207,
+-      "hyperspace": 117
++      "hyperspace": 117,
++      "champions": 640
+     }
+   },
+   "641": {
+@@ -93902,8 +93919,8 @@
+         {
+           "id": 10526,
+           "name": "Mega Zygarde",
+-          "spriteDefault": "",
+-          "spriteShiny": "",
++          "spriteDefault": "sprites/pokemon/10301.png",
++          "spriteShiny": "sprites/pokemon/shiny/10301.png",
+           "isBattleOnly": true,
+           "isMega": true
+         }
+@@ -109726,7 +109743,8 @@
+     },
+     "pokedexIndexes": {
+       "national": 894,
+-      "crown-tundra": 200
++      "crown-tundra": 200,
++      "champions": 894
+     }
+   },
+   "895": {
+@@ -109779,7 +109797,8 @@
+     },
+     "pokedexIndexes": {
+       "national": 895,
+-      "crown-tundra": 201
++      "crown-tundra": 201,
++      "champions": 895
+     }
+   },
+   "896": {
+@@ -111764,7 +111783,8 @@
+     "pokedexIndexes": {
+       "national": 945,
+       "paldea": 203,
+-      "hyperspace": 105
++      "hyperspace": 105,
++      "champions": 945
+     }
+   },
+   "946": {
+@@ -112656,7 +112676,8 @@
+     "pokedexIndexes": {
+       "national": 973,
+       "paldea": 346,
+-      "hyperspace": 28
++      "hyperspace": 28,
++      "champions": 973
+     }
+   },
+   "974": {
+@@ -112777,7 +112798,8 @@
+     "pokedexIndexes": {
+       "national": 977,
+       "paldea": 374,
+-      "hyperspace": 30
++      "hyperspace": 30,
++      "champions": 977
+     }
+   },
+   "978": {
+@@ -112832,7 +112854,8 @@
+     "pokedexIndexes": {
+       "national": 978,
+       "paldea": 375,
+-      "hyperspace": 31
++      "hyperspace": 31,
++      "champions": 978
+     }
+   },
+   "979": {
+@@ -113712,31 +113735,31 @@
+       "9": [
+         {
+           "id": 1007,
+-          "name": "故勒頓 Apex Build",
++          "name": "故勒頓 完全形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10433,
+-          "name": "故勒頓 Limited Build",
++          "name": "故勒頓 制限形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10434,
+-          "name": "故勒頓 Sprinting Build",
++          "name": "故勒頓 疾馳形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10435,
+-          "name": "故勒頓 Swimming Build",
++          "name": "故勒頓 破浪形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10436,
+-          "name": "故勒頓 Gliding Build",
++          "name": "故勒頓 乘風形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         }
+@@ -113744,31 +113767,31 @@
+       "14": [
+         {
+           "id": 1007,
+-          "name": "故勒頓 Apex Build",
++          "name": "故勒頓 完全形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10433,
+-          "name": "故勒頓 Limited Build",
++          "name": "故勒頓 制限形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10434,
+-          "name": "故勒頓 Sprinting Build",
++          "name": "故勒頓 疾馳形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10435,
+-          "name": "故勒頓 Swimming Build",
++          "name": "故勒頓 破浪形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         },
+         {
+           "id": 10436,
+-          "name": "故勒頓 Gliding Build",
++          "name": "故勒頓 乘風形態",
+           "spriteDefault": "sprites/pokemon/1007.png",
+           "spriteShiny": "sprites/pokemon/shiny/1007.png"
+         }
+@@ -113789,31 +113812,31 @@
+       "9": [
+         {
+           "id": 1008,
+-          "name": "密勒頓 Ultimate Mode",
++          "name": "密勒頓 完整模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10437,
+-          "name": "密勒頓 Low-Power Mode",
++          "name": "密勒頓 受限模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10438,
+-          "name": "密勒頓 Drive Mode",
++          "name": "密勒頓 行駛模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10439,
+-          "name": "密勒頓 Aquatic Mode",
++          "name": "密勒頓 浮水模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10440,
+-          "name": "密勒頓 Glide Mode",
++          "name": "密勒頓 滑翔模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         }
+@@ -113821,31 +113844,31 @@
+       "14": [
+         {
+           "id": 1008,
+-          "name": "密勒頓 Ultimate Mode",
++          "name": "密勒頓 完整模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10437,
+-          "name": "密勒頓 Low-Power Mode",
++          "name": "密勒頓 受限模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10438,
+-          "name": "密勒頓 Drive Mode",
++          "name": "密勒頓 行駛模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10439,
+-          "name": "密勒頓 Aquatic Mode",
++          "name": "密勒頓 浮水模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         },
+         {
+           "id": 10440,
+-          "name": "密勒頓 Glide Mode",
++          "name": "密勒頓 滑翔模式",
+           "spriteDefault": "sprites/pokemon/1008.png",
+           "spriteShiny": "sprites/pokemon/shiny/1008.png"
+         }

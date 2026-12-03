@@ -79,7 +79,8 @@ public class GenStaticSpritesheets(
                 ),
             ],
             20, // 20 cols * 96 px = 1920 px width
-            GetSpeciesImgFilename(sheetIndex)
+            GetSpeciesImgFilename(sheetIndex),
+            maxSize: 96
         )));
 
         return GetSpritesheetAtlas(spritesInfosList);
@@ -95,7 +96,8 @@ public class GenStaticSpritesheets(
             targetPath,
             itemsList.ToList(),
             64, // 64 cols * 30 px = 1920 px width
-            GetItemsImgFilename(sheetIndex)
+            GetItemsImgFilename(sheetIndex),
+            maxSize: 30
         )));
 
         return GetSpritesheetAtlas(itemsInfosList);
@@ -103,11 +105,14 @@ public class GenStaticSpritesheets(
 
     private async Task<Dictionary<string, SpriteInfo>> GenerateChunk(
         string targetPath,
-        List<string> urls, int columns, string filename
+        List<string> urls, int columns, string filename,
+        int maxSize
     )
     {
         var allSpriteInfo = new Dictionary<string, SpriteInfo>();
         var images = new List<Image<Rgba32>>();
+
+        var maxSizeWithGap = maxSize + 10;
 
         // Download sprites
         foreach (var url in urls)
@@ -118,8 +123,15 @@ public class GenStaticSpritesheets(
             try
             {
                 var img = await ReadImage(finalUrl);
+
                 // Resize if required
-                // img.Mutate(x => x.Resize(SpriteWidth, SpriteHeight));
+                if (img.Width > maxSizeWithGap || img.Height > maxSizeWithGap)
+                {
+                    Log.Warning($"Img resize: {url} - {img.Width}x{img.Height} => {maxSize}x{maxSize}"
+                        + (img.Width != img.Height ? " DIFF WIDTH != HEIGHT" : ""));
+                    img.Mutate(x => x.Resize(maxSize, maxSize));
+                }
+
                 images.Add(img);
             }
             catch
