@@ -349,6 +349,8 @@ public class PkmSharePropertiesService(IPkmConvertService pkmConvertService, PKM
             }
         }
 
+        utils.CopyAlphaFrom(targetPkm, resultPkm);
+
         targetPkm.TID16 = resultPkm.TID16;
         if (sourcePkm is not GBPKM)
         {

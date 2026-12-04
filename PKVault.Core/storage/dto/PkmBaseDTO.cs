@@ -28,7 +28,7 @@ public abstract record PkmBaseDTO(
     public byte Form => Pkm.Form;
     public bool IsEgg => Pkm.IsEgg;
     public bool IsShiny => Pkm.IsShiny;
-    public bool IsAlpha => Pkm.IsAlpha;
+    public bool IsAlpha => Pkm.IsAlphaLike;
     public bool IsNoble => Pkm.IsNoble;
     public bool NSparkle => Pkm.NSparkle;
     public bool CanGigantamax => Pkm.CanGigantamax;

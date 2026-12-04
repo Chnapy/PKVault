@@ -87,7 +87,8 @@ public class GenStaticOthers(
                     Pokedexes: await versionPokedexes,
                     MaxSpeciesId: blankSave?.MaxSpeciesID ?? 0,
                     MaxIV: blankSave?.MaxIV ?? 0,
-                    MaxEV: blankSave?.MaxEV ?? 0
+                    MaxEV: blankSave?.MaxEV ?? 0,
+                    HasAlpha: context == EntityContext.Gen8a || context == EntityContext.Gen9a
                 );
             }));
         }

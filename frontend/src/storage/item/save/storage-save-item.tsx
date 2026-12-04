@@ -4,6 +4,7 @@ import { usePkmLegality } from '../../../data/hooks/use-pkm-legality';
 import { usePkmSaveIndex } from '../../../data/hooks/use-pkm-save-index';
 import { Gender } from '../../../data/sdk/model';
 import { withErrorCatcher } from '../../../error/with-error-catcher';
+import { useStaticData } from '../../../hooks/use-static-data';
 import { Route } from '../../../routes/storage';
 import { UIStorageItemIcons } from '../../../ui/storage/storage-item/ui-storage-item-icons';
 import { pick } from '../../../util/pick';
@@ -21,6 +22,8 @@ type StorageSaveItemProps = Pick<StorageItemProps, 'nodeId' | 'selectFromPreviou
 export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
     'item',
     React.memo(({ saveId, pkmId, ...rest }) => {
+        const staticData = useStaticData();
+
         const { storageIndex, getSelected } = useCurrentStorage();
         const navigate = Route.useNavigate();
 
@@ -66,6 +69,8 @@ export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
 
         const { id, species, nickname, level, boxSlot, form, gender, contextVersion, isAlpha, canGigantamax, isShiny, nSparkle, isEgg, isShadow, canEvolve } = savePkm;
 
+        const gameHasAlpha = staticData.versions[ contextVersion ]?.hasAlpha;
+
         const heldItemNode = <StorageItemHeldItem
             heldItem={savePkm.heldItem} contextVersion={contextVersion}
             container={container} slot={boxSlot} id={id}
@@ -106,6 +111,7 @@ export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
             })}
             icons={<UIStorageItemIcons
                 isAlpha={isAlpha}
+                gameHasAlpha={gameHasAlpha}
                 canGigantamax={canGigantamax}
                 isShiny={isShiny}
                 isN={nSparkle}

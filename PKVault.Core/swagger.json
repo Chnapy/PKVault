@@ -1808,7 +1808,8 @@
           "pokedexes",
           "maxSpeciesId",
           "maxIV",
-          "maxEV"
+          "maxEV",
+          "hasAlpha"
         ],
         "properties": {
           "id": {
@@ -1857,6 +1858,9 @@
           "maxEV": {
             "type": "integer",
             "format": "int32"
+          },
+          "hasAlpha": {
+            "type": "boolean"
           }
         }
       },
