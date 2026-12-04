@@ -44,6 +44,15 @@ public class PK9Converter(PKMConverterUtils utils)
         pk9.CopyRibbonSetCommon6(pa9);
         pk9.CopyRibbonSetMemory6(pa9);
         pk9.CopyRibbonSetCommon7(pa9);
+        pk9.CopyRibbonSetCommon8(pa9);
+        pk9.CopyRibbonSetMark8(pa9);
+        pk9.CopyRibbonSetCommon9(pa9);
+        pk9.CopyRibbonSetMark9(pa9);
+
+        if (pk9.RibbonMarkAlpha)
+        {
+            pa9.RibbonMarkAlpha = false;
+        }
 
         utils.CopyHeldItemFrom(pa9, pk9.HeldItem, pk9.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 
@@ -87,6 +96,10 @@ public class PK9Converter(PKMConverterUtils utils)
         pk9.CopyRibbonSetCommon6(pk8);
         pk9.CopyRibbonSetMemory6(pk8);
         pk9.CopyRibbonSetCommon7(pk8);
+        pk9.CopyRibbonSetCommon8(pk8);
+        pk9.CopyRibbonSetMark8(pk8);
+        pk9.CopyRibbonSetCommon9(pk8);
+        pk9.CopyRibbonSetMark9(pk8);
 
         utils.CopyHeldItemFrom(pk8, pk9.HeldItem, pk9.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 
@@ -147,6 +160,15 @@ public class PK9Converter(PKMConverterUtils utils)
         pa9.CopyRibbonSetCommon6(pk9);
         pa9.CopyRibbonSetMemory6(pk9);
         pa9.CopyRibbonSetCommon7(pk9);
+        pa9.CopyRibbonSetCommon8(pk9);
+        pa9.CopyRibbonSetMark8(pk9);
+        pa9.CopyRibbonSetCommon9(pk9);
+        pa9.CopyRibbonSetMark9(pk9);
+
+        if (pa9.IsAlpha)
+        {
+            pk9.RibbonMarkAlpha = true;
+        }
 
         utils.CopyHeldItemFrom(pk9, pa9.HeldItem, pa9.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 

@@ -14,7 +14,8 @@ public record StaticVersion(
     string[] Pokedexes,
     int MaxSpeciesId,
     int MaxIV,
-    int MaxEV
+    int MaxEV,
+    bool HasAlpha
 );
 
 public record StaticStat(

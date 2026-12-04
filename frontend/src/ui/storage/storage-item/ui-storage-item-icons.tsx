@@ -15,6 +15,7 @@ export type UIStorageItemIconsProps = {
     isStarter?: boolean;
     party?: number;
     isAlpha?: boolean;
+    gameHasAlpha?: boolean;
     canGigantamax?: boolean;
     isShiny?: boolean;
     isN?: boolean;
@@ -31,7 +32,7 @@ export type UIStorageItemIconsProps = {
 };
 
 export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
-    heldItem, isStarter, isAlpha, canGigantamax, isShiny, isN, level, party, nbrVariants = 0,
+    heldItem, isStarter, isAlpha, gameHasAlpha, canGigantamax, isShiny, isN, level, party, nbrVariants = 0,
     hasDisabledVariant, isExternal, canEvolve, attached, needSynchronize,
     isDuplicate, attachBroken, warning,
 }) => {
@@ -65,7 +66,7 @@ export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
 
         <Group pos='absolute' top={4} right={4} justify='flex-end' gap={2}>
             {isAlpha && <UIIconWrapper variant='transparent'>
-                <UIAlphaIcon />
+                <UIAlphaIcon gameHasAlpha={gameHasAlpha} />
             </UIIconWrapper>}
 
             {isShiny && <UIIconWrapper variant='transparent'>

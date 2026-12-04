@@ -39,6 +39,8 @@ export const DetailsMain: React.FC = () => {
     if (!pkm)
         return null;
 
+    const gameHasAlpha = staticData.versions[ pkm.contextVersion ]?.hasAlpha;
+
     const staticForms = staticData.species[ pkm.species ]?.forms[ pkm.context ];
     const formObj = staticForms?.[ pkm.form ] ?? staticForms?.[ 0 ];
     const speciesName = formObj?.name ?? '';
@@ -53,6 +55,7 @@ export const DetailsMain: React.FC = () => {
         isEnabled={pkm.isEnabled}
         isShiny={pkm.isShiny}
         isAlpha={pkm.isAlpha}
+        gameHasAlpha={gameHasAlpha}
         canGigantamax={pkm.canGigantamax}
         isN={pkm.nSparkle}
         types={pkm.types.map(type => <TypeItem key={type} type={type} />)}

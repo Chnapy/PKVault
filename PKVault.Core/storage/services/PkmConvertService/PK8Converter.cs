@@ -46,6 +46,10 @@ public class PK8Converter(PKMConverterUtils utils)
         pk8.CopyRibbonSetCommon6(pk9);
         pk8.CopyRibbonSetMemory6(pk9);
         pk8.CopyRibbonSetCommon7(pk9);
+        pk8.CopyRibbonSetCommon8(pk9);
+        pk8.CopyRibbonSetMark8(pk9);
+        pk8.CopyRibbonSetCommon9(pk9);
+        pk8.CopyRibbonSetMark9(pk9);
 
         utils.CopyHeldItemFrom(pk9, pk8.HeldItem, pk8.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 
@@ -95,6 +99,10 @@ public class PK8Converter(PKMConverterUtils utils)
         pk8.CopyRibbonSetCommon6(pb8);
         pk8.CopyRibbonSetMemory6(pb8);
         pk8.CopyRibbonSetCommon7(pb8);
+        pk8.CopyRibbonSetCommon8(pb8);
+        pk8.CopyRibbonSetMark8(pb8);
+        pk8.CopyRibbonSetCommon9(pb8);
+        pk8.CopyRibbonSetMark9(pb8);
 
         utils.CopyHeldItemFrom(pb8, pk8.HeldItem, pk8.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 
@@ -158,6 +166,15 @@ public class PK8Converter(PKMConverterUtils utils)
         pk8.CopyRibbonSetCommon6(pa8);
         pk8.CopyRibbonSetMemory6(pa8);
         pk8.CopyRibbonSetCommon7(pa8);
+        pk8.CopyRibbonSetCommon8(pa8);
+        pk8.CopyRibbonSetMark8(pa8);
+        pk8.CopyRibbonSetCommon9(pa8);
+        pk8.CopyRibbonSetMark9(pa8);
+
+        if (pk8.RibbonMarkAlpha)
+        {
+            pa8.RibbonMarkAlpha = false;
+        }
 
         utils.FixAbility(pa8, ctx);
 
@@ -253,6 +270,10 @@ public class PK8Converter(PKMConverterUtils utils)
         pb8.CopyRibbonSetCommon6(pk8);
         pb8.CopyRibbonSetMemory6(pk8);
         pb8.CopyRibbonSetCommon7(pk8);
+        pb8.CopyRibbonSetCommon8(pk8);
+        pb8.CopyRibbonSetMark8(pk8);
+        pb8.CopyRibbonSetCommon9(pk8);
+        pb8.CopyRibbonSetMark9(pk8);
 
         utils.CopyHeldItemFrom(pk8, pb8.HeldItem, pb8.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 
@@ -277,7 +298,7 @@ public class PK8Converter(PKMConverterUtils utils)
         var pk8 = new PK8()
         {
             Version = pa8.Version,
-            MetLocation = 30001,
+            MetLocation = pa8.MetLocation,
             MetDate = pa8.MetDate ?? EncounterDate.GetDateSwitch(),
             MetLevel = pa8.MetLevel,
             Ability = pa8.Ability,
@@ -304,6 +325,15 @@ public class PK8Converter(PKMConverterUtils utils)
         pa8.CopyRibbonSetCommon6(pk8);
         pa8.CopyRibbonSetMemory6(pk8);
         pa8.CopyRibbonSetCommon7(pk8);
+        pa8.CopyRibbonSetCommon8(pk8);
+        pa8.CopyRibbonSetMark8(pk8);
+        pa8.CopyRibbonSetCommon9(pk8);
+        pa8.CopyRibbonSetMark9(pk8);
+
+        if (pa8.IsAlpha)
+        {
+            pk8.RibbonMarkAlpha = true;
+        }
 
         utils.CopyHeldItemFrom(pk8, pa8.HeldItem, pa8.Context.GetSingleGameVersion(), ctx.TargetSave?.Version);
 

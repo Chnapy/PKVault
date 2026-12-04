@@ -209,6 +209,7 @@ public class ImmutablePKM(PKM Pkm, PKMLoadError? loadError = null)
 
     public bool IsShadow => Pkm is IShadowCapture pkmShadow && pkmShadow.IsShadow;
     public bool IsAlpha => Pkm is IAlpha pka && pka.IsAlpha;
+    public bool IsAlphaLike => IsAlpha || (Pkm is IRibbonSetMark9 pkmMark9 && pkmMark9.RibbonMarkAlpha);
     public bool IsNoble => Pkm is INoble pkn && pkn.IsNoble;
     public bool NSparkle => Pkm is PK5 pk5 && pk5.NSparkle;
     public bool CanGigantamax => Pkm is IGigantamaxReadOnly pkg && pkg.CanGigantamax;
