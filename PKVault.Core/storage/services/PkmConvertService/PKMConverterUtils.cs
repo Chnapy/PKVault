@@ -38,6 +38,48 @@ public class PKMConverterUtils
         FixRegionLegality(pkm, ctx);
         FixMemories(pkm);
         FixHeldItemLegality(pkm, ctx);
+        FixScale(pkm, ctx);
+    }
+
+    private void FixScale(PKM pkm, ConvertContext ctx)
+    {
+        CheckResult FindInvalidResult(LegalityCheckResultCode code)
+        {
+            var la = LegalityAnalysisService.GetLegalitySafeRaw(new(pkm), ctx.TargetSave);
+            if (la.Valid)
+                return default;
+
+            return la.Results.FirstOrDefault(r => !r.Valid && r.Result == code);
+        }
+
+        if (pkm is IScaledSize3 pkmScale)
+        {
+            var invalidScale = FindInvalidResult(LegalityCheckResultCode.StatIncorrectScaleValue_0);
+
+            if (invalidScale != default)
+            {
+                pkmScale.Scale = (byte)invalidScale.Value;
+            }
+        }
+
+        if (pkm is IScaledSize pkmSize)
+        {
+            // height check can be influenced by scale
+            var invalidHeight = FindInvalidResult(LegalityCheckResultCode.StatIncorrectHeightValue_0);
+
+            if (invalidHeight != default)
+            {
+                pkmSize.HeightScalar = (byte)invalidHeight.Value;
+            }
+
+            // weight check can be influenced by height
+            var invalidWeight = FindInvalidResult(LegalityCheckResultCode.StatIncorrectWeightValue_0);
+
+            if (invalidWeight != default)
+            {
+                pkmSize.WeightScalar = (byte)invalidWeight.Value;
+            }
+        }
     }
 
     private void FixMemories(PKM pkm)
