@@ -3548,6 +3548,10 @@
             "type": "integer",
             "format": "int32"
           },
+          "maxCount": {
+            "type": "integer",
+            "format": "int32"
+          },
           "boxId": {
             "type": "integer",
             "format": "int32"
@@ -4891,6 +4895,10 @@
           },
           "targetPkmId": {
             "type": "string"
+          },
+          "diff": {
+            "type": "integer",
+            "format": "int32"
           }
         }
       },
@@ -4920,6 +4928,10 @@
           },
           "bankId": {
             "type": "string"
+          },
+          "diff": {
+            "type": "integer",
+            "format": "int32"
           }
         }
       },

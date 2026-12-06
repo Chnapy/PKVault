@@ -45,6 +45,6 @@ export type MoveStore<P> = {
 };
 
 export const createMoveStore = <P>(initialState?: MoveState<P>) => create<MoveStore<P>>()((set) => ({
-    state: initialState ?? { status: 'idle' },
+    state: initialState ?? { status: 'idle', quantity: 1 },
     dispatch: (action) => set(s => ({ state: moveReducer(s.state, action) })),
 }));

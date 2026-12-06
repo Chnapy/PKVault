@@ -2,13 +2,13 @@ import { useGesture } from '@use-gesture/react';
 import React from 'react';
 import { useSelectContextNullable } from '../../select/context/use-select-context';
 import { MoveControlsGlobals } from '../components/move-controls-global';
-import type { MoveSource, MoveState, MoveStateLoading } from '../state/move-state';
+import type { MoveQuantityValue, MoveSource, MoveState, MoveStateLoading } from '../state/move-state';
 import { createMoveStore, moveContext, type MoveContext, type MovePositions, type MoveTargetInput, type MoveTargetOutput } from './move-context';
 
 export type MoveProviderProps<C, P> = Pick<MoveContext<C, P>, 'moveContainerId' | 'getContainerHash' | 'getContainerValue' | 'useFilterStartDragIds' | 'dragStartComputeSlotStates'> & {
     initialState?: MoveState<P>;
     getTargetAllPositions: (source: MoveSource<P>, target: MoveTargetInput<C>) => Record<string, number>;
-    onDrop: (source: MoveSource<P>, target: MoveTargetOutput<C>) => Promise<unknown>;
+    onDrop: (source: MoveSource<P>, target: MoveTargetOutput<C>, quantity: MoveQuantityValue) => Promise<unknown>;
     children: React.ReactNode;
 };
 
@@ -59,7 +59,7 @@ export const MoveProvider = function <C, P>({
                 targetId: state.target.targetId,
             };
 
-            await onDropSuccess(state.source, targetOutput)
+            await onDropSuccess(state.source, targetOutput, state.quantity)
                 // unselect all, if was moved
                 .then(() => {
                     const selectState = selectCtx?.useSelectStore.getState();

@@ -11,6 +11,7 @@ export const moveReducer = <P>(state: MoveState<P>, action: MoveAction): MoveSta
                 source: action.source as MoveSource<P>,
                 trigger: action.trigger,
                 slotsStates: action.slotsStates,
+                quantity: state.quantity,
             };
 
         case 'UPDATE_FOCUS':
@@ -23,14 +24,34 @@ export const moveReducer = <P>(state: MoveState<P>, action: MoveAction): MoveSta
 
         case 'DROP':
             if (state.status !== 'dragging') return state;
-            return { status: 'loading', source: state.source, target: { ...action.target } };
+
+            return {
+                status: 'loading',
+                source: state.source,
+                target: { ...action.target },
+                quantity: state.quantity,
+            };
 
         case 'COMPLETE':
             if (state.status !== 'loading') return state;
-            return { status: 'idle' };
+
+            return {
+                status: 'idle',
+                quantity: state.quantity,
+            };
 
         case 'CANCEL':
             if (state.status !== 'dragging') return state;
-            return { status: 'idle' };
+
+            return {
+                status: 'idle',
+                quantity: state.quantity,
+            };
+
+        case 'UPDATE_QUANTITY':
+            return {
+                ...state,
+                quantity: action.quantity,
+            };
     }
 };

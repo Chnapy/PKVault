@@ -9,8 +9,9 @@ public interface ISaveInventoryLoader
 
     public Dictionary<string, InventoryItemDTO> GetAllDtos();
     public InventoryItemDTO? GetDto(string id);
-    public InventoryItemDTO DecrementItemCount(string id);
-    public InventoryItemDTO IncrementItemCount(InventoryType type, int srcItem, GameVersion srcVersion);
+    public InventoryItemDTO DecrementItemCount(string id, int diff);
+    public InventoryItemDTO IncrementItemCount(InventoryType type, int srcItem, GameVersion srcVersion, int diff);
+    public (int Count, int? MaxCount) GetItemCount(InventoryType type, int srcItem, GameVersion srcVersion);
 }
 
 public class SaveInventoryLoader(SaveWrapper save, ISettingsService settingsService, PKMConverterUtils pkmConverterUtils) : ISaveInventoryLoader
@@ -45,6 +46,7 @@ public class SaveInventoryLoader(SaveWrapper save, ISettingsService settingsServ
                     Type: pouch.Type,
                     Version: GameVersionUtil.GetSingleVersion(save.Version),
                     Count: item.Count,
+                    MaxCount: pouch.MaxCount,
                     BoxId: SaveBoxLoader.GetInventoryBoxId(pouch.Type),
                     BoxSlot: currentSlot,
                     InventorySlot: i,
@@ -55,37 +57,49 @@ public class SaveInventoryLoader(SaveWrapper save, ISettingsService settingsServ
         }).ToDictionary(item => item.Id);
     }
 
-    public InventoryItemDTO DecrementItemCount(string id)
+    public InventoryItemDTO DecrementItemCount(string id, int diff)
     {
         var dto = GetDto(id);
-        ArgumentNullException.ThrowIfNull(dto);
+        ArgumentNullException.ThrowIfNull(dto, id);
 
-        WriteItem(dto.Type, dto.InventorySlot, count => count - 1);
+        WriteItem(dto.Type, dto.InventorySlot, count => count - diff);
 
         var dto2 = GetDto(id);
 
         return dto2 ?? dto;
     }
 
-    public InventoryItemDTO IncrementItemCount(InventoryType type, int srcItem, GameVersion srcVersion)
+    public InventoryItemDTO IncrementItemCount(InventoryType type, int srcItem, GameVersion srcVersion, int diff)
     {
         var convertedItem = pkmConverterUtils.ConvertHeldItemRequired(srcItem, srcVersion, [save.Version], held: false);
 
-        WriteItem(type, convertedItem.Item, count => count + 1);
+        WriteItem(type, convertedItem.Item, count => count + diff);
 
         var dto = GetAllDtos().Values.First(dto => dto.Item == convertedItem.Item);
         return dto;
     }
 
+    public (int Count, int? MaxCount) GetItemCount(InventoryType type, int srcItem, GameVersion srcVersion)
+    {
+        var convertedItem = pkmConverterUtils.ConvertHeldItemRequired(srcItem, srcVersion, [save.Version], held: false);
+
+        var pouch = GetPouch(type, convertedItem.Item);
+
+        var dto = GetAllDtos().Values.FirstOrDefault(dto => dto.Item == convertedItem.Item);
+        if (dto == default)
+        {
+            return (0, pouch.MaxCount);
+        }
+
+        if (dto.Count == dto.MaxCount && pouch.Items.Any(item => item.Index == 0))
+            return (0, dto.MaxCount);
+
+        return (dto.Count, dto.MaxCount);
+    }
+
     private void WriteItem(InventoryType type, ushort item, Func<int, int> countFn)
     {
-        var targetPouch = Inventory.Pouches.FirstOrDefault(p => p.Type == type);
-        var pouch = targetPouch;
-
-        if (pouch == null || !pouch.GetAllItems().Contains(item))
-            pouch = Inventory.Pouches.FirstOrDefault(p => p.GetAllItems().Contains(item));
-
-        pouch ??= targetPouch ?? Inventory.Pouches[0];
+        var pouch = GetPouch(type, item);
 
         for (var i = 0; i < pouch.Items.Length; i++)
         {
@@ -102,6 +116,19 @@ public class SaveInventoryLoader(SaveWrapper save, ISettingsService settingsServ
         }
 
         throw new ArgumentException($"No enough space in save inventory, type={type} item={item} items.count={pouch.Items.Length}");
+    }
+
+    private InventoryPouch GetPouch(InventoryType type, ushort item)
+    {
+        var targetPouch = Inventory.Pouches.FirstOrDefault(p => p.Type == type);
+        var pouch = targetPouch;
+
+        if (pouch == null || !pouch.GetAllItems().Contains(item))
+            pouch = Inventory.Pouches.FirstOrDefault(p => p.GetAllItems().Contains(item));
+
+        pouch ??= targetPouch ?? Inventory.Pouches[0];
+
+        return pouch;
     }
 
     private void WriteItem(InventoryType type, int slot, Func<int, int> countFn)

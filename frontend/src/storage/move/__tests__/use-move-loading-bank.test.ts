@@ -36,6 +36,7 @@ describe('use-move-loading-bank', () => {
                         targetPosition: -1,
                         targetId: undefined,
                     },
+                    quantity: 1,
                 },
             }
         );
@@ -69,6 +70,7 @@ describe('use-move-loading-bank', () => {
                         targetPosition: -1,
                         targetId: undefined,
                     },
+                    quantity: 1,
                 },
             }
         );
