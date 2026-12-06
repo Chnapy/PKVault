@@ -9,6 +9,7 @@ public record InventoryItemDTO(
     InventoryType Type,
     GameVersion Version,
     int Count,
+    int? MaxCount,
     int BoxId,
     int BoxSlot,
     int InventorySlot,

@@ -1,4 +1,5 @@
 using PKHeX.Core;
+using Serilog;
 
 namespace PKVault.Core;
 
@@ -7,7 +8,8 @@ public record MoveItemActionInput(
     string[] sourcePkmIds, string[] sourceItemIds,
 
     uint? targetSaveId, string targetBoxId,
-    string? targetPkmId);
+    string? targetPkmId,
+    int? diff);
 
 public class MoveItemAction(
     IPkmVariantLoader pkmVariantLoader, ISavesLoadersService savesLoadersService,
@@ -29,6 +31,9 @@ public class MoveItemAction(
         if (input.targetPkmId == null && input.targetSaveId == null && input.targetBoxId == null)
             throw new ArgumentException($"Cannot move items with no targets");
 
+        if (input.sourceItemIds.Length > 0 && input.targetPkmId == null && input.diff == null)
+            throw new ArgumentException($"Cannot move items between inventories with no diff value");
+
         var targetBoxId = int.Parse(input.targetBoxId);
         var sourceBoxId = int.Parse(input.sourceBoxId);
 
@@ -38,8 +43,8 @@ public class MoveItemAction(
         if (input.sourcePkmIds.Length > 0 && input.targetPkmId != null)
             return await PkmToPkm(input.sourceSaveId, input.sourcePkmIds.First(), input.targetSaveId, input.targetPkmId, flags);
 
-        if (input.sourceItemIds.Length > 0 && input.targetPkmId == null)
-            return await InventoryToInventory(input.sourceSaveId, input.sourceItemIds, input.targetSaveId, targetBoxId, flags);
+        if (input.sourceItemIds.Length > 0 && input.targetPkmId == null && input.diff != null)
+            return await InventoryToInventory(input.sourceSaveId, input.sourceItemIds, input.targetSaveId, targetBoxId, (int)input.diff, flags);
 
         if (input.sourcePkmIds.Length > 0 && input.targetPkmId == null)
             return await PkmToInventory(input.sourceSaveId, input.sourcePkmIds, input.targetSaveId, targetBoxId, flags);
@@ -53,7 +58,7 @@ public class MoveItemAction(
         DataUpdateFlags flags
     )
     {
-        var item = await DecrementInventoryItemCount(sourceSaveId, sourceItemId, flags);
+        var item = await DecrementInventoryItemCount(sourceSaveId, sourceItemId, 1, flags);
 
         if (targetSaveId != null)
         {
@@ -82,7 +87,7 @@ public class MoveItemAction(
 
             if (saveTargetPkmPreviousItem > 0)
             {
-                await IncrementInventoryItemCount(sourceSaveId, sourceBoxId, saveTargetPkmPreviousItem, targetSaveLoader.Save.Version, flags);
+                await IncrementInventoryItemCount(sourceSaveId, sourceBoxId, saveTargetPkmPreviousItem, targetSaveLoader.Save.Version, 1, flags);
             }
 
             return new(
@@ -116,7 +121,7 @@ public class MoveItemAction(
         if (variantTargetPkmPreviousItem > 0)
         {
             var box = await boxLoader.GetEntityRequired(variant.BoxId);
-            await IncrementInventoryItemCount(sourceSaveId, box.IdInt, variantTargetPkmPreviousItem, variantConvertedHeldItem.Version, flags);
+            await IncrementInventoryItemCount(sourceSaveId, box.IdInt, variantTargetPkmPreviousItem, variantConvertedHeldItem.Version, 1, flags);
         }
 
         return new(
@@ -213,13 +218,39 @@ public class MoveItemAction(
     public async Task<DataActionPayload> InventoryToInventory(
         uint? sourceSaveId, string[] sourceItemIds,
         uint? targetSaveId, int targetBoxId,
+        int diff,
         DataUpdateFlags flags
     )
     {
-        var items = await DecrementInventoryItemCount(sourceSaveId, sourceItemIds, flags);
-        var firstItem = items.First();
+        var decrementItems = await GetInventoryItems(sourceSaveId, sourceItemIds);
+        var firstItem = decrementItems.First();
+        var incrementItemsCounts = await GetInventoryItemsCounts(targetSaveId, targetBoxId, decrementItems.Select(i => (i.Item, i.Version)).ToArray());
 
-        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), flags);
+        int[] possibleDiffs = [
+            diff,
+            decrementItems.Min(item => item.Count),
+            incrementItemsCounts.Min(item => (item.MaxCount ?? int.MaxValue) - item.Count),
+        ];
+
+        diff = possibleDiffs.Min();
+
+        if (diff <= 0)
+        {
+            Log.Warning($"Cannot move items, probably because target has its stack already full:"
+                + $" sourceSaveId={sourceSaveId} itemIds={string.Join(", ", sourceItemIds)} targetSaveId={targetSaveId} targetBoxId={targetBoxId}");
+            return new(
+                type: DataActionType.MOVE_ITEM,
+                parameters: [
+                    firstItem.Item, firstItem.Version,
+                    sourceSaveId == null ? null : firstItem.Version, null,
+                    null, null,
+                ]
+            );
+        }
+
+        var items = await DecrementInventoryItemCount(sourceSaveId, sourceItemIds, diff, flags);
+
+        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), diff, flags);
 
         return new(
             type: DataActionType.MOVE_ITEM,
@@ -240,7 +271,7 @@ public class MoveItemAction(
         var items = await PickPkmItem(sourceSaveId, sourcePkmIds, flags);
         var firstItem = items.First();
 
-        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), flags);
+        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), 1, flags);
 
         return new(
             type: DataActionType.MOVE_ITEM,
@@ -252,42 +283,42 @@ public class MoveItemAction(
         );
     }
 
-    private async Task<InventoryItemDTO> IncrementInventoryItemCount(uint? saveId, int boxId, ushort srcItem, GameVersion srcVersion, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO> IncrementInventoryItemCount(uint? saveId, int boxId, ushort srcItem, GameVersion srcVersion, int diff, DataUpdateFlags flags)
     {
-        return (await IncrementInventoryItemCount(saveId, boxId, [(srcItem, srcVersion)], flags)).First();
+        return (await IncrementInventoryItemCount(saveId, boxId, [(srcItem, srcVersion)], diff, flags)).First();
     }
 
-    private async Task<InventoryItemDTO[]> IncrementInventoryItemCount(uint? saveId, int boxId, (ushort Item, GameVersion Version)[] srcItems, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO[]> IncrementInventoryItemCount(uint? saveId, int boxId, (ushort Item, GameVersion Version)[] srcItems, int diff, DataUpdateFlags flags)
     {
         if (saveId == null)
         {
             List<InventoryItemDTO> items = [];
             foreach (var (item, version) in srcItems)
-                items.Add(await inventoryLoader.IncrementItemCount(item, version, boxId));
+                items.Add(await inventoryLoader.IncrementItemCount(item, version, boxId, diff));
             return items.ToArray();
         }
 
         var saveLoader = savesLoadersService.GetLoadersRequired((uint)saveId);
-        var box = saveLoader.Boxes.GetDto(boxId.ToString()!);
+        var box = saveLoader.Boxes.GetDto(boxId.ToString());
         ArgumentNullException.ThrowIfNull(box?.InventoryType);
 
         flags.Saves.UseSave((uint)saveId).SaveInventoryItems = true;
 
-        return srcItems.Select(item => saveLoader.Inventory.IncrementItemCount((InventoryType)box.InventoryType, item.Item, item.Version)).ToArray();
+        return srcItems.Select(item => saveLoader.Inventory.IncrementItemCount((InventoryType)box.InventoryType, item.Item, item.Version, diff)).ToArray();
     }
 
-    private async Task<InventoryItemDTO> DecrementInventoryItemCount(uint? saveId, string itemId, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO> DecrementInventoryItemCount(uint? saveId, string itemId, int diff, DataUpdateFlags flags)
     {
-        return (await DecrementInventoryItemCount(saveId, [itemId], flags)).First();
+        return (await DecrementInventoryItemCount(saveId, [itemId], diff, flags)).First();
     }
 
-    private async Task<InventoryItemDTO[]> DecrementInventoryItemCount(uint? saveId, string[] itemIds, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO[]> DecrementInventoryItemCount(uint? saveId, string[] itemIds, int diff, DataUpdateFlags flags)
     {
         if (saveId == null)
         {
             List<InventoryItemDTO> items = [];
             foreach (var itemId in itemIds)
-                items.Add(await inventoryLoader.DecrementItemCount(itemId));
+                items.Add(await inventoryLoader.DecrementItemCount(itemId, diff));
             return items.ToArray();
         }
 
@@ -295,7 +326,39 @@ public class MoveItemAction(
 
         flags.Saves.UseSave((uint)saveId).SaveInventoryItems = true;
 
-        return itemIds.Select(saveLoader.Inventory.DecrementItemCount).ToArray();
+        return itemIds.Select(id => saveLoader.Inventory.DecrementItemCount(id, diff)).ToArray();
+    }
+
+    private async Task<InventoryItemDTO[]> GetInventoryItems(uint? saveId, string[] itemIds)
+    {
+        if (saveId == null)
+        {
+            List<InventoryItemDTO> items = [];
+            foreach (var itemId in itemIds)
+                items.Add((await inventoryLoader.GetDto(itemId))!);
+            return items.ToArray();
+        }
+
+        var saveLoader = savesLoadersService.GetLoadersRequired((uint)saveId);
+
+        return itemIds.Select(id => saveLoader.Inventory.GetDto(id)!).ToArray();
+    }
+
+    private async Task<(int Count, int? MaxCount)[]> GetInventoryItemsCounts(uint? saveId, int boxId, (ushort Item, GameVersion Version)[] srcItems)
+    {
+        if (saveId == null)
+        {
+            List<(int Count, int? MaxCount)> items = [];
+            foreach (var (item, version) in srcItems)
+                items.Add(await inventoryLoader.GetItemCount(item, version, boxId));
+            return items.ToArray();
+        }
+
+        var saveLoader = savesLoadersService.GetLoadersRequired((uint)saveId);
+        var box = saveLoader.Boxes.GetDto(boxId.ToString());
+        ArgumentNullException.ThrowIfNull(box?.InventoryType);
+
+        return srcItems.Select(item => saveLoader.Inventory.GetItemCount((InventoryType)box.InventoryType, item.Item, item.Version)).ToArray();
     }
 
     private async Task GivePkmItem(uint? saveId, string pkmId, int srcItem, GameVersion srcVersion, DataUpdateFlags flags)

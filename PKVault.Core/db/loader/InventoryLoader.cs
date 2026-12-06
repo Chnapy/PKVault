@@ -6,8 +6,9 @@ namespace PKVault.Core;
 public interface IInventoryLoader : IEntityLoader<InventoryItemDTO, InventoryItemEntity>
 {
     public InventoryItemDTO CreateDTO(InventoryItemEntity entity);
-    public Task<InventoryItemDTO> IncrementItemCount(ushort item, GameVersion version, int boxId);
-    public Task<InventoryItemDTO> DecrementItemCount(string itemId);
+    public Task<InventoryItemDTO> IncrementItemCount(ushort item, GameVersion version, int boxId, int diff);
+    public Task<InventoryItemDTO> DecrementItemCount(string itemId, int diff);
+    public Task<(int Count, int? MaxCount)> GetItemCount(ushort item, GameVersion version, int boxId);
     public Task<Dictionary<string, InventoryItemEntity>> GetEntitiesForBox(int boxId);
     public Task<int> GetMaxBoxSlot(int boxId);
     public Task NormalizeOrders();
@@ -51,6 +52,7 @@ public class InventoryLoader : EntityLoader<InventoryItemDTO, InventoryItemEntit
             Type: InventoryType.None,
             Version: entity.Version,
             Count: entity.Count,
+            MaxCount: null,
             BoxId: entity.BoxId,
             BoxSlot: entity.BoxSlot,
             InventorySlot: entity.BoxSlot,
@@ -80,7 +82,33 @@ public class InventoryLoader : EntityLoader<InventoryItemDTO, InventoryItemEntit
         return versionData;
     }
 
-    public async Task<InventoryItemDTO> IncrementItemCount(ushort item, GameVersion version, int boxId)
+    public async Task<InventoryItemDTO> IncrementItemCount(ushort item, GameVersion version, int boxId, int diff)
+    {
+        var entity = await GetEntityOrFallback(item, version, boxId);
+
+        var shouldBeAdded = entity.Count == 0;
+
+        entity.Count += diff;
+
+        if (shouldBeAdded)
+        {
+            await AddEntity(entity);
+        }
+        else
+        {
+            await UpdateEntity(entity);
+        }
+
+        return CreateDTO(entity);
+    }
+
+    public async Task<(int Count, int? MaxCount)> GetItemCount(ushort item, GameVersion version, int boxId)
+    {
+        var entity = await GetEntityOrFallback(item, version, boxId);
+        return (entity.Count, null);
+    }
+
+    private async Task<InventoryItemEntity> GetEntityOrFallback(ushort item, GameVersion version, int boxId)
     {
         var entity = await GetEntity(item, version, boxId);
 
@@ -104,26 +132,23 @@ public class InventoryLoader : EntityLoader<InventoryItemDTO, InventoryItemEntit
                 ItemKey = itemKey,
                 Item = item,
                 Version = version,
-                Count = 1,
+                Count = 0,
                 BoxId = boxId,
                 BoxSlot = boxSlot,
             };
-            await AddEntity(entity);
-        }
-        else
-        {
-            entity.Count++;
-            await UpdateEntity(entity);
         }
 
-        return CreateDTO(entity);
+        return entity;
     }
 
-    public async Task<InventoryItemDTO> DecrementItemCount(string itemId)
+    public async Task<InventoryItemDTO> DecrementItemCount(string itemId, int diff)
     {
         var entity = await GetEntityRequired(itemId);
 
-        entity.Count--;
+        if (diff > entity.Count)
+            throw new ArgumentException($"InventoryItem Count cannot be less than 0, entity.Count={entity.Count} diff={diff}");
+
+        entity.Count -= diff;
 
         if (entity.Count <= 0)
             await DeleteEntity(entity);
