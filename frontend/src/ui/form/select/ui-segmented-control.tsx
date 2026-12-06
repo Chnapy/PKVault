@@ -1,6 +1,6 @@
-import { Group, SegmentedControl } from '@mantine/core';
+import { Group, SegmentedControl, type SegmentedControlStylesNames } from '@mantine/core';
 import { useMergedRef } from '@mantine/hooks';
-import React from 'react';
+import React, { type CSSProperties } from 'react';
 import type { GamepadMappingsAllButton } from '../../interaction/controls/gamepad/gamepad-mapper';
 import { getControlIcon } from '../../interaction/controls/icons/get-control-icon';
 import { useControlsCurrentType } from '../../interaction/controls/use-controls-current-type';
@@ -118,14 +118,17 @@ export const UISegmentedControl = function <V extends string = string>({ name, c
                 overflow: 'auto',
             }}
             styles={{
+                ...rest.styles,
                 label: {
                     height: '100%',
                     display: 'flex',
                     justifyContent: 'center',
                     alignItems: 'center',
+                    ...(rest.styles as Record<SegmentedControlStylesNames, CSSProperties> | undefined)?.label,
                 },
                 innerLabel: {
                     display: 'inline-flex',
+                    ...(rest.styles as Record<SegmentedControlStylesNames, CSSProperties> | undefined)?.innerLabel,
                 },
             }}
         />

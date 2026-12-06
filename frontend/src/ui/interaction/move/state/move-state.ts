@@ -26,21 +26,25 @@ export type DraggingSlotsStates = {
     items: Record<string, SlotsStates>;
 };
 
+export type MoveQuantityValue = 1 | 10 | 100;
+
 export type MoveStateDragging<P> = {
     status: 'dragging';
     trigger: DraggingTrigger;
     source: MoveSource<P>;
     slotsStates: DraggingSlotsStates;
+    quantity: MoveQuantityValue;
 };
 
 export type MoveStateLoading<P> = {
     status: 'loading';
     source: MoveSource<P>;
     target: MoveTarget;
+    quantity: MoveQuantityValue;
 };
 
 export type MoveState<P> =
-    | { status: 'idle' }
+    | { status: 'idle'; quantity: MoveQuantityValue }
     | MoveStateDragging<P>
     | MoveStateLoading<P>;
 
@@ -62,4 +66,8 @@ export type MoveAction =
         };
     }
     | { type: 'COMPLETE' }
-    | { type: 'CANCEL' };
+    | { type: 'CANCEL' }
+    | {
+        type: 'UPDATE_QUANTITY';
+        quantity: MoveQuantityValue;
+    };

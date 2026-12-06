@@ -1,11 +1,26 @@
 import React from 'react';
 import { usePkmIndex } from '../../../data/hooks/use-pkm-index';
+import { useMoveContext } from '../../../ui/interaction/move/context/use-move-context';
+import type { MoveQuantityValue } from '../../../ui/interaction/move/state/move-state';
 import { UIStoragePanelFooter } from '../../../ui/storage/storage-panel/ui-storage-panel-footer';
 import { useCurrentStorageWithFallback } from '../hooks/use-current-storage-with-fallback';
+import { useStorageMode } from '../../../ui/inventory/context/storage-mode-context';
 
-export const StoragePanelFooter: React.FC = () => {
+export const StoragePanelFooter: React.FC<{ isInventory?: boolean }> = ({ isInventory }) => {
     const storage = useCurrentStorageWithFallback();
     const { saveId = null, boxId, box } = storage.data ?? {};
+
+    const storageMode = useStorageMode().state;
+    const isInventoryMode = storageMode === 'inventory' && isInventory;
+
+    const { useMoveStore } = useMoveContext();
+    const itemsQuantity = useMoveStore(s => isInventoryMode ? s.state.quantity : undefined);
+    const onItemsQuantityChange = isInventoryMode
+        ? (quantity: MoveQuantityValue) => useMoveStore.getState().dispatch({
+            type: 'UPDATE_QUANTITY',
+            quantity,
+        })
+        : undefined;
 
     // console.log('render box list ' + saveId);
 
@@ -23,5 +38,7 @@ export const StoragePanelFooter: React.FC = () => {
         boxSize={box?.slotCount ?? 0}
         pkmCount={pkmCountQuery.data ?? 0}
         pkmTotalCount={pkmTotalCountQuery.data ?? 0}
+        itemsQuantity={itemsQuantity}
+        onItemsQuantityChange={onItemsQuantityChange}
     />;
 };

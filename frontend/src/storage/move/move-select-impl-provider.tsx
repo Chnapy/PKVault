@@ -55,7 +55,7 @@ const useOnDrop = (): MoveProviderProps<MoveContainerValue, MoveParams>[ 'onDrop
 
     const { useStorageModeStore } = useStorageModeContext();
 
-    return React.useCallback(async (source, target) => {
+    return React.useCallback(async (source, target, quantity) => {
         const sourceContainer = containerFns.getContainerValue(source.containerId);
 
         const storageMode = useStorageModeStore.getState().state;
@@ -82,6 +82,7 @@ const useOnDrop = (): MoveProviderProps<MoveContainerValue, MoveParams>[ 'onDrop
                                 sourceItemIds,
                                 sourcePkmIds,
                                 bankId: target.targetContainer.bankId,
+                                diff: quantity,
                             });
                             updateCacheMutationResponse(queryClient, response);
                         } catch (err) {
@@ -104,6 +105,7 @@ const useOnDrop = (): MoveProviderProps<MoveContainerValue, MoveParams>[ 'onDrop
                                 targetSaveId: target.targetContainer.saveId,
                                 targetBoxId: target.targetContainer.boxId,
                                 targetPkmId: targetPkmId,
+                                diff: quantity,
                             });
                             updateCacheMutationResponse(queryClient, response);
                         } catch (err) {

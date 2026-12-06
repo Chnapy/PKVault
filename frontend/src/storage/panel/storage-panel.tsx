@@ -43,6 +43,8 @@ export const StoragePanel: React.FC<PopoverTargetChildProps> = (popoverProps) =>
 
     // console.log('render panel')
 
+    const isInventory = hasStorage && box?.type === BoxType.Inventory;
+
     return <UIStoragePanel
         gameTabs={<StoragePanelGameList
         />}
@@ -50,12 +52,12 @@ export const StoragePanel: React.FC<PopoverTargetChildProps> = (popoverProps) =>
             <StoragePanelBoxList />
             {saveId && <StorageBoxBackgroundsPrefetch saveId={saveId} />}
         </>}
-        footer={hasStorage && <StoragePanelFooter />}
+        footer={hasStorage && <StoragePanelFooter isInventory={isInventory} />}
         backgroundImageUrl={backgroundImageUrl}
         {...popoverProps}
     >
         {hasStorage && box && (
-            box.type === BoxType.Inventory
+            isInventory
                 ? <StoragePanelInventoryItems />
                 : <StoragePanelItems />
         )}
