@@ -78,8 +78,12 @@ export const renderDroppable = async ({ source, target, initialState }: RenderDr
                         targetId: target.id,
                         targetAllPositions: {},
                     },
+                    quantity: 1,
                 }
-                : { status: 'idle' },
+                : {
+                    status: 'idle',
+                    quantity: 1,
+                },
         },
         source.ids.length > 1
             ? {

@@ -39,6 +39,7 @@ describe('use-move-loading', () => {
                             sourceId: 'canMove',
                             ids: new Set([ 'canMove' ]),
                         },
+                        quantity: 1,
                         slotsStates: { rootItems: {}, items: {} },
                     },
                 }
@@ -73,6 +74,7 @@ describe('use-move-loading', () => {
                             targetPosition: 2,
                             targetId: undefined,
                         },
+                        quantity: 1,
                     },
                 }
             );
@@ -101,6 +103,7 @@ describe('use-move-loading', () => {
                             sourceId: 'canMove',
                             ids: new Set([ 'canMove' ]),
                         },
+                        quantity: 1,
                         slotsStates: { rootItems: {}, items: {} },
                     },
                 }
@@ -137,6 +140,7 @@ describe('use-move-loading', () => {
                             targetPosition: 2,
                             targetId: undefined,
                         },
+                        quantity: 1,
                     },
                 }
             );
