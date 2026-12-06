@@ -32,6 +32,7 @@ export const UIStoragePanelFooter: React.FC<UIStoragePanelFooterProps> = ({ boxS
                             { value: '100', label: '100' },
                         ]}
                         onChange={(value) => onItemsQuantityChange(Number(value) as MoveQuantityValue)}
+                        color='violet'
                         size='xs'
                         styles={{
                             root: {
