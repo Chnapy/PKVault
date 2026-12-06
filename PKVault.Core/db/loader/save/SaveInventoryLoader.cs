@@ -60,7 +60,7 @@ public class SaveInventoryLoader(SaveWrapper save, ISettingsService settingsServ
     public InventoryItemDTO DecrementItemCount(string id, int diff)
     {
         var dto = GetDto(id);
-        ArgumentNullException.ThrowIfNull(dto);
+        ArgumentNullException.ThrowIfNull(dto, id);
 
         WriteItem(dto.Type, dto.InventorySlot, count => count - diff);
 

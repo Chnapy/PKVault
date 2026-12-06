@@ -226,18 +226,32 @@ public class MoveItemAction(
         var firstItem = decrementItems.First();
         var incrementItemsCounts = await GetInventoryItemsCounts(targetSaveId, targetBoxId, decrementItems.Select(i => (i.Item, i.Version)).ToArray());
 
-        int[] possibleDiffs = [
-            diff,
-            decrementItems.Min(item => item.Count),
-            incrementItemsCounts.Min(item => (item.MaxCount ?? int.MaxValue) - item.Count),
-        ];
-
-        diff = possibleDiffs.Min();
-
-        if (diff <= 0)
+        List<(InventoryItemDTO decrementItem, int diff)> itemsWithDiff = [];
+        for (var i = 0; i < decrementItems.Length; i++)
         {
-            Log.Warning($"Cannot move items, probably because target has its stack already full:"
-                + $" sourceSaveId={sourceSaveId} itemIds={string.Join(", ", sourceItemIds)} targetSaveId={targetSaveId} targetBoxId={targetBoxId}");
+            int[] possibleDiffs = [
+                diff,
+                decrementItems[i].Count,
+                (incrementItemsCounts[i].MaxCount ?? int.MaxValue) - incrementItemsCounts[i].Count,
+            ];
+
+            var itemDiff = possibleDiffs.Min();
+
+            if (itemDiff <= 0)
+            {
+                Log.Warning($"Cannot move all or some items, probably because target has its stack already full:"
+                    + $" index={i} sourceSaveId={sourceSaveId} itemId={sourceItemIds[i]} targetSaveId={targetSaveId} targetBoxId={targetBoxId}");
+                continue;
+            }
+
+            itemsWithDiff.Add((
+                decrementItems[i],
+                itemDiff
+            ));
+        }
+
+        if (itemsWithDiff.Count == 0)
+        {
             return new(
                 type: DataActionType.MOVE_ITEM,
                 parameters: [
@@ -248,9 +262,22 @@ public class MoveItemAction(
             );
         }
 
-        var items = await DecrementInventoryItemCount(sourceSaveId, sourceItemIds, diff, flags);
+        // order by slot (desc)
+        // required because ID is defined with slot
+        // and can be changed if a previous item is removed
+        // causing error on decrement
+        itemsWithDiff = itemsWithDiff.OrderByDescending(i => i.decrementItem.InventorySlot).ToList();
 
-        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), diff, flags);
+        var items = await DecrementInventoryItemCount(
+            sourceSaveId,
+            itemsWithDiff.Select(i => (i.decrementItem.Id, i.diff)).ToArray(),
+            flags);
+
+        var targetItems = await IncrementInventoryItemCount(
+            targetSaveId,
+            targetBoxId,
+            itemsWithDiff.Select(i => (i.decrementItem.Item, i.decrementItem.Version, i.diff)).ToArray(),
+            flags);
 
         return new(
             type: DataActionType.MOVE_ITEM,
@@ -271,7 +298,7 @@ public class MoveItemAction(
         var items = await PickPkmItem(sourceSaveId, sourcePkmIds, flags);
         var firstItem = items.First();
 
-        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version)).ToArray(), 1, flags);
+        var targetItems = await IncrementInventoryItemCount(targetSaveId, targetBoxId, items.Select(i => (i.Item, i.Version, 1)).ToArray(), flags);
 
         return new(
             type: DataActionType.MOVE_ITEM,
@@ -285,15 +312,15 @@ public class MoveItemAction(
 
     private async Task<InventoryItemDTO> IncrementInventoryItemCount(uint? saveId, int boxId, ushort srcItem, GameVersion srcVersion, int diff, DataUpdateFlags flags)
     {
-        return (await IncrementInventoryItemCount(saveId, boxId, [(srcItem, srcVersion)], diff, flags)).First();
+        return (await IncrementInventoryItemCount(saveId, boxId, [(srcItem, srcVersion, diff)], flags)).First();
     }
 
-    private async Task<InventoryItemDTO[]> IncrementInventoryItemCount(uint? saveId, int boxId, (ushort Item, GameVersion Version)[] srcItems, int diff, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO[]> IncrementInventoryItemCount(uint? saveId, int boxId, (ushort Item, GameVersion Version, int diff)[] srcItems, DataUpdateFlags flags)
     {
         if (saveId == null)
         {
             List<InventoryItemDTO> items = [];
-            foreach (var (item, version) in srcItems)
+            foreach (var (item, version, diff) in srcItems)
                 items.Add(await inventoryLoader.IncrementItemCount(item, version, boxId, diff));
             return items.ToArray();
         }
@@ -304,21 +331,21 @@ public class MoveItemAction(
 
         flags.Saves.UseSave((uint)saveId).SaveInventoryItems = true;
 
-        return srcItems.Select(item => saveLoader.Inventory.IncrementItemCount((InventoryType)box.InventoryType, item.Item, item.Version, diff)).ToArray();
+        return srcItems.Select(item => saveLoader.Inventory.IncrementItemCount((InventoryType)box.InventoryType, item.Item, item.Version, item.diff)).ToArray();
     }
 
     private async Task<InventoryItemDTO> DecrementInventoryItemCount(uint? saveId, string itemId, int diff, DataUpdateFlags flags)
     {
-        return (await DecrementInventoryItemCount(saveId, [itemId], diff, flags)).First();
+        return (await DecrementInventoryItemCount(saveId, [(itemId, diff)], flags)).First();
     }
 
-    private async Task<InventoryItemDTO[]> DecrementInventoryItemCount(uint? saveId, string[] itemIds, int diff, DataUpdateFlags flags)
+    private async Task<InventoryItemDTO[]> DecrementInventoryItemCount(uint? saveId, (string Id, int Diff)[] itemsDiffs, DataUpdateFlags flags)
     {
         if (saveId == null)
         {
             List<InventoryItemDTO> items = [];
-            foreach (var itemId in itemIds)
-                items.Add(await inventoryLoader.DecrementItemCount(itemId, diff));
+            foreach (var (Id, Diff) in itemsDiffs)
+                items.Add(await inventoryLoader.DecrementItemCount(Id, Diff));
             return items.ToArray();
         }
 
@@ -326,7 +353,7 @@ public class MoveItemAction(
 
         flags.Saves.UseSave((uint)saveId).SaveInventoryItems = true;
 
-        return itemIds.Select(id => saveLoader.Inventory.DecrementItemCount(id, diff)).ToArray();
+        return itemsDiffs.Select((item) => saveLoader.Inventory.DecrementItemCount(item.Id, item.Diff)).ToArray();
     }
 
     private async Task<InventoryItemDTO[]> GetInventoryItems(uint? saveId, string[] itemIds)
