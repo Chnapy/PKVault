@@ -50,7 +50,7 @@ public class PkmConvertService(ISettingsService settingsService, PKMConverterUti
 
         if (result.Species == 0)
         {
-            throw new Exception($"Convert failed, Species=0");
+            throw new Exception($"Convert failed, Species=0 source.species={sourcePkm.Species}/{sourcePkm.Nickname} source={sourcePkm.GetMutablePkm().GetType().Name} target={targetPkmType.Name}");
         }
 
         if (sourcePkm.Species > result.MaxSpeciesID)

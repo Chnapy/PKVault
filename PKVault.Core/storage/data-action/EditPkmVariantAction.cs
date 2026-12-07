@@ -55,6 +55,12 @@ public class EditPkmVariantAction(
         {
             var relatedPkm = await pkmVariantLoader.GetPKM(variantEntity);
 
+            var correctSpeciesForm =
+                GameVersionUtil.IsPresentInGame(pkm.Context.GetSingleGameVersion(), relatedPkm.Species, relatedPkm.GetRawForm())
+                && GameVersionUtil.IsPresentInGame(relatedPkm.Context.GetSingleGameVersion(), pkm.Species, pkm.GetRawForm());
+            if (!correctSpeciesForm)
+                continue;
+
             relatedPkm = relatedPkm.Update(targetPkm =>
             {
                 pkmSharePropertiesService.SharePropertiesTo(pkm, targetPkm, null);
