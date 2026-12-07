@@ -1,4 +1,4 @@
-import { Divider, Table } from '@mantine/core';
+import { Table } from '@mantine/core';
 import { AlertCircleIcon } from 'lucide-react';
 import React from 'react';
 import { useTranslate } from '../../translate/i18n';
@@ -17,8 +17,6 @@ export const UINotificationCard: React.FC<UINotificationCardProps> = ({
     warningsCount, errorsCount, update, pkmVariantWarnings, saveChangedWarnings, errors
 }) => {
     const { t } = useTranslate();
-
-    const hasErrorsAndWarnings = errorsCount > 0 && (warningsCount > 0 || !!update);
 
     const title = [
         warningsCount > 0 && t('notifications.warnings', { count: warningsCount }),
@@ -42,10 +40,6 @@ export const UINotificationCard: React.FC<UINotificationCardProps> = ({
 
                 {pkmVariantWarnings}
                 {saveChangedWarnings}
-
-                {hasErrorsAndWarnings && <Table.Tr><Table.Td>
-                    <Divider />
-                </Table.Td></Table.Tr>}
 
                 {errors}
             </Table.Tbody>
