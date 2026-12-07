@@ -133,6 +133,7 @@ public class SynchronizePkmAction(
                 );
 
                 var correctSpeciesForm = EvolveUtil.IsSameOrDescendantOf(evolves, variantPkm.Species, savePkm.Pkm.Species)
+                    && GameVersionUtil.IsPresentInGame(variantPkm.Context.GetSingleGameVersion(), savePkm.Pkm.Species, savePkm.Pkm.GetRawForm())
                     && versions.Any(version => GameVersionUtil.IsPresentInGame(version, savePkm.Pkm.Species, savePkm.Pkm.GetRawForm()));
                 if (!correctSpeciesForm)
                 {
@@ -191,7 +192,8 @@ public class SynchronizePkmAction(
 
             var variantPkm = await pkmVariantLoader.GetPKM(pkmVariantEntity);
 
-            var correctSpeciesForm = saveLoaders.Save.Personal.IsPresentInGame(variantPkm.Species, variantPkm.GetRawForm());
+            var correctSpeciesForm = saveLoaders.Save.Personal.IsPresentInGame(variantPkm.Species, variantPkm.GetRawForm())
+                && GameVersionUtil.IsPresentInGame(variantPkm.Context.GetSingleGameVersion(), savePkm.Pkm.Species, savePkm.Pkm.GetRawForm());
             if (!correctSpeciesForm)
             {
                 return;
