@@ -18,8 +18,7 @@ public class BoxLoader : EntityLoader<BoxDTO, BoxEntity>, IBoxLoader
 
     public static bool CanIdReceivePkm(int boxId, GameVersion version) => boxId != (int)BoxType.Inventory
         && (
-            // ZA party is unstable, moving should be disabled
-            (version != GameVersion.ZA && boxId == (int)BoxType.Party)
+            boxId == (int)BoxType.Party
             || boxId >= (int)BoxType.Box
         );
 
