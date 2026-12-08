@@ -1,6 +1,7 @@
 import { Outlet } from "@tanstack/react-router";
 import React from "react";
 import { HistoryContext } from '../context/history-context';
+import { useSettingsGet } from '../data/sdk/index.gen';
 import { useStorageGetActions } from '../data/sdk/storage/storage.gen';
 import { Header } from '../header/header';
 import { FlatpakMigrateDialog } from '../help/flatpak-migrate-dialog';
@@ -25,7 +26,10 @@ export const RootPage: React.FC = () => {
     return !itemKey || staticData.isItemCompatible(targetVersion, itemKey, false);
   }, [ staticData ]);
 
-  const hasStorageActions = !!useStorageGetActions().data?.data.length;
+  const isDemo = useSettingsGet({
+    query: { select: search => search.data.demoMode }
+  }).data ?? false;
+  const hasStorageActions = !!useStorageGetActions().data?.data.length && !isDemo;
 
   React.useEffect(() => {
     if (hasStorageActions) {
