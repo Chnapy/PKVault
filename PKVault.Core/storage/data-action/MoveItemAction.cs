@@ -266,11 +266,11 @@ public class MoveItemAction(
         // required because ID is defined with slot
         // and can be changed if a previous item is removed
         // causing error on decrement
-        itemsWithDiff = itemsWithDiff.OrderByDescending(i => i.decrementItem.InventorySlot).ToList();
+        var itemsWithDiffReversed = itemsWithDiff.OrderByDescending(i => i.decrementItem.InventorySlot).ToList();
 
         var items = await DecrementInventoryItemCount(
             sourceSaveId,
-            itemsWithDiff.Select(i => (i.decrementItem.Id, i.diff)).ToArray(),
+            itemsWithDiffReversed.Select(i => (i.decrementItem.Id, i.diff)).ToArray(),
             flags);
 
         var targetItems = await IncrementInventoryItemCount(
