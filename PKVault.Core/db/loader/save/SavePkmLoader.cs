@@ -233,7 +233,7 @@ public class SavePkmLoader(
         var party = save.GetPartyData()
         .FindAll(pkm => IsValidPKM(pkm, blank));
 
-        SetParty(party);
+        SetParty(party, forceSaveBlankPKM: true);
         NeedPartyFlush = false;
 
         // var expectedPartyChecksum = string.Join(',', party.Select(pkm => pkm.Species));
@@ -245,9 +245,24 @@ public class SavePkmLoader(
         // }
     }
 
-    private void SetParty(List<ImmutablePKM> party)
+    private void SetParty(List<ImmutablePKM> party, bool forceSaveBlankPKM = false)
     {
         var blank = GetBlankPKM();
+
+        void InsertPKM(ImmutablePKM pkm, int slot)
+        {
+            save.SetPartySlotAtIndex(pkm, slot);
+            SetDTO(CreateDTO(save, pkm, (int)BoxType.Party, slot));
+        }
+
+        void RemovePKM(int slot)
+        {
+            var pkm = forceSaveBlankPKM
+                ? save.GetBlankPKM()
+                : GetBlankPKM();
+            save.SetPartySlotAtIndex(pkm, slot);
+            RemoveDTO((int)BoxType.Party, slot);
+        }
 
         for (var slot = 0; slot < 6; slot++)
         {
@@ -256,23 +271,16 @@ public class SavePkmLoader(
                 var pkm = party[slot];
                 if (IsValidPKM(pkm, blank))
                 {
-                    save.SetPartySlotAtIndex(pkm, slot);
-                    SetDTO(
-                        CreateDTO(
-                            save, pkm, (int)BoxType.Party, slot
-                        )
-                    );
+                    InsertPKM(pkm, slot);
                 }
                 else
                 {
-                    save.SetPartySlotAtIndex(GetBlankPKM(), slot);
-                    RemoveDTO((int)BoxType.Party, slot);
+                    RemovePKM(slot);
                 }
             }
             else
             {
-                save.SetPartySlotAtIndex(GetBlankPKM(), slot);
-                RemoveDTO((int)BoxType.Party, slot);
+                RemovePKM(slot);
             }
         }
     }
