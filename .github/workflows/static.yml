@@ -6,11 +6,13 @@ on:
       - main
     paths-ignore:
       - "**/*.md"
+
   pull_request:
     branches:
       - main
     paths-ignore:
       - "**/*.md"
+
   workflow_dispatch:
 
 permissions:
@@ -21,6 +23,7 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -52,6 +55,7 @@ jobs:
             --tag tmp-convert
 
           container_id="$(docker create tmp-convert)"
+
           mkdir -p _export
           docker cp "${container_id}:/app/publish/." _export/
 
@@ -74,23 +78,30 @@ jobs:
   deploy:
     name: Deploy to Pages
     needs: build
+
     if: >-
       github.event_name != 'pull_request' &&
       github.ref == 'refs/heads/main'
+
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     permissions:
       pages: write
       id-token: write
+
     concurrency:
       group: pages-deployment
       cancel-in-progress: false
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

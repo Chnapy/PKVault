@@ -1,21 +1,17 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    
+
+    <!-- Build a Windows self-contained single-file executable. -->
     <PublishSingleFile>true</PublishSingleFile>
     <SelfContained>true</SelfContained>
     <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    
-    <PublishTrimmed>true</PublishTrimmed>
+
+    <!-- Keep all runtime-discovered ASP.NET Core / EF Core / Photino code. -->
+    <PublishTrimmed>false</PublishTrimmed>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
-
-    <!-- can be used for lib trimmed debug -->
-    <!-- <EnableTrimAnalyzer>true</EnableTrimAnalyzer> -->
-
-    <!-- hides verbose trim warnings that cannot be solved, for AspNetCore.Mvc, EF Core, and other libs -->
-    <NoWarn>IL2026;IL2037;IL2104</NoWarn>
 
     <RuntimeIdentifiers>
       win-x64;
@@ -28,20 +24,30 @@
 
     <AssemblyName>PKVault</AssemblyName>
     <ApplicationTitle>PKVault</ApplicationTitle>
-    <ApplicationId>io.github.chnapy.pkvault</ApplicationId>
-    <ApplicationIcon>Resources/wwwroot/icon.ico</ApplicationIcon>
+    <ApplicationId>com.chnapy.pkvault</ApplicationId>
+
+    <!-- This source file must exist before the project can compile. -->
+    <ApplicationIcon>Resources\wwwroot\icon.ico</ApplicationIcon>
     <Product>PKVault</Product>
     <Description>PKVault is a Pokemon storage and save manipulation tool based on PKHeX.</Description>
     <AssemblyDescription>PKVault is a Pokemon storage and save manipulation tool based on PKHeX.</AssemblyDescription>
-  </PropertyGroup>
 
-  <PropertyGroup>
+    <!-- Generates the manifest required by ManifestEmbeddedFileProvider. -->
     <GenerateEmbeddedFilesManifest>true</GenerateEmbeddedFilesManifest>
   </PropertyGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="Resources/wwwroot/**/*" />
+    <!--
+      The recovered frontend contains at least one non-C# resource
+      whose extracted filename ends in .cs. Never compile wwwroot files.
+    -->
+    <Compile Remove="Resources\wwwroot\**\*.cs" />
 
+    <!-- Embed every restored frontend file into PKVault.dll. -->
+    <EmbeddedResource Include="Resources\wwwroot\**\*" />
+  </ItemGroup>
+
+  <ItemGroup>
     <TrimmerRootDescriptor Include="linker.xml" />
   </ItemGroup>
 
@@ -55,4 +61,5 @@
   <ItemGroup>
     <ProjectReference Include="..\PKVault.Core\PKVault.Core.csproj" />
   </ItemGroup>
+
 </Project>
