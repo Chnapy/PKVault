@@ -10,6 +10,7 @@ public record SynchronizePkmActionInput(
 );
 
 public class SynchronizePkmAction(
+    IServiceProvider sp,
     StaticDataService staticDataService,
     IPkmSharePropertiesService pkmSharePropertiesService,
     IPkmVariantLoader pkmVariantLoader, ISavesLoadersService savesLoadersService
@@ -84,6 +85,8 @@ public class SynchronizePkmAction(
 
         var evolves = await staticDataService.GetStaticEvolves();
 
+        var dexService = new DexMainService(sp);
+
         async Task act(string pkmVariantId, string savePkmIdBase, string? savePkmId)
         {
             Log.Information($"Synchronize save->variant {savePkmId ?? savePkmIdBase} -> {pkmVariantId}");
@@ -141,13 +144,20 @@ public class SynchronizePkmAction(
                     continue;
                 }
 
+                var oldDexId = DexLoader.GetId(variantPkm.Species, variantPkm.Form, variantPkm.Gender);
+
                 variantPkm = variantPkm.Update(pkm =>
                 {
                     pkmSharePropertiesService.SharePropertiesTo(savePkm.Pkm, pkm, null);
                 });
 
+                var nextDexId = DexLoader.GetId(variantPkm.Species, variantPkm.Form, variantPkm.Gender);
+
                 var variantEntity = await pkmVariantLoader.GetEntityRequired(variant.Id);
                 await pkmVariantLoader.UpdateEntity(variantEntity, variantPkm);
+
+                if (nextDexId != oldDexId)
+                    await dexService.EnablePKM(variantPkm);
             }
         }
 

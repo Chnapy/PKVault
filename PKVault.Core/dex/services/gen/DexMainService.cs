@@ -119,8 +119,7 @@ public class DexMainService(
         bool createOnly
     )
     {
-        using var scope = sp.CreateScope();
-        var dexLoader = scope.ServiceProvider.GetRequiredService<IDexLoader>();
+        var dexLoader = sp.GetRequiredService<IDexLoader>();
 
         var id = DexLoader.GetId(species, form, gender);
 
