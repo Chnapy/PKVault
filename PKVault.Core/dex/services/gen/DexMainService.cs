@@ -5,6 +5,7 @@ using Serilog;
 namespace PKVault.Core;
 
 public class DexMainService(
+    // scoped !
     IServiceProvider sp
 ) : DexGenService(FakeSaveFile.Default)
 {
@@ -12,11 +13,9 @@ public class DexMainService(
     {
         using var _ = Log.Logger.Time($"DexMainService.UpdateDexWithSave");
 
-        using var scope = sp.CreateScope();
-
-        var dexService = scope.ServiceProvider.GetRequiredService<DexService>();
-        var pkmVariantLoader = scope.ServiceProvider.GetRequiredService<IPkmVariantLoader>();
-        var dexLoader = scope.ServiceProvider.GetRequiredService<IDexLoader>();
+        var dexService = sp.GetRequiredService<DexService>();
+        var pkmVariantLoader = sp.GetRequiredService<IPkmVariantLoader>();
+        var dexLoader = sp.GetRequiredService<IDexLoader>();
 
         Dictionary<EntityContext, SaveWrapper> savesByContext = [];
 
@@ -49,7 +48,7 @@ public class DexMainService(
                         savesByContext.Add(form.Context, save);
                     }
 
-                    var saveDexService = dexService.GetDexService(save);
+                    var saveDexService = dexService.GetDexService(save, sp);
                     var commonForm = saveDexService!.GetDexItemFormComplete(
                         species,
                         isOwned,
