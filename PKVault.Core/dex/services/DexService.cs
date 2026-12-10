@@ -1,3 +1,4 @@
+using Microsoft.Extensions.DependencyInjection;
 using PKHeX.Core;
 using Serilog;
 
@@ -41,9 +42,11 @@ public class DexService(
 
         Dictionary<ushort, Dictionary<uint, DexItemDTO>> dex = [];
 
+        using var scope = sp.CreateScope();
+
         foreach (var save in saves)
         {
-            var service = GetDexService(save);
+            var service = GetDexService(save, scope.ServiceProvider);
 
             // var time = log.Time($"Update Dex with save {save.ID32} {save.Version}");
             var success = service != null && (await service.UpdateDexWithSave(dex, staticSpecies, speciesSet));
@@ -53,7 +56,7 @@ public class DexService(
         return dex;
     }
 
-    public DexGenService? GetDexService(SaveWrapper save)
+    public DexGenService? GetDexService(SaveWrapper save, IServiceProvider scopedSp)
     {
         DexGenService? notHandled(SaveWrapper save)
         {
@@ -63,7 +66,7 @@ public class DexService(
 
         return save.GetSave() switch
         {
-            FakeSaveFile => new DexMainService(sp),
+            FakeSaveFile => new DexMainService(scopedSp),
             SAV1 sav1 => new Dex123Service(sav1),
             SAV2 sav2 => new Dex123Service(sav2),
             SAV3 sav3 => new Dex123Service(sav3),

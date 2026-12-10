@@ -6,6 +6,8 @@ namespace PKVault.Core;
 public record DexSyncActionInput(uint[] saveIds);
 
 public class DexSyncAction(
+    // scoped !
+    IServiceProvider sp,
     DexService dexService,
     ISavesLoadersService savesLoadersService
 ) : DataAction<DexSyncActionInput>
@@ -102,7 +104,7 @@ public class DexSyncAction(
         await Task.WhenAll(
             saveLoaders.Select(async saveLoader =>
             {
-                var service = dexService.GetDexService(saveLoader?.Save ?? new(FakeSaveFile.Default));
+                var service = dexService.GetDexService(saveLoader?.Save ?? new(FakeSaveFile.Default), sp);
                 if (service == null)
                 {
                     return;
