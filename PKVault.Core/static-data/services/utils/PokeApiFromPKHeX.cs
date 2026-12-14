@@ -27,6 +27,8 @@ public partial class PokeApiFromPKHeX
          */
         return pokeapiName switch
         {
+            "elixer" => "elixir",
+            "max-elixer" => "max-elixir",
             "leek" => "stick",
             "upgrade" => "up-grade",
             "strange-ball" => "lastrange-ball",
@@ -36,6 +38,12 @@ public partial class PokeApiFromPKHeX
             "leaden-ball" => "laleaden-ball",
             "gigaton-ball" => "lagigaton-ball",
             "origin-ball" => "laorigin-ball",
+            // from "tm001" to "tm009" => "tm01" "tm09"
+            var _ when pokeapiName.Length == 5 && pokeapiName.StartsWith("tm00") => $"tm0{pokeapiName[2..].TrimStart('0')}",
+            // from "tm0010" to "tm0099" => "tm10" "tm99"
+            var _ when pokeapiName.Length >= 6 && pokeapiName.Length < 9 && pokeapiName.StartsWith("tm00") => $"tm{pokeapiName[2..].TrimStart('0')}",
+            // from "tm010" to "tm099" => "tm10" "tm99"
+            var _ when pokeapiName.Length >= 5 && pokeapiName.Length < 8 && pokeapiName.StartsWith("tm0") && !pokeapiName.StartsWith("tm00") => $"tm{pokeapiName[2..].TrimStart('0')}",
             var _ when pokeapiName.EndsWith("-feather") => $"{pokeapiName[..^8]}-wing",
             var _ when pokeapiName.EndsWith("ium-z") => $"{pokeapiName}--held",
             var _ when pokeapiName.EndsWith("ium-z-[z]") => $"{pokeapiName[..^4]}--bag",
