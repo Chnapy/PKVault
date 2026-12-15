@@ -24,7 +24,7 @@ public class SettingsService(IServiceProvider sp) : ISettingsService
 {
     public static string FilePath => MatcherUtil.NormalizePath(Path.Combine(Directory.GetCurrentDirectory(), "./config/pkvault.json"));
     public static readonly string DefaultLanguage = "en";
-    public static readonly string[] AllowedLanguages = [DefaultLanguage, "fr", "de", "es", "es-419", "pt-br", "zh-hant", "it"]; //GameLanguage.AllSupportedLanguages.ToArray();
+    public static readonly string[] AllowedLanguages = [DefaultLanguage, "fr", "de", "es", "es-419", "pt-br", "zh-hant", "it", "ja"]; //GameLanguage.AllSupportedLanguages.ToArray();
     private static readonly SemaphoreSlim semaphore = new(1);
 
     // public static string[] ProgramArgs = [];
