@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "篩選異色寶可夢",
   "dex.filters.seen": "篩選已見過",
   "dex.filters.species": "種類",
+  "dex.filters.status": "狀態",
   "dex.filters.storages": "儲存空間",
   "dex.filters.storages.controls-label": "依儲存空間篩選",
   "dex.filters.title": "篩選條件",

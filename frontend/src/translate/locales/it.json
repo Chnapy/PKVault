@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Filtra per cromatici",
   "dex.filters.seen": "Filtra per visti",
   "dex.filters.species": "Specie",
+  "dex.filters.status": "Stato",
   "dex.filters.storages": "Depositi",
   "dex.filters.storages.controls-label": "Filtra per depositi",
   "dex.filters.title": "Filtri",

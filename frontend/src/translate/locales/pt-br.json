@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Shiny possuído",
   "dex.filters.seen": "Visto",
   "dex.filters.species": "Espécie",
+  "dex.filters.status": "Status",
   "dex.filters.storages": "Armazenamentos",
   "dex.filters.storages.controls-label": "Armazenamentos",
   "dex.filters.title": "Filtros",

@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Filtrer par shiny",
   "dex.filters.seen": "Filtrer par vus",
   "dex.filters.species": "Espèces",
+  "dex.filters.status": "Statut",
   "dex.filters.storages": "Stockages",
   "dex.filters.storages.controls-label": "Filtrer par stockages",
   "dex.filters.title": "Filtres",

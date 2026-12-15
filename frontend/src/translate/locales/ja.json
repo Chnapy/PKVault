@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "色違いで絞り込む",
   "dex.filters.seen": "見つけたポケモンで絞り込む",
   "dex.filters.species": "ポケモン",
+  "dex.filters.status": "状態",
   "dex.filters.storages": "保管場所",
   "dex.filters.storages.controls-label": "保管場所で絞り込む",
   "dex.filters.title": "絞り込み",

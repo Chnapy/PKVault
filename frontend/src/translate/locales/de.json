@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Schillernden filtern",
   "dex.filters.seen": "Gesehen filtern",
   "dex.filters.species": "Spezies",
+  "dex.filters.status": "Status",
   "dex.filters.storages": "Lager",
   "dex.filters.storages.controls-label": "Speichern filtern",
   "dex.filters.title": "Filter",

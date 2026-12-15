@@ -1,6 +1,7 @@
 import { InputWrapper, Stack } from '@mantine/core';
 import type React from "react";
 import { withErrorCatcher } from '../../error/with-error-catcher';
+import { useTranslate } from '../../translate/i18n';
 import type { WithControlsIconsExtraProps } from '../../ui/interaction/controls/icons/with-controls-icons';
 import { UIPokedexFilters } from '../../ui/pokedex/filters/ui-pokedex-filters';
 import { FilterAlpha } from './components/filter-alpha';
@@ -15,6 +16,7 @@ import { FilterTypes } from "./components/filter-types";
 import { FilterViews } from './components/filter-views';
 
 export const FiltersCard: React.FC<WithControlsIconsExtraProps> = withErrorCatcher('default', (extraProps) => {
+  const { t } = useTranslate();
 
   return <UIPokedexFilters
     views={<FilterViews />}
@@ -22,7 +24,7 @@ export const FiltersCard: React.FC<WithControlsIconsExtraProps> = withErrorCatch
   >
     <FilterSpecies />
 
-    <InputWrapper label='Status'>
+    <InputWrapper label={t('dex.filters.status')}>
       <Stack gap='xs'>
         <FilterSeen />
         <FilterCaught />

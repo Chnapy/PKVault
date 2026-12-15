@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Filtrar por variocolor",
   "dex.filters.seen": "Filtrar por vistos",
   "dex.filters.species": "Especies",
+  "dex.filters.status": "Estado",
   "dex.filters.storages": "Almacenamientos",
   "dex.filters.storages.controls-label": "Filtrar por almacenamiento",
   "dex.filters.title": "Filtros",

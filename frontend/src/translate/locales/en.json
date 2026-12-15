@@ -150,6 +150,7 @@
   "dex.filters.owned-shiny": "Filter by shiny",
   "dex.filters.seen": "Filter by seen",
   "dex.filters.species": "Species",
+  "dex.filters.status": "Status",
   "dex.filters.storages": "Storages",
   "dex.filters.storages.controls-label": "Filter by storages",
   "dex.filters.title": "Filters",
