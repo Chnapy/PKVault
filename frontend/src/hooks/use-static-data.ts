@@ -14,7 +14,7 @@ export const useStaticData = () => {
         throw new Error('Static data not loaded');
     }
 
-    const { items, ...rest } = data.data;
+    const { items } = data.data;
 
     const getItemKey = (version: GameVersion, itemValue: number) => items.versionItems
         .find(entry => entry.versions.includes(version))
@@ -47,7 +47,7 @@ export const useStaticData = () => {
     };
 
     return {
-        ...rest,
+        ...data.data,
 
         itemUnknown: items.items[ 'mega-pendant' ]!,
         itemPokeball: items.items[ 'poke-ball' ]!,
