@@ -50,18 +50,20 @@ export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
                 {party}
             </UIIconWrapper>}
 
-            <Group gap='sm' wrap='nowrap' fw='initial'>
+            <Stack gap='sm' align='flex-end' fw='initial'>
+                <Group gap='sm' wrap='nowrap'>
+                    {hasDisabledVariant && <UIIconWrapper variant='transparent' color='red'>
+                        <FileXIcon />
+                    </UIIconWrapper>}
+                    {nbrVariants > 1 && <UIIconWrapper variant='filled' color='dark.5'>
+                        {nbrVariants}
+                    </UIIconWrapper>}
+                    {isExternal && <UIIconWrapper variant='filled' color='dark.5'>
+                        <ExternalLinkIcon />
+                    </UIIconWrapper>}
+                </Group>
                 {level !== undefined && <UIDetailsLevel level={level} />}
-                {hasDisabledVariant && <UIIconWrapper variant='transparent' color='red'>
-                    <FileXIcon />
-                </UIIconWrapper>}
-                {nbrVariants > 1 && <UIIconWrapper variant='filled' color='dark.5'>
-                    {nbrVariants}
-                </UIIconWrapper>}
-                {isExternal && <UIIconWrapper variant='filled' color='dark.5'>
-                    <ExternalLinkIcon />
-                </UIIconWrapper>}
-            </Group>
+            </Stack>
         </Stack>
 
         <Group pos='absolute' top={4} right={4} justify='flex-end' gap={2}>

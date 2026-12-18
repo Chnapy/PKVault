@@ -113,6 +113,7 @@ export const StorageMainItem: React.FC<StorageMainItemProps> = withErrorCatcher(
                 isN={nSparkle}
                 isExternal={isExternal}
                 warning={pkmLegalityMap.some(value => !value.isValid)}
+                level={level}
                 nbrVariants={variants.length}
                 hasDisabledVariant={hasDisabledVariant}
                 attached={isAttached}
