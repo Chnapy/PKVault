@@ -16,7 +16,7 @@ export type UIMultiSelectProps = {
     pillsNoWrap?: boolean;
 } & MultiSelect.Props;
 
-export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel, pillsNoWrap, className, style, ...rest }) => {
+export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel, value = [], pillsNoWrap, className, style, ...rest }) => {
     const scopeId: FocusScopeId = `multi-select_${name}`;
 
     const { pushScope, popScope } = Focus.usePushPopScope();
@@ -40,6 +40,7 @@ export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel
         <FocusScope id={scopeId} parentNodeId={nodeId}>
             <MultiSelect
                 {...rest}
+                value={value}
                 // onDropdownOpen is not used for scope pushing
                 // because it is called before options rendered
                 onDropdownClose={() => {
@@ -64,6 +65,9 @@ export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel
                 styles={{
                     root: {
                         flexGrow: 1,
+                    },
+                    input: {
+                        display: 'flex',
                     },
                     pillsList: pillsNoWrap ? {
                         flexWrap: 'nowrap',
@@ -115,7 +119,7 @@ const OptionComponent: React.FC<ComboboxLikeRenderOptionInput<ComboboxItem<strin
         }}
     >
         {children ?? <>
-            {checked && <CheckIcon />}
+            <CheckIcon opacity={checked ? undefined : 0} />
             {option.label}
         </>}
     </WithControlsIcons>;

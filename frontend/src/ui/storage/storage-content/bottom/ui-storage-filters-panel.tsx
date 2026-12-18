@@ -1,5 +1,6 @@
 import { Card, Group, Title, type BoxProps } from '@mantine/core';
 import React from 'react';
+import { useTranslate } from '../../../../translate/i18n';
 import { UIButton, type UIButtonProps } from '../../../form/button/ui-button';
 
 export type UIStorageFiltersPanelProps = {
@@ -9,6 +10,8 @@ export type UIStorageFiltersPanelProps = {
 };
 
 export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ stickTop, header, children }) => {
+    const { t } = useTranslate();
+
     const rootRef = React.useRef<HTMLDivElement>(null);
     const [ opened, setOpened ] = React.useState(false);
 
@@ -68,8 +71,8 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ st
     >
         <Card.Section>
             <UIButton
-                name=''
-                controlLabel=''
+                name='storage-filters'
+                controlLabel={t('action.select')}
                 variant='filled'
                 color='teal.9'
                 justify='flex-start'
@@ -86,7 +89,7 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ st
                 onClick={() => setOpened(v => !v)}
             >
                 <Group wrap='nowrap'>
-                    <Title order={5}>Filters & view</Title>
+                    <Title order={5} textWrap='nowrap'>Filters & view</Title>
                     {header}
                 </Group>
             </UIButton>

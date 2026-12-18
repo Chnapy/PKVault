@@ -33,7 +33,7 @@ export const FilterOwned: React.FC = () => {
 
   return <UISegmentedControl
     name='owned'
-    controlLabel={t('dex.filters.owned')}
+    controlLabel={t('filters.owned.control')}
     value={currentValue}
     data={data}
     onChange={(value) => startTransition(() => navigate({

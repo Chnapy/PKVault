@@ -24,6 +24,7 @@ export type UIStorageInventoryItemProps<C = unknown> =
         selected?: boolean;
         count: number;
         selectFromPreviousSelected: (id: string) => void;
+        disabledVisually?: boolean;
     };
 
 export const UIStorageInventoryItem: React.FC<UIStorageInventoryItemProps> = ({
@@ -31,7 +32,7 @@ export const UIStorageInventoryItem: React.FC<UIStorageInventoryItemProps> = ({
     globalOrder, container,
     selected, selectFromPreviousSelected,
     name, count, label,
-    loading, disabled, onClick,
+    loading, disabled, disabledVisually, onClick,
     children, ...buttonProps
 }) => {
     const { t } = useTranslate();
@@ -150,7 +151,7 @@ export const UIStorageInventoryItem: React.FC<UIStorageInventoryItemProps> = ({
                 loading={loading}
                 {...focusProps}
                 {...controlProps('open', 'drag', 'drop')}
-                disabled={disabled || loading}
+                disabled={disabled || loading || disabledVisually}
                 {...buttonProps}
                 ref={ref}
             >

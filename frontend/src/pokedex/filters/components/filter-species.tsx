@@ -17,7 +17,7 @@ export const FilterSpecies: React.FC = () => {
   return <UIFilterSpecies
     staticSpecies={staticData.species}
     name='filter-species'
-    label={t('dex.filters.species')}
+    label={t('filters.species')}
     value={value}
     onChange={(value) => navigate({
       search: {

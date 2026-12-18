@@ -32,7 +32,7 @@ export const FilterAlpha: React.FC = () => {
 
   return <UISegmentedControl
     name='alpha'
-    controlLabel={t('dex.filters.alpha')}
+    controlLabel={t('filters.alpha.control')}
     value={currentValue}
     data={data}
     onChange={(value) => startTransition(() => navigate({

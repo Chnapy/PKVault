@@ -29,13 +29,14 @@ export type UIStorageItemProps<C = unknown> =
         selectFromPreviousSelected: (id: string) => void;
         icons?: React.ReactNode;
         heldItem?: React.ReactNode;
+        disabledVisually?: boolean;
     };
 
 export const UIStorageItem: React.FC<UIStorageItemProps> = ({
     ref: refRoot, id, nodeId, slot, globalOrder, icons, heldItem,
     container, selected, selectFromPreviousSelected,
     name, level, label,
-    loading, disabled, onClick,
+    loading, disabled, disabledVisually, onClick,
     children, ...buttonProps
 }) => {
     const { t } = useTranslate();
@@ -154,6 +155,7 @@ export const UIStorageItem: React.FC<UIStorageItemProps> = ({
                 </>}
                 selected={selected}
                 loading={pkmLoading}
+                disabled={disabledVisually && !isDraggingState}
                 {...focusProps}
                 {...controlProps('open', 'drag', 'drag-attached', 'drop')}
                 {...buttonProps}

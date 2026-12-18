@@ -1,3 +1,4 @@
+import React from 'react';
 import type { GameVersion } from '../data/sdk/model';
 import { useStaticDataGet } from '../data/sdk/static-data/static-data.gen';
 
@@ -10,49 +11,52 @@ export type StaticData = ReturnType<typeof useStaticData>;
 export const useStaticData = () => {
     const { data } = useStaticDataGet();
 
-    if (!data) {
-        throw new Error('Static data not loaded');
-    }
+    return React.useMemo(() => {
 
-    const { items } = data.data;
-
-    const getItemKey = (version: GameVersion, itemValue: number) => items.versionItems
-        .find(entry => entry.versions.includes(version))
-        ?.comboInventoryItems[ itemValue ];
-
-    const getItem = (version: GameVersion, itemValue: number | string) => {
-        const key = typeof itemValue === 'string'
-            ? itemValue
-            : getItemKey(version, itemValue);
-
-        if (key === undefined) {
-            console.warn('Item key not found', { version, itemValue });
-            return;
+        if (!data) {
+            throw new Error('Static data not loaded');
         }
 
-        const value = items.items[ key ];
-        if (!value)
-            console.warn('Item key not found', { version, itemValue, key });
-        return value;
-    };
+        const { items } = data.data;
 
-    const isItemCompatible = (version: GameVersion, itemKey: string, held: boolean) => {
-        const versionItems = items.versionItems.find(entry => entry.versions.includes(version));
-        const entry = Object.entries(versionItems?.comboInventoryItems ?? {}).find(([ _, value ]) => value === itemKey);
-        if (!held)
-            return entry !== undefined;
+        const getItemKey = (version: GameVersion, itemValue: number) => items.versionItems
+            .find(entry => entry.versions.includes(version))
+            ?.comboInventoryItems[ itemValue ];
 
-        const itemValue = Number(entry?.[ 0 ] ?? -1);
-        return versionItems?.allowedHeldItems.includes(itemValue) ?? false;
-    };
+        const getItem = (version: GameVersion, itemValue: number | string) => {
+            const key = typeof itemValue === 'string'
+                ? itemValue
+                : getItemKey(version, itemValue);
 
-    return {
-        ...data.data,
+            if (key === undefined) {
+                console.warn('Item key not found', { version, itemValue });
+                return;
+            }
 
-        itemUnknown: items.items[ 'mega-pendant' ]!,
-        itemPokeball: items.items[ 'poke-ball' ]!,
-        getItemKey,
-        getItem,
-        isItemCompatible,
-    };
+            const value = items.items[ key ];
+            if (!value)
+                console.warn('Item key not found', { version, itemValue, key });
+            return value;
+        };
+
+        const isItemCompatible = (version: GameVersion, itemKey: string, held: boolean) => {
+            const versionItems = items.versionItems.find(entry => entry.versions.includes(version));
+            const entry = Object.entries(versionItems?.comboInventoryItems ?? {}).find(([ _, value ]) => value === itemKey);
+            if (!held)
+                return entry !== undefined;
+
+            const itemValue = Number(entry?.[ 0 ] ?? -1);
+            return versionItems?.allowedHeldItems.includes(itemValue) ?? false;
+        };
+
+        return {
+            ...data.data,
+
+            itemUnknown: items.items[ 'mega-pendant' ]!,
+            itemPokeball: items.items[ 'poke-ball' ]!,
+            getItemKey,
+            getItem,
+            isItemCompatible,
+        };
+    }, [ data ]);
 };

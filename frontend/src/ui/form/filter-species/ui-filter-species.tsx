@@ -53,8 +53,12 @@ export const UIFilterSpecies: React.FC<UIFilterSpeciesProps> = ({ staticSpecies,
         }))
         : undefined;
 
+    const species = value
+        ? allSpecies.find(([ species, name ]) => value === name)?.[ 0 ]
+        : undefined;
+
     return <UIAutocomplete
-        label={t('dex.filters.species')}
+        label={t('filters.species')}
         value={value}
         onChange={(value) => {
             setValue(value);
@@ -69,6 +73,9 @@ export const UIFilterSpecies: React.FC<UIFilterSpeciesProps> = ({ staticSpecies,
         }}
         data={data}
         filter={search}
+        leftSection={!!species && <UISpriteSizeWrapper component='span' speciesSize='xs'>
+            <SpeciesImg species={species} context={EntityContext.Gen9a} form={0} />
+        </UISpriteSizeWrapper>}
         renderOption={opt => {
             const species = +opt.option.value;
             const name = (opt.option as ComboboxItem).label;

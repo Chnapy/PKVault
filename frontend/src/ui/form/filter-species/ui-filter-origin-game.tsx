@@ -1,11 +1,10 @@
-import { Group, type ComboboxItem, type ComboboxItemGroup, type OptionsFilter } from '@mantine/core';
+import { type ComboboxItemGroup } from '@mantine/core';
 import React, { startTransition } from "react";
 import { GameVersion, type StaticDataDTOVersions } from '../../../data/sdk/model';
 import { useTranslate } from '../../../translate/i18n';
-import { UIGameImg } from '../../sprite-img/ui-game-img';
-import { UIAutocomplete, type UIAutocompleteProps } from '../select/ui-autocomplete';
+import { UIFilterGames, type UIFilterGamesDataItem, type UIFilterGamesProps } from './ui-filter-games';
 
-export type UIFilterOriginGameProps = UIAutocompleteProps & {
+export type UIFilterOriginGameProps = Omit<UIFilterGamesProps, 'controlLabel' | 'label' | 'data' | 'groups'> & {
     staticVersions: StaticDataDTOVersions;
 };
 
@@ -14,54 +13,32 @@ export const UIFilterOriginGame: React.FC<UIFilterOriginGameProps> = ({ staticVe
 
     const allVersions = React.useMemo(() => Object.values(staticVersions)
         .filter(version => version.isGameVersion && version.name)
-        .map(version => [ version.id, version.name ] as const),
+        .map(version => [ version.id as GameVersion, version.name ] as const),
         [ staticVersions ]);
-
-    const search: OptionsFilter = ({ search, options: _options, limit }) => {
-        search = search.trim().toLowerCase();
-        const options = _options as ComboboxItemGroup<ComboboxItem>[];
-
-        const versionId = +search;
-
-        if (!Number.isNaN(versionId))
-            return options.map(option => ({
-                ...option,
-                items: option.items.filter(({ value }) => value.includes(search))
-                    .sort((v1, v2) => v1.value.startsWith(search)
-                        ? v2.value.startsWith(search)
-                            ? 0
-                            : -1
-                        : 1)
-                    .slice(0, limit),
-            }));
-
-        return options.map(option => ({
-            ...option,
-            items: option.items.filter(({ label }) => label.toLowerCase().includes(search))
-                .sort((v1, v2) => v1.label.toLowerCase().startsWith(search)
-                    ? v2.label.toLowerCase().startsWith(search)
-                        ? 0
-                        : -1
-                    : 1)
-                .slice(0, limit),
-        }));
-    };
 
     const timeoutRef = React.useRef<NodeJS.Timeout>(null);
 
-    const [ value, setValue ] = React.useState(searchValue);
+    const [ value, setValue ] = React.useState(searchValue ?? []);
 
-    const data = [ ...new Set(allVersions.map(([ version ]) => staticVersions[ version ]!.generation)) ]
-        .sort().map((generation): ComboboxItemGroup<ComboboxItem> => ({
+    const data = Object.fromEntries(
+        allVersions.map(([ version, name ]): [ GameVersion, UIFilterGamesDataItem ] => [ version, {
+            id: version,
+            version,
+            label: name,
+        } ])
+    );
+
+    const groups = [ ...new Set(allVersions.map(([ version ]) => staticVersions[ version ]!.generation)) ]
+        .sort().map((generation): ComboboxItemGroup<number> => ({
             group: `G${generation}`,
-            items: allVersions.filter(([ version ]) => staticVersions[ version ]!.generation === generation).map(([ version, name ]) => ({
-                value: version.toString(),
-                label: name,
-            }))
+            items: allVersions
+                .map(([ version ]) => version)
+                .filter(version => staticVersions[ version ]!.generation === generation)
         }));
 
-    return <UIAutocomplete
-        label={t('dex.filters.origin-game')}
+    return <UIFilterGames
+        controlLabel={t('details.origin')}
+        label={t('details.origin')}
         value={value}
         onChange={(value) => {
             setValue(value);
@@ -75,19 +52,7 @@ export const UIFilterOriginGame: React.FC<UIFilterOriginGameProps> = ({ staticVe
             }, 500);
         }}
         data={data}
-        filter={search}
-        renderOption={opt => {
-            const version = +opt.option.value as GameVersion;
-            const name = (opt.option as ComboboxItem).label;
-
-            return <Group wrap='nowrap'>
-                <UIGameImg version={version} name={name} size='1lh' />
-
-                <span style={{ whiteSpace: 'nowrap' }}>
-                    {name}
-                </span>
-            </Group>;
-        }}
+        groups={groups}
         limit={Infinity}
         selectFirstOptionOnChange
         clearable

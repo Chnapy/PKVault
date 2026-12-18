@@ -33,7 +33,7 @@ export const FilterSeen: React.FC = () => {
 
   return <UISegmentedControl
     name='seen'
-    controlLabel={t('dex.filters.seen')}
+    controlLabel={t('filters.seen.control')}
     value={currentValue}
     data={data}
     onChange={(value) => startTransition(() => navigate({

@@ -41,7 +41,7 @@ export const UIFilterAbilities: React.FC<UIFilterAbilitiesProps> = ({ staticAbil
         : undefined;
 
     return <UIAutocomplete
-        label={t('dex.filters.ability')}
+        label={t('details.ability')}
         value={value}
         onChange={(value) => {
             setValue(value);

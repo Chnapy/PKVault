@@ -7,6 +7,7 @@ import { useSelectContext, useSelectContextActions } from '../../../ui/interacti
 import { getBoxColumns } from '../../../ui/storage/storage-panel/get-box-columns';
 import { filterIsDefined } from '../../../util/filter-is-defined';
 import { useSelectCallback } from '../../../util/use-select-callback';
+import { useStorageFilter } from '../../filters/hooks/use-storage-filters';
 import { StorageMainItem } from '../../item/main/storage-main-item';
 import { StorageSaveItem } from '../../item/save/storage-save-item';
 import { StorageItemPlaceholder } from '../../item/storage-item-placeholder';
@@ -59,6 +60,22 @@ export const StoragePanelItems: React.FC = () => {
                 return mainVariant.id;
             });
         }, [ boxId, getSlotCount ]),
+    );
+
+    const filterFn = useStorageFilter();
+
+    const pkmsDisableStateQuery = usePkmIndex(
+        saveId,
+        useSelectCallback(data => pkmsQuery.data?.map(id => {
+            const pkm = data.data.byId[ id ];
+            if (!pkm)
+                return false;
+
+            const pkms = data.data.byBox[ pkm.boxId ]?.[ pkm.boxSlot ];
+            if (!pkms)
+                return false;
+            return !filterFn(pkms);
+        }) ?? [], [ filterFn, pkmsQuery.data ]),
     );
 
     const selectFromPreviousSelected = React.useCallback((targetId: string) => {
@@ -119,6 +136,8 @@ export const StoragePanelItems: React.FC = () => {
                 loading={isPending}
             />;
 
+        const disabledVisually = pkmsDisableStateQuery.data?.[ i ];
+
         return saveId
             ? <StorageSaveItem
                 key={nodeId}
@@ -126,12 +145,14 @@ export const StoragePanelItems: React.FC = () => {
                 saveId={saveId}
                 pkmId={id}
                 selectFromPreviousSelected={selectFromPreviousSelected}
+                disabledVisually={disabledVisually}
             />
             : <StorageMainItem
                 key={nodeId}
                 nodeId={nodeId}
                 pkmId={id}
                 selectFromPreviousSelected={selectFromPreviousSelected}
+                disabledVisually={disabledVisually}
             />;
     });
 

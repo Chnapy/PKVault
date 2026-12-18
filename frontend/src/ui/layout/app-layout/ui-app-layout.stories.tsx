@@ -29,6 +29,7 @@ export const Storage: Story = {
             left={<Paper w='100%' h='100%' miw={200} mih={200} bg='gray' />}
             right={<Paper w='100%' h='100%' miw={200} mih={200} bg='gray' />}
             middle={<Paper w='100%' h='100%' mih={200} bg='gray' />}
+            bottom={() => <Paper w='100%' h='100%' mih={30} bg='gray' />}
         />,
     },
 };

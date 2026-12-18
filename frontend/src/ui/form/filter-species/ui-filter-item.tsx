@@ -42,8 +42,12 @@ export const UIFilterItems: React.FC<UIFilterItemsProps> = ({ staticItems, value
         }))
         : undefined;
 
+    const itemValue = value
+        ? allItems.find(([ id, name ]) => value === name)?.[ 0 ]
+        : undefined;
+
     return <UIAutocomplete
-        label={t('dex.filters.item')}
+        label={<>{t('filters.item')} / {t('details.held-item')}</>}
         value={value}
         onChange={(value) => {
             setValue(value);
@@ -58,6 +62,9 @@ export const UIFilterItems: React.FC<UIFilterItemsProps> = ({ staticItems, value
         }}
         data={data}
         filter={search}
+        leftSection={!!itemValue && <UISpriteSizeWrapper component='span' itemSize='1lh'>
+            <ItemImg item={itemValue} version={GameVersion.Any} />
+        </UISpriteSizeWrapper>}
         renderOption={opt => {
             const item = opt.option.value;
             const name = (opt.option as ComboboxItem).label;

@@ -8,7 +8,7 @@ import { UIMultiSelect, type UIMultiSelectProps } from '../select/ui-multi-selec
 
 export type UIFilterTypesProps = {
   staticTypes: StaticDataDTOTypes;
-  value: number[];
+  value?: number[];
   onChange: (value: number[]) => void;
 } & Omit<UIMultiSelectProps, 'value' | 'onChange' | 'controlLabel' | 'renderOption' | 'renderPill'>;
 
@@ -18,20 +18,20 @@ export const UIFilterTypes: React.FC<UIFilterTypesProps> = ({ staticTypes, value
   const allTypes = Object.values(staticTypes);
 
   return <UIMultiSelect
-    controlLabel={t('dex.filters.types.controls-label')}
-    label={t('dex.filters.types')}
+    controlLabel={t('filters.types.controls-label')}
+    label={t('filters.types')}
     data={allTypes.map((type) => ({
       value: type.id.toString(),
       label: type.name,
     }))}
-    value={value.map(String)}
+    value={value?.map(String)}
     onChange={(types) => onChange(types.slice(types.length - 2).map(Number))}
     pillsNoWrap
     renderOption={({ option, checked }) => {
       const type = +option.value;
 
       return <Group wrap='nowrap'>
-        {checked && <CheckIcon height='1lh' />}
+        <CheckIcon opacity={checked ? undefined : 0} height='1lh' />
         <Image src={getTypeImg(type).img} h='1lh' w='auto' bdrs='md' />
         {option.label}
       </Group>;

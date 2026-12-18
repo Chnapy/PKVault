@@ -39,13 +39,13 @@ export const UIPokedexFilters: React.FC<UIPokedexFiltersProps> = ({ views, child
             <Card {...focusProps} {...controlProps('open')} w='100%' mah='100%' pr={getScrollPadding('md')} style={{ overflowY: 'auto', scrollbarGutter: 'stable' }}>
                 <Card.Section withBorder inheritPadding pt='sm' pb='inherit'>
                     <Stack>
-                        <Title order={5} ta='center'>{t('dex.filters.views')}</Title>
+                        <Title order={5} ta='center'>{t('filters.views')}</Title>
 
                         {views}
                     </Stack>
                 </Card.Section>
                 <Card.Section withBorder inheritPadding pt='sm' pb='inherit'>
-                    <Title order={5} ta='center'>{t('dex.filters.title')}</Title>
+                    <Title order={5} ta='center'>{t('filters.title')}</Title>
 
                     <Stack>
                         {children}

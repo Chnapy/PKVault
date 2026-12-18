@@ -14,7 +14,7 @@ import { useCurrentStorage } from '../../panel/storage-panel-context';
 import { StorageItem, type StorageItemProps } from '../storage-item';
 import { StorageItemHeldItem } from '../storage-item-held-item';
 
-type StorageMainItemProps = Pick<StorageItemProps, 'nodeId' | 'selectFromPreviousSelected'> & {
+type StorageMainItemProps = Pick<StorageItemProps, 'nodeId' | 'selectFromPreviousSelected' | 'disabledVisually'> & {
     pkmId: string;
 };
 
