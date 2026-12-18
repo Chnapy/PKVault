@@ -1,8 +1,10 @@
-import { type ComboboxItem, type OptionsFilter } from '@mantine/core';
-import React, { startTransition } from "react";
+import { type ComboboxItem } from '@mantine/core';
+import React from "react";
 import { type StaticDataDTOAbilities } from '../../../data/sdk/model';
 import { useTranslate } from '../../../translate/i18n';
+import { useDebouncedInput } from '../hooks/use-debounced-input';
 import { UIAutocomplete, type UIAutocompleteProps } from '../select/ui-autocomplete';
+import { AutocompleteFilterFn } from '../select/utils/autocomplete-filter-fn';
 
 export type UIFilterAbilitiesProps = UIAutocompleteProps & {
     staticAbilities: StaticDataDTOAbilities;
@@ -16,22 +18,11 @@ export const UIFilterAbilities: React.FC<UIFilterAbilitiesProps> = ({ staticAbil
         .filter((v) => !!v[ 1 ]),
         [ staticAbilities ]);
 
-    const search: OptionsFilter = ({ search, options: _options, limit }) => {
-        search = search.trim().toLowerCase();
-        const options = _options as ComboboxItem[];
-
-        return options.filter(({ label }) => label.toLowerCase().includes(search))
-            .sort((v1, v2) => v1.label.toLowerCase().startsWith(search)
-                ? v2.label.toLowerCase().startsWith(search)
-                    ? 0
-                    : -1
-                : 1)
-            .slice(0, limit);
-    };
-
-    const timeoutRef = React.useRef<NodeJS.Timeout>(null);
-
-    const [ value, setValue ] = React.useState(searchValue);
+    const { value, onChange: onChangeDebounced } = useDebouncedInput({
+        value: searchValue ?? '',
+        onChange,
+        delay: 500,
+    });
 
     const data = value
         ? allAbilities.map(([ id, name ]): ComboboxItem => ({
@@ -43,19 +34,9 @@ export const UIFilterAbilities: React.FC<UIFilterAbilitiesProps> = ({ staticAbil
     return <UIAutocomplete
         label={t('details.ability')}
         value={value}
-        onChange={(value) => {
-            setValue(value);
-
-            if (timeoutRef.current) {
-                clearTimeout(timeoutRef.current);
-            }
-
-            timeoutRef.current = setTimeout(() => {
-                startTransition(() => onChange?.(value));
-            }, 500);
-        }}
+        onChange={onChangeDebounced}
         data={data}
-        filter={search}
+        filter={AutocompleteFilterFn.filterByLabel}
         limit={6}
         selectFirstOptionOnChange
         clearable

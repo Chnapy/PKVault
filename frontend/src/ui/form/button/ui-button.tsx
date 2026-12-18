@@ -21,6 +21,7 @@ export type UIButtonProps<C = 'button'> = {
     & Pick<ElementProps<'button'>, 'onClick' | 'ref'>
     & PolymorphicComponentProps<C, Button.Props>;
 
+// TODO clean & split props between WithControlsIcons/Button
 export const UIButton = function <C = 'button'>({
     name, controlLabel, controlIcons: extraControlIcons = [], focusOnMount, selected, onClick: onClickInner, noLabelTabletScreen, noLabelMobileScreen,
     component, placement, w, miw, mx, ml, mt, mb, style, ...rest

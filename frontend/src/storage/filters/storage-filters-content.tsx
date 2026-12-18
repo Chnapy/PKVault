@@ -24,132 +24,130 @@ export const StorageFiltersContent: React.FC = () => {
 
     const navigate = Route.useNavigate();
 
-    return <>
-        <Group component='form'>
+    return <Group>
 
-            <UIFilterSpecies
-                staticSpecies={staticData.species}
-                name='filter-species'
-                value={filterSpeciesName}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterSpeciesName: value || undefined,
-                        },
-                    });
-                }}
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-                size='xs'
-            />
+        <UIFilterSpecies
+            staticSpecies={staticData.species}
+            name='filter-species'
+            value={filterSpeciesName}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterSpeciesName: value || undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size='xs'
+        />
 
-            <UIFilterItems
-                staticItems={staticData.items.items}
-                name='filter-item'
-                value={filterItemName}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterItemName: value || undefined,
-                        },
-                    });
-                }}
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-                size='xs'
-            />
+        <UIFilterItems
+            staticItems={staticData.items.items}
+            name='filter-item'
+            value={filterItemName}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterItemName: value || undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size='xs'
+        />
 
-            <UIFilterAbilities
-                staticAbilities={staticData.abilities}
-                name='filter-ability'
-                value={filterAbilityName}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterAbilityName: value || undefined,
-                        },
-                    });
-                }}
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-                size='xs'
-            />
+        <UIFilterAbilities
+            staticAbilities={staticData.abilities}
+            name='filter-ability'
+            value={filterAbilityName}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterAbilityName: value || undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size='xs'
+        />
 
-            <UIFilterShiny
-                name='filter-shiny'
-                value={filterShiny}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterShiny: value.length > 0 ? value : undefined,
-                        },
-                    });
-                }}
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-                size='xs'
-            />
+        <UIFilterShiny
+            name='filter-shiny'
+            value={filterShiny}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterShiny: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size='xs'
+        />
 
-            <UIFilterGenders
-                name='filter-genders'
-                value={filterGenders}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterGenders: value.length > 0 ? value : undefined,
-                        },
-                    });
-                }}
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-                size='xs'
-            />
+        <UIFilterGenders
+            name='filter-genders'
+            value={filterGenders}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterGenders: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size='xs'
+        />
 
-            <UIFilterTypes
-                name='filter-type'
-                staticTypes={staticData.types}
-                value={filterTypes}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterTypes: value.length > 0 ? value : undefined,
-                        },
-                    });
-                }}
-                size='xs'
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-            />
+        <UIFilterTypes
+            name='filter-type'
+            staticTypes={staticData.types}
+            value={filterTypes}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterTypes: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            size='xs'
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+        />
 
-            <UIFilterOriginGame
-                name='filter-origin-game'
-                staticVersions={staticData.versions}
-                value={filterOriginGames}
-                onChange={(value) => {
-                    navigate({
-                        search: {
-                            filterOriginGames: value.length > 0 ? value : undefined,
-                        },
-                    });
-                }}
-                size='xs'
-                comboboxProps={{
-                    position: 'right-start',
-                    width: 'auto',
-                }}
-            />
-        </Group>
-    </>;
+        <UIFilterOriginGame
+            name='filter-origin-game'
+            staticVersions={staticData.versions}
+            value={filterOriginGames}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterOriginGames: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            size='xs'
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+        />
+    </Group>;
 };

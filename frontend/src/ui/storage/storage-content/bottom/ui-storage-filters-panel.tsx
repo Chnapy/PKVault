@@ -89,7 +89,7 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ st
                 onClick={() => setOpened(v => !v)}
             >
                 <Group wrap='nowrap'>
-                    <Title order={5} textWrap='nowrap'>Filters & view</Title>
+                    <Title order={5} textWrap='nowrap'>{t('filters.title')}</Title>
                     {header}
                 </Group>
             </UIButton>

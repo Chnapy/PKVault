@@ -1,7 +1,8 @@
 import { type ComboboxItemGroup } from '@mantine/core';
-import React, { startTransition } from "react";
+import React from "react";
 import { GameVersion, type StaticDataDTOVersions } from '../../../data/sdk/model';
 import { useTranslate } from '../../../translate/i18n';
+import { useDebouncedInput } from '../hooks/use-debounced-input';
 import { UIFilterGames, type UIFilterGamesDataItem, type UIFilterGamesProps } from './ui-filter-games';
 
 export type UIFilterOriginGameProps = Omit<UIFilterGamesProps, 'controlLabel' | 'label' | 'data' | 'groups'> & {
@@ -16,9 +17,11 @@ export const UIFilterOriginGame: React.FC<UIFilterOriginGameProps> = ({ staticVe
         .map(version => [ version.id as GameVersion, version.name ] as const),
         [ staticVersions ]);
 
-    const timeoutRef = React.useRef<NodeJS.Timeout>(null);
-
-    const [ value, setValue ] = React.useState(searchValue ?? []);
+    const { value, onChange: onChangeDebounced } = useDebouncedInput({
+        value: searchValue ?? [],
+        onChange,
+        delay: 500,
+    });
 
     const data = Object.fromEntries(
         allVersions.map(([ version, name ]): [ GameVersion, UIFilterGamesDataItem ] => [ version, {
@@ -40,17 +43,7 @@ export const UIFilterOriginGame: React.FC<UIFilterOriginGameProps> = ({ staticVe
         controlLabel={t('details.origin')}
         label={t('details.origin')}
         value={value}
-        onChange={(value) => {
-            setValue(value);
-
-            if (timeoutRef.current) {
-                clearTimeout(timeoutRef.current);
-            }
-
-            timeoutRef.current = setTimeout(() => {
-                startTransition(() => onChange?.(value));
-            }, 500);
-        }}
+        onChange={onChangeDebounced}
         data={data}
         groups={groups}
         limit={Infinity}
