@@ -9,6 +9,7 @@ import ptBr from './locales/pt-br.json' with { type: "json" };
 import zhHant from './locales/zh-hant.json' with { type: "json" };
 import it from './locales/it.json' with { type: "json" };
 import ja from './locales/ja.json' with { type: "json" };
+import bn from './locales/bn.json' with { type: "json" };
 
 const _assertFrIsEn: typeof en = fr, _assertEnIsFr: typeof fr = en;
 const _assertDeIsEn: typeof en = de, _assertEnIsDe: typeof de = en;
@@ -17,6 +18,7 @@ const _assertPtBrIsEn: typeof en = ptBr, _assertEnIsPtBr: typeof ptBr = en;
 const _assertZhHantIsEn: typeof en = zhHant, _assertEnIsZhHant: typeof zhHant = en;
 const _assertItIsEn: typeof en = it, _assertEnIsIt: typeof it = en;
 const _assertJaIsEn: typeof en = ja, _assertEnIsJa: typeof ja = en;
+const _assertBnIsEn: typeof en = bn, _assertEnIsBn: typeof bn = en;
 
 export const defaultNS = "ns";
 export const resources = {
@@ -29,6 +31,7 @@ export const resources = {
     'pt-br': { ns: ptBr },
     'zh-hant': { ns: zhHant },
     ja: { ns: ja },
+    bn: { ns: bn },
 } as const;
 
 export const languages: Record<keyof typeof resources, string> = {
@@ -41,6 +44,7 @@ export const languages: Record<keyof typeof resources, string> = {
     'pt-br': 'Português brasileiro',
     'zh-hant': '繁體中文',
     ja: '日本語',
+    bn: 'বাংলা',
 };
 
 i18n.use(initReactI18next).init({
