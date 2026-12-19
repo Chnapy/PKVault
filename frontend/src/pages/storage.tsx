@@ -14,7 +14,7 @@ export const StoragePage: React.FC = withErrorCatcher('default', () => {
       left={<StoragePanelWrapperDetails />}
       right={<StoragePanelWrapperDetails />}
       middle={<StorageContentMiddle />}
-      bottom={(stickTop) => <StorageFiltersPanel stickTop={stickTop} />}
+      bottom={<StorageFiltersPanel />}
     />
   );
 });

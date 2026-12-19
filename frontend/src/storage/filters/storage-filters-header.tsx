@@ -1,4 +1,4 @@
-import { Divider, Group, Image } from '@mantine/core';
+import { Divider, Group, Image, rem } from '@mantine/core';
 import React from 'react';
 import type { GameVersion, Gender } from '../../data/sdk/model';
 import { Route } from '../../routes/storage';
@@ -6,10 +6,9 @@ import { UIGender } from '../../ui/icon/ui-gender';
 import { UIShinyIcon } from '../../ui/icon/ui-shiny-icon';
 import { UIGameImg } from '../../ui/sprite-img/ui-game-img';
 import { getTypeImg } from '../../ui/type-item/util/get-type-img';
+import { ChevronRightIcon } from 'lucide-react';
 
 export const StorageFiltersHeader: React.FC = () => {
-    // const staticData = useStaticData();
-
     const filterSpeciesName = Route.useSearch({ select: (search) => search.filterSpeciesName });
     const filterItemName = Route.useSearch({ select: (search) => search.filterItemName });
     const filterAbilityName = Route.useSearch({ select: (search) => search.filterAbilityName });
@@ -38,8 +37,10 @@ export const StorageFiltersHeader: React.FC = () => {
 
     return <Group wrap='nowrap'>
         {parts.map((part, i) => <React.Fragment key={i}>
-            <Divider orientation='vertical' style={{ '--divider-color': 'currentColor' }} />
-            <Group gap='xs' wrap='nowrap'>
+            {i === 0
+                ? <ChevronRightIcon style={{ marginInline: rem(-4) }} />
+                : <Divider orientation='vertical' style={{ '--divider-color': 'currentColor' }} />}
+            <Group gap='sm' wrap='nowrap'>
                 {part}
             </Group>
         </React.Fragment>)}

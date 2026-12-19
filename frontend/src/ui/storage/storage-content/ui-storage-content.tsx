@@ -15,7 +15,7 @@ type UIStorageContentProps = {
     left: React.ReactNode;
     right: React.ReactNode;
     middle: React.ReactNode;
-    bottom: (stickTop: boolean) => React.ReactNode;
+    bottom: React.ReactNode;
 };
 
 export const UIStorageContent: React.FC<UIStorageContentProps> = ({ id, left, right, middle, bottom }) => {
@@ -81,7 +81,7 @@ export const UIStorageContent: React.FC<UIStorageContentProps> = ({ id, left, ri
                         </PanelProvider>
                     </Splitter.Pane>
                     <Splitter.Pane defaultSize='2rem' min='2rem'>
-                        {bottom(false)}
+                        {bottom}
                     </Splitter.Pane>
                 </Splitter>
             </UISpriteSizeWrapper>,
@@ -126,7 +126,7 @@ export const UIStorageContent: React.FC<UIStorageContentProps> = ({ id, left, ri
                 </Grid.Col>
             </UISpriteSizeWrapper>
 
-            {bottom(true)}
+            {bottom}
         </Stack>,
     });
 

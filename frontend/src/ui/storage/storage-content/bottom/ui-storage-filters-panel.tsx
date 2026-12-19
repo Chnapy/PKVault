@@ -1,54 +1,68 @@
-import { Card, Group, Title, type BoxProps } from '@mantine/core';
+import { Card, Group, Title, useMatches, type BoxProps } from '@mantine/core';
 import React from 'react';
 import { useTranslate } from '../../../../translate/i18n';
 import { UIButton, type UIButtonProps } from '../../../form/button/ui-button';
 
 export type UIStorageFiltersPanelProps = {
-    stickTop?: boolean;
     header: React.ReactNode;
     children: React.ReactNode;
 };
 
-export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ stickTop, header, children }) => {
+type StickTopProps = {
+    card: BoxProps;
+    button: Partial<UIButtonProps>;
+};
+const createStickTopProps = (props: StickTopProps) => props;
+
+export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ header, children }) => {
     const { t } = useTranslate();
 
     const rootRef = React.useRef<HTMLDivElement>(null);
     const [ opened, setOpened ] = React.useState(false);
 
-    const showContent = !stickTop || opened;
-
-    const stickTopProps = stickTop
-        ? {
-            card: {
-                style: {
-                    overflow: 'initial',
-                    borderTopLeftRadius: 0,
-                    borderTopRightRadius: 0,
+    const { showContent, shouldScrollTop, fontSize, stickTopProps } = useMatches({
+        base: () => ({
+            showContent: true,
+            shouldScrollTop: true,
+            fontSize: 'sm',
+            stickTopProps: createStickTopProps({
+                card: {
+                    style: {
+                        maxHeight: '100%',
+                        overflow: 'auto',
+                    },
                 },
-            } satisfies BoxProps,
-            button: {
-                styles: {
-                    root: {
+                button: {
+                    style: { pointerEvents: 'none' },
+                },
+            }),
+        }),
+        sm: () => ({
+            showContent: opened,
+            shouldScrollTop: false,
+            fontSize: 'md',
+            stickTopProps: createStickTopProps({
+                card: {
+                    style: {
+                        overflow: 'initial',
                         borderTopLeftRadius: 0,
                         borderTopRightRadius: 0,
                     },
                 },
-            } satisfies Partial<UIButtonProps>,
-        }
-        : {
-            card: {
-                style: {
-                    maxHeight: '100%',
-                    overflow: 'auto',
+                button: {
+                    styles: {
+                        root: {
+                            borderTopLeftRadius: 0,
+                            borderTopRightRadius: 0,
+                        },
+                    },
                 },
-            } satisfies BoxProps,
-            button: {
-                style: { pointerEvents: 'none' },
-            } satisfies Partial<UIButtonProps>,
-        };
+            }),
+        }),
+    })();
 
     React.useEffect(() => {
-        if (stickTop || !rootRef.current)
+        if (!shouldScrollTop || !rootRef.current)
             return;
 
         rootRef.current.scrollTo({
@@ -56,7 +70,7 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ st
             top: 0,
             behavior: 'instant',
         });
-    }, [ stickTop ]);
+    }, [ shouldScrollTop ]);
 
     return <Card
         ref={rootRef}
@@ -76,6 +90,7 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ st
                 variant='filled'
                 color='teal.9'
                 justify='flex-start'
+                fz={fontSize}
                 fw='normal'
                 size='xs'
                 w='100%'

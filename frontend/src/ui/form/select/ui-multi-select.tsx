@@ -14,9 +14,10 @@ export type UIMultiSelectProps = {
     name: string;
     controlLabel: string;
     pillsNoWrap?: boolean;
+    valueLimit?: number;
 } & MultiSelect.Props;
 
-export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel, value = [], pillsNoWrap, className, style, ...rest }) => {
+export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel, value = [], pillsNoWrap, valueLimit, className, style, ...rest }) => {
     const scopeId: FocusScopeId = `multi-select_${name}`;
 
     const { pushScope, popScope } = Focus.usePushPopScope();
@@ -47,6 +48,8 @@ export const UIMultiSelect: React.FC<UIMultiSelectProps> = ({ name, controlLabel
                     popScope(scopeId);
                 }}
                 onChange={(value) => {
+                    if (valueLimit)
+                        value = value.slice(value.length - valueLimit);
                     controlProps('open').onChange?.(value as never);
                     rest.onChange?.(value);
                 }}

@@ -1,11 +1,11 @@
 import type React from 'react';
-import { UIStorageFiltersPanel, type UIStorageFiltersPanelProps } from '../../ui/storage/storage-content/bottom/ui-storage-filters-panel';
+import { UIStorageFiltersPanel } from '../../ui/storage/storage-content/bottom/ui-storage-filters-panel';
 import { StorageFiltersContent } from './storage-filters-content';
 import { StorageFiltersHeader } from './storage-filters-header';
 
-export const StorageFiltersPanel: React.FC<Pick<UIStorageFiltersPanelProps, 'stickTop'>> = ({ stickTop }) => {
+export const StorageFiltersPanel: React.FC = () => {
 
-    return <UIStorageFiltersPanel stickTop={stickTop} header={<StorageFiltersHeader />}>
+    return <UIStorageFiltersPanel header={<StorageFiltersHeader />}>
         <StorageFiltersContent />
     </UIStorageFiltersPanel>;
 };

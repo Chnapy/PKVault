@@ -121,7 +121,7 @@ export const Primary: Story = {
                 <UISplitButton direction='right' />
                 <UISplitButton direction='left' />
             </UIStorageContentMiddle>}
-            bottom={() => null}
+            bottom={null}
         />}
     />,
 };
@@ -153,7 +153,7 @@ export const EmptyData: Story = {
                 <UISplitButton direction='right' />
                 <UISplitButton direction='left' />
             </UIStorageContentMiddle>}
-            bottom={() => null}
+            bottom={null}
         />}
     />,
 };

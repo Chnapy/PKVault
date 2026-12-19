@@ -1,4 +1,4 @@
-import { Group } from '@mantine/core';
+import { Group, useMatches } from '@mantine/core';
 import type React from 'react';
 import type { Gender } from '../../data/sdk/model';
 import { useStaticData } from '../../hooks/use-static-data';
@@ -24,6 +24,15 @@ export const StorageFiltersContent: React.FC = () => {
 
     const navigate = Route.useNavigate();
 
+    const { size } = useMatches({
+        base: {
+            size: 'xs',
+        },
+        sm: {
+            size: 'sm',
+        },
+    });
+
     return <Group>
 
         <UIFilterSpecies
@@ -41,7 +50,7 @@ export const StorageFiltersContent: React.FC = () => {
                 position: 'right-start',
                 width: 'auto',
             }}
-            size='xs'
+            size={size}
         />
 
         <UIFilterItems
@@ -59,7 +68,7 @@ export const StorageFiltersContent: React.FC = () => {
                 position: 'right-start',
                 width: 'auto',
             }}
-            size='xs'
+            size={size}
         />
 
         <UIFilterAbilities
@@ -77,7 +86,7 @@ export const StorageFiltersContent: React.FC = () => {
                 position: 'right-start',
                 width: 'auto',
             }}
-            size='xs'
+            size={size}
         />
 
         <UIFilterShiny
@@ -94,7 +103,7 @@ export const StorageFiltersContent: React.FC = () => {
                 position: 'right-start',
                 width: 'auto',
             }}
-            size='xs'
+            size={size}
         />
 
         <UIFilterGenders
@@ -111,7 +120,7 @@ export const StorageFiltersContent: React.FC = () => {
                 position: 'right-start',
                 width: 'auto',
             }}
-            size='xs'
+            size={size}
         />
 
         <UIFilterTypes
@@ -125,11 +134,11 @@ export const StorageFiltersContent: React.FC = () => {
                     },
                 });
             }}
-            size='xs'
             comboboxProps={{
                 position: 'right-start',
                 width: 'auto',
             }}
+            size={size}
         />
 
         <UIFilterOriginGame
@@ -143,11 +152,11 @@ export const StorageFiltersContent: React.FC = () => {
                     },
                 });
             }}
-            size='xs'
             comboboxProps={{
                 position: 'right-start',
                 width: 'auto',
             }}
+            size={size}
         />
     </Group>;
 };

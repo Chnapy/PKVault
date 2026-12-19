@@ -13,6 +13,7 @@ export const FilterTypes: React.FC = () => {
     name='filter-type'
     staticTypes={staticData.types}
     value={searchValue}
+    valueLimit={2}
     onChange={(types) => startTransition(() => navigate({
       search: {
         filterTypes: types,

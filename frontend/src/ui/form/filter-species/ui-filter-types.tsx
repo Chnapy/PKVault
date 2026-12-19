@@ -25,7 +25,7 @@ export const UIFilterTypes: React.FC<UIFilterTypesProps> = ({ staticTypes, value
       label: type.name,
     }))}
     value={value?.map(String)}
-    onChange={(types) => onChange(types.slice(types.length - 2).map(Number))}
+    onChange={(types) => onChange(types.map(Number))}
     pillsNoWrap
     renderOption={({ option, checked }) => {
       const type = +option.value;
