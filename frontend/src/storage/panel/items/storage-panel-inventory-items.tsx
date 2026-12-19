@@ -7,6 +7,7 @@ import { useSelectContext, useSelectContextActions } from '../../../ui/interacti
 import { useSpriteSizeLocalStorage } from '../../../ui/local-storage/use-storage-size-local-storage';
 import { UISpriteSizeWrapper } from '../../../ui/sprite-img/ui-sprite-size-wrapper';
 import { useSelectCallback } from '../../../util/use-select-callback';
+import { useStorageFilter } from '../../filters/hooks/use-storage-filters';
 import { StorageMainInventoryItem } from '../../item/main/storage-main-inventory-item';
 import { StorageSaveInventoryItem } from '../../item/save/storage-save-inventory-item';
 import { StorageInventoryItemPlaceholder } from '../../item/storage-inventory-item-placeholder';
@@ -49,6 +50,21 @@ export const StoragePanelInventoryItems: React.FC = () => {
                     .map(item => item.id);
                 return new Array<''>(getSlotCount()).fill('').map((none, i) => items[ i ] ?? none);
             }, [ box?.idInt, box?.inventoryType, getSlotCount ])
+        }
+    });
+
+    const filterFn = useStorageFilter();
+
+    const inventoryDisableStateQuery = useStorageGetInventoryItems({ saveId }, {
+        query: {
+            select: useSelectCallback(data => {
+                const items = Object.values(data.data)
+                    .filter(item => !box?.inventoryType || item.type === box?.inventoryType)
+                    .filter(item => item.boxId === box?.idInt)
+                    .sort((i1, i2) => i1.boxSlot - i2.boxSlot)
+                    .map(filterFn);
+                return new Array(getSlotCount()).fill('').map((_, i) => !items[ i ]);
+            }, [ box?.idInt, box?.inventoryType, filterFn, getSlotCount ])
         }
     });
 
@@ -106,6 +122,8 @@ export const StoragePanelInventoryItems: React.FC = () => {
                 loading={isPending}
             />;
 
+        const disabledVisually = inventoryDisableStateQuery.data?.[ i ];
+
         return saveId
             ? <StorageSaveInventoryItem
                 key={nodeId}
@@ -114,6 +132,7 @@ export const StoragePanelInventoryItems: React.FC = () => {
                 pkmId={id}
                 slot={i}
                 selectFromPreviousSelected={selectFromPreviousSelected}
+                disabledVisually={disabledVisually}
             />
             : <StorageMainInventoryItem
                 key={nodeId}
@@ -121,6 +140,7 @@ export const StoragePanelInventoryItems: React.FC = () => {
                 pkmId={id}
                 slot={i}
                 selectFromPreviousSelected={selectFromPreviousSelected}
+                disabledVisually={disabledVisually}
             />;
     });
 

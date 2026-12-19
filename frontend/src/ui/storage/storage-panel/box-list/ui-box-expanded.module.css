@@ -33,3 +33,7 @@
 .slots-container > *:is([data-enabled]) {
     background-color: currentcolor;
 }
+
+.slots-container > *:is([data-filtered]) {
+    opacity: 0.25;
+}

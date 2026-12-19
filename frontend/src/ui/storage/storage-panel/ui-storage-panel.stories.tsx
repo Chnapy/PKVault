@@ -197,6 +197,7 @@ export const Primary: Story = {
                 selected={selected}
                 onSelect={reduce}
                 slotsStates={[ true, true, false, false, false, true ]}
+                slotsFilteredStates={[]}
                 editDropdown='edit'
                 onDelete={console.log}
             />)}
@@ -294,6 +295,7 @@ export const EmptyData: Story = {
                 selected={selected}
                 onSelect={reduce}
                 slotsStates={[ true, true, false, false, false, true ]}
+                slotsFilteredStates={[]}
                 editDropdown='edit'
                 onDelete={console.log}
             />)}

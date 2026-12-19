@@ -24,7 +24,7 @@ export const FiltersCard: React.FC<WithControlsIconsExtraProps> = withErrorCatch
   >
     <FilterSpecies />
 
-    <InputWrapper label={t('dex.filters.status')}>
+    <InputWrapper label={t('filters.status')}>
       <Stack gap='xs'>
         <FilterSeen />
         <FilterCaught />

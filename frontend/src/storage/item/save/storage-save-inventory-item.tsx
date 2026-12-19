@@ -6,7 +6,7 @@ import type { MoveContainerValue } from '../../move/move-container-fns';
 import { useCurrentStorageWithFallback } from '../../panel/hooks/use-current-storage-with-fallback';
 import { StorageInventoryItem, type StorageInventoryItemProps } from '../storage-inventory-item';
 
-type StorageSaveInventoryItemProps = Pick<StorageInventoryItemProps, 'nodeId' | 'selectFromPreviousSelected' | 'slot'> & {
+type StorageSaveInventoryItemProps = Pick<StorageInventoryItemProps, 'nodeId' | 'selectFromPreviousSelected' | 'slot' | 'disabledVisually'> & {
     saveId: number;
     pkmId: string;
 };

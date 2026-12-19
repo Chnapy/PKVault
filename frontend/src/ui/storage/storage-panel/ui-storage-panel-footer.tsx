@@ -9,11 +9,12 @@ export type UIStoragePanelFooterProps = {
     boxSize: number;
     pkmCount: number;
     pkmTotalCount: number;
+    pkmFilteredTotalCount?: number;
     itemsQuantity?: MoveQuantityValue;
     onItemsQuantityChange?: (quantity: MoveQuantityValue) => void;
 };
 
-export const UIStoragePanelFooter: React.FC<UIStoragePanelFooterProps> = ({ boxSize, pkmCount, pkmTotalCount, itemsQuantity, onItemsQuantityChange }) => {
+export const UIStoragePanelFooter: React.FC<UIStoragePanelFooterProps> = ({ boxSize, pkmCount, pkmTotalCount, pkmFilteredTotalCount = pkmTotalCount, itemsQuantity, onItemsQuantityChange }) => {
     const { t } = useTranslate();
 
     return <Text component="div" size='sm'>
@@ -50,7 +51,9 @@ export const UIStoragePanelFooter: React.FC<UIStoragePanelFooterProps> = ({ boxS
                 <NumberFormatter value={pkmCount} />/<NumberFormatter value={boxSize} />
             </Box>
             <Box miw={100} ta='right'>
-                {t('total')} <NumberFormatter value={pkmTotalCount} />
+                {t('total')} {pkmFilteredTotalCount !== pkmTotalCount && <>
+                    <Box component={NumberFormatter} value={pkmFilteredTotalCount} c='teal' fw='bold' />/
+                </>}<NumberFormatter value={pkmTotalCount} />
             </Box>
         </Group>
     </Text>;

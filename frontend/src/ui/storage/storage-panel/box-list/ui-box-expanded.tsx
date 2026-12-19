@@ -15,6 +15,7 @@ import { clsx } from 'clsx';
 
 export type UIBoxExpandedProps = UIExpandableTabsData & {
     slotsStates: boolean[];
+    slotsFilteredStates: boolean[];
     selected: boolean;
     onSelect?: () => void;
     onDelete?: () => void;
@@ -23,7 +24,7 @@ export type UIBoxExpandedProps = UIExpandableTabsData & {
 };
 
 export const UIBoxExpanded: React.FC<UIBoxExpandedProps> = ({
-    id, label, selected, slotsStates, onSelect, onDelete, color, editDropdown
+    id, label, selected, slotsStates, slotsFilteredStates, onSelect, onDelete, color, editDropdown
 }) => {
     const { t } = useTranslate();
 
@@ -112,6 +113,7 @@ export const UIBoxExpanded: React.FC<UIBoxExpandedProps> = ({
                         {slotsStates.map((state, i) => <span
                             key={i}
                             data-enabled={state || undefined}
+                            data-filtered={(state && !slotsFilteredStates[ i ]) || undefined}
                         />)}
                     </SimpleGrid>
                 </Stack>

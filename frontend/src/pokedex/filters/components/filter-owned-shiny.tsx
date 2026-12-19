@@ -32,7 +32,7 @@ export const FilterOwnedShiny: React.FC = () => {
 
   return <UISegmentedControl
     name='shiny'
-    controlLabel={t('dex.filters.owned-shiny')}
+    controlLabel={t('filters.shiny.control')}
     value={currentValue}
     data={data}
     onChange={(value) => startTransition(() => navigate({

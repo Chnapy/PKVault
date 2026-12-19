@@ -6,7 +6,7 @@ import { useCurrentStorage } from '../panel/storage-panel-context';
 import { useStaticData } from '../../hooks/use-static-data';
 
 export type StorageInventoryItemProps =
-  & Pick<UIStorageInventoryItemProps<MoveContainerValue>, 'id' | 'nodeId' | 'name' | 'selected' | 'container' | 'count' | 'slot' | 'onClick' | 'selectFromPreviousSelected'>
+  & Pick<UIStorageInventoryItemProps<MoveContainerValue>, 'id' | 'nodeId' | 'name' | 'selected' | 'container' | 'count' | 'slot' | 'onClick' | 'selectFromPreviousSelected' | 'disabledVisually'>
   & Pick<ItemImgProps, 'item' | 'version'>;
 
 export const StorageInventoryItem: React.FC<StorageInventoryItemProps> = React.memo(({

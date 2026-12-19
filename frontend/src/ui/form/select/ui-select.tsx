@@ -94,7 +94,7 @@ export function UISelect<V extends Primitive>({ name, controlLabel, value, data,
         renderOption={({ option, checked }) => <Group wrap='nowrap' style={{ flexGrow: 1 }}>
             {data.find(d => d.value === option.value)?.icon}
             {option.label}
-            {checked && <CheckIcon style={{ marginLeft: 'auto' }} />}
+            <CheckIcon opacity={checked ? undefined : 0} style={{ marginLeft: 'auto' }} />
         </Group>}
     />;
 };

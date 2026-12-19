@@ -63,18 +63,38 @@ public class GenStaticOthers(
                     GameVersion.COLO, GameVersion.XD, GameVersion.RSBOX,
                 ];
 
-                bool isGameVersion(GameVersion v) => v.IsValidSavedVersion()
+                bool isGameVersion(GameVersion v) => (v.IsValidSavedVersion() && v != GameVersion.CXD)
                     || extraValidVersions.Contains(v);
+
+                EntityContext getContext(GameVersion version)
+                {
+                    var context = version.Context;
+
+                    if (context == EntityContext.None)
+                    {
+                        var parentVersion = Enum.GetValues<GameVersion>().FirstOrDefault(v1 => version.ContainsFromLumped(v1));
+                        if (parentVersion != default)
+                            context = parentVersion.Context;
+                    }
+                    return context;
+                }
 
                 var versionChildren = isGameVersion(version)
                     ? []
                     : Enum.GetValues<GameVersion>()
                         .Where(v => isGameVersion(v) && version.ContainsFromLumped(v)).ToArray();
 
+                if (version == GameVersion.CXD)
+                    versionChildren = [GameVersion.COLO, GameVersion.XD];
+
                 // version.Context is not fully reliable for non-game version
                 var context = versionChildren.Length > 0
-                    ? versionChildren.Max(v => v.Context)
-                    : version.Context;
+                    ? versionChildren.Max(v => getContext(v))
+                    : getContext(version);
+
+                var generation = version.Generation == 0
+                    ? context.Generation
+                    : version.Generation;
 
                 return new StaticVersion(
                     Id: (byte)version,
@@ -82,7 +102,7 @@ public class GenStaticOthers(
                     Context: context,
                     IsGameVersion: isGameVersion(version),
                     Children: versionChildren,
-                    Generation: version.Generation,
+                    Generation: generation,
                     Region: await versionRegion,
                     Pokedexes: await versionPokedexes,
                     MaxSpeciesId: blankSave?.MaxSpeciesID ?? 0,

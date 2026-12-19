@@ -85,7 +85,7 @@ export const DexSyncAdvancedAction: React.FC<{
         const name = save && staticData.versions[ save.displayedVersion ]?.name;
 
         return <Group wrap='nowrap'>
-          {checked && <CheckIcon />}
+          <CheckIcon opacity={checked ? undefined : 0} />
           <UIGameImg
             version={save?.displayedVersion ?? null}
             size='1lh'

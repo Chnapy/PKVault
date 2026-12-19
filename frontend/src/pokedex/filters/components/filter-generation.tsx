@@ -17,13 +17,13 @@ export const FilterGeneration: React.FC = () => {
 
   const options = allGenerations.map((generation) => ({
     value: generation.toString(),
-    label: t('dex.filters.generations.option', { generation, regions: staticData.generations[ generation ]?.regions.join(', ') }),
+    label: t('filters.generations.option', { generation, regions: staticData.generations[ generation ]?.regions.join(', ') }),
   }));
 
   return <UIMultiSelect
     name='filter-generation'
-    controlLabel={t('dex.filters.generations.controls-label')}
-    label={t('dex.filters.generations')}
+    controlLabel={t('filters.generations.controls-label')}
+    label={t('filters.generations')}
     data={options}
     value={searchValue.map(String)}
     onChange={(values) => startTransition(() => navigate({
