@@ -9,5 +9,5 @@ export const getSpeciesNO = (species: number) => {
     str = "0" + str;
   }
 
-  return str;
+  return '#' + str;
 };

@@ -13,6 +13,7 @@ import type { MoveContainerValue } from '../../move/move-container-fns';
 import { useCurrentStorage } from '../../panel/storage-panel-context';
 import { StorageItem, type StorageItemProps } from '../storage-item';
 import { StorageItemHeldItem } from '../storage-item-held-item';
+import { StorageFeaturedData } from '../featured-data/storage-featured-data';
 
 type StorageSaveItemProps = Pick<StorageItemProps, 'nodeId' | 'selectFromPreviousSelected' | 'disabledVisually'> & {
     saveId: number;
@@ -45,6 +46,7 @@ export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
                     'form', 'gender', 'contextVersion', 'heldItem',
                     'isAlpha', 'canGigantamax', 'isShiny', 'nSparkle', 'isEgg', 'isShadow', 'isStarter', 'isDuplicate', 'party',
                     'canEvolve',
+                    'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation',
                 ]);
             }, [ pkmId ])
         );
@@ -119,7 +121,7 @@ export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
                 isDuplicate={savePkm.isDuplicate}
                 heldItem={heldItemNode}
                 warning={!!pkmLegality && !pkmLegality.isValid}
-                level={savePkm.level}
+                featuredData={<StorageFeaturedData {...savePkm} />}
                 party={savePkm.party >= 0 ? savePkm.party : undefined}
                 canEvolve={canEvolve}
                 attached={isAttached}

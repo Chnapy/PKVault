@@ -2,6 +2,7 @@ import { Progress, Table } from '@mantine/core';
 import type React from 'react';
 import { useTranslate } from '../../../../../translate/i18n';
 import { baseTheme } from '../../../../base-theme';
+import { statsConstants } from '../stats/utils/stats-constants';
 
 type ContestProps = {
     index: number;
@@ -49,7 +50,7 @@ export const UIContest: React.FC<ContestProps> = ({ index, value }) => {
         </Table.Th>
         <Table.Td align='center'>
             <Progress
-                value={value / 255 * 100}
+                value={value / statsConstants.maxContest * 100}
                 color={color}
                 style={{ alignSelf: 'stretch', justifySelf: 'stretch', flexGrow: 1 }}
             />

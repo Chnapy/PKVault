@@ -7,7 +7,6 @@ import { UIIconWrapper } from '../../icon/ui-icon-wrapper';
 import { UINIcon } from '../../icon/ui-n-icon';
 import { UIShinyIcon } from '../../icon/ui-shiny-icon';
 import { UIPokedexIcons } from '../../pokedex/icons/ui-pokedex-icons';
-import { UIDetailsLevel } from '../storage-details/ui-details-level';
 import classes from './ui-storage-item-icons.module.css';
 
 export type UIStorageItemIconsProps = {
@@ -19,7 +18,7 @@ export type UIStorageItemIconsProps = {
     canGigantamax?: boolean;
     isShiny?: boolean;
     isN?: boolean;
-    level?: number;
+    featuredData?: React.ReactNode;
     nbrVariants?: number;
     hasDisabledVariant?: boolean;
     isExternal?: boolean;
@@ -32,7 +31,7 @@ export type UIStorageItemIconsProps = {
 };
 
 export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
-    heldItem, isStarter, isAlpha, gameHasAlpha, canGigantamax, isShiny, isN, level, party, nbrVariants = 0,
+    heldItem, isStarter, isAlpha, gameHasAlpha, canGigantamax, isShiny, isN, featuredData, party, nbrVariants = 0,
     hasDisabledVariant, isExternal, canEvolve, attached, needSynchronize,
     isDuplicate, attachBroken, warning,
 }) => {
@@ -62,7 +61,7 @@ export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
                         <ExternalLinkIcon />
                     </UIIconWrapper>}
                 </Group>
-                {level !== undefined && <UIDetailsLevel level={level} />}
+                {featuredData}
             </Stack>
         </Stack>
 

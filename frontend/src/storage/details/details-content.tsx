@@ -22,6 +22,7 @@ import { UIDetailsContentOrigin } from '../../ui/storage/storage-details/content
 import { UIDetailsContentStats } from '../../ui/storage/storage-details/content/stats/ui-details-content-stats';
 import { UIDetailsStatsRow, type UIDetailsStatName, type UIDetailsStatsRowProps } from '../../ui/storage/storage-details/content/stats/ui-details-stats-row';
 import { UIDetailsStatsTotalRow } from '../../ui/storage/storage-details/content/stats/ui-details-stats-total-row';
+import { statsConstants } from '../../ui/storage/storage-details/content/stats/utils/stats-constants';
 import { UIDetailsContent, type UIDetailsContentProps } from '../../ui/storage/storage-details/content/ui-details-content';
 import { UIDetailsContentExpanded } from '../../ui/storage/storage-details/content/ui-details-content-expanded';
 import { UIDetailsContentSummary } from '../../ui/storage/storage-details/content/ui-details-content-summary';
@@ -200,7 +201,7 @@ export const DetailsContent: React.FC = withErrorCatcher('default', () => {
                     total={totalStats}
                     level={pkm.level}
                     maxIv={staticData.versions[ pkm.contextVersion ]?.maxIV}
-                    maxEvTotal={pkm.generation > 2 ? 510 : 65535 * 6}
+                    maxEvTotal={pkm.generation > 2 ? statsConstants.maxEvTotal : statsConstants.maxEvTotalGB}
                     iv={totalIvs}
                     ev={totalEvs}
                 />

@@ -68,7 +68,7 @@ export const UIDetailsMain: React.FC<UIDetailsMainProps> = ({
             </Group>
 
             <Group wrap='nowrap'>
-                <Text component='b' size='lg'>#{getSpeciesNO(species)}</Text>
+                <Text component='b' size='lg'>{getSpeciesNO(species)}</Text>
                 <Text
                     size='lg'
                     tt='uppercase'

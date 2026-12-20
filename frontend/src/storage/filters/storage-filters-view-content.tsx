@@ -1,10 +1,13 @@
-import { Group, useMatches } from '@mantine/core';
+import { useMatches } from '@mantine/core';
 import type React from 'react';
 import { useTranslate } from '../../translate/i18n';
 import { UISelect } from '../../ui/form/select/ui-select';
+import { storageFeaturedDataOptions, useFeaturedDataKey, type FeaturedDataKey } from '../item/featured-data/storage-featured-data-options';
 
 export const StorageFiltersViewContent: React.FC = () => {
     const { t } = useTranslate();
+
+    const [ featuredDataKey, setFeaturedDataKey ] = useFeaturedDataKey();
 
     const { size } = useMatches({
         base: {
@@ -15,108 +18,78 @@ export const StorageFiltersViewContent: React.FC = () => {
         },
     });
 
-    return <Group>
-        <UISelect
-            name='bottom-right-view'
-            controlLabel={t('action.select')}
-            label='Data displayed on bottom-right'
-            value={''}
-            data={[
-                { value: 'level', label: 'level' },
-                { value: 'species', label: 'species' },
-                { value: 'gender', label: 'gender' },
-
-                { value: 'stats-total', label: 'stats-total' },
-                { value: 'stats-hp', label: 'stats-hp' },
-                { value: 'stats-atk', label: 'stats-atk' },
-                { value: 'stats-def', label: 'stats-def' },
-                { value: 'stats-asp', label: 'stats-asp' },
-                { value: 'stats-dsp', label: 'stats-dsp' },
-                { value: 'stats-spe', label: 'stats-spe' },
-                { value: 'ev-total', label: 'ev-total' },
-                { value: 'ev-hp', label: 'ev-hp' },
-                { value: 'ev-atk', label: 'ev-atk' },
-                { value: 'ev-def', label: 'ev-def' },
-                { value: 'ev-asp', label: 'ev-asp' },
-                { value: 'ev-dsp', label: 'ev-dsp' },
-                { value: 'ev-spe', label: 'ev-spe' },
-                { value: 'iv-total', label: 'iv-total' },
-                { value: 'iv-hp', label: 'iv-hp' },
-                { value: 'iv-atk', label: 'iv-atk' },
-                { value: 'iv-def', label: 'iv-def' },
-                { value: 'iv-asp', label: 'iv-asp' },
-                { value: 'iv-dsp', label: 'iv-dsp' },
-                { value: 'iv-spe', label: 'iv-spe' },
-                { value: 'iv-perfect-count', label: 'iv-perfect-count' },
-                { value: 'contest-cool', label: 'contest-cool' },
-                { value: 'contest-beauty', label: 'contest-beauty' },
-                { value: 'contest-cute', label: 'contest-cute' },
-                { value: 'contest-clever', label: 'contest-clever' },
-                { value: 'contest-tough', label: 'contest-tough' },
-                { value: 'ribbon-count', label: 'ribbon-count' },
-
-                { value: 'ball', label: 'ball' },
-                { value: 'origin-game', label: 'origin-game' },
-                { value: 'origin-trainer', label: 'origin-trainer' },
-            ]}
-            groups={[
-                {
-                    group: 'basics',
-                    items: [
-                        'level',
-                        'species',
-                        'gender',
-                    ],
-                },
-                {
-                    group: 'stats',
-                    items: [
-                        'stats-total',
-                        'stats-hp',
-                        'stats-atk',
-                        'stats-def',
-                        'stats-asp',
-                        'stats-dsp',
-                        'stats-spe',
-                        'ev-total',
-                        'ev-hp',
-                        'ev-atk',
-                        'ev-def',
-                        'ev-asp',
-                        'ev-dsp',
-                        'ev-spe',
-                        'iv-total',
-                        'iv-hp',
-                        'iv-atk',
-                        'iv-def',
-                        'iv-asp',
-                        'iv-dsp',
-                        'iv-spe',
-                        'iv-perfect-count',
-                        'contest-cool',
-                        'contest-beauty',
-                        'contest-cute',
-                        'contest-clever',
-                        'contest-tough',
-                        'ribbon-count',
-                    ],
-                },
-                {
-                    group: 'origin',
-                    items: [
-                        'ball',
-                        'origin-game',
-                        'origin-trainer',
-                    ],
-                },
-            ]}
-            onChange={value => { }}
-            // __vars={() => ({
-            //     '--input-height': '25px',
-            //     '--input-size': '25px',
-            // })}
-            // ml='auto'
-            size={size}
-        />
-    </Group>;
+    return <UISelect<FeaturedDataKey>
+        name='featured-data-input'
+        controlLabel={t('action.select')}
+        label={t('storage.featured-data.label')}
+        value={featuredDataKey}
+        leftSection={storageFeaturedDataOptions.find(opt => opt.key === featuredDataKey)?.icon}
+        data={storageFeaturedDataOptions.map(opt => ({
+            value: opt.key,
+            label: t(`storage.featured-data.${opt.key}`),
+            disabled: opt.key === featuredDataKey,
+            icon: opt.icon,
+        }))}
+        groups={[
+            {
+                group: t('storage.featured-data.group.basics'),
+                items: [
+                    'level',
+                    'species',
+                    'gender',
+                ],
+            },
+            {
+                group: t('storage.featured-data.group.stats'),
+                items: [
+                    'stats-total',
+                    'stats-hp',
+                    'stats-atk',
+                    'stats-def',
+                    'stats-spa',
+                    'stats-spd',
+                    'stats-spe',
+                    'ev-total',
+                    'ev-hp',
+                    'ev-atk',
+                    'ev-def',
+                    'ev-spa',
+                    'ev-spd',
+                    'ev-spe',
+                    'iv-total',
+                    'iv-hp',
+                    'iv-atk',
+                    'iv-def',
+                    'iv-spa',
+                    'iv-spd',
+                    'iv-spe',
+                    'iv-perfect-count',
+                    'contest-cool',
+                    'contest-beauty',
+                    'contest-cute',
+                    'contest-smart',
+                    'contest-tough',
+                    'ribbon-count',
+                ],
+            },
+            {
+                group: t('storage.featured-data.group.origin'),
+                items: [
+                    'ball',
+                    'origin-game',
+                    'origin-trainer',
+                ],
+            },
+        ]}
+        onChange={value => {
+            if (value)
+                setFeaturedDataKey(value);
+        }}
+        size={size}
+        comboboxProps={{
+            position: 'top',
+            width: 'auto',
+        }}
+        floatingHeight='viewport'
+    />;
 };

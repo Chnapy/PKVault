@@ -13,6 +13,7 @@ import type { MoveContainerValue } from '../../move/move-container-fns';
 import { useCurrentStorage } from '../../panel/storage-panel-context';
 import { StorageItem, type StorageItemProps } from '../storage-item';
 import { StorageItemHeldItem } from '../storage-item-held-item';
+import { StorageFeaturedData } from '../featured-data/storage-featured-data';
 
 type StorageMainItemProps = Pick<StorageItemProps, 'nodeId' | 'selectFromPreviousSelected' | 'disabledVisually'> & {
     pkmId: string;
@@ -47,6 +48,7 @@ export const StorageMainItem: React.FC<StorageMainItemProps> = withErrorCatcher(
                     mainVariant: mainVariant && pick(mainVariant, [
                         'id', 'species', 'nickname', 'level', 'boxId', 'boxSlot', 'contextVersion', 'context',
                         'form', 'gender', 'isEgg', 'isAlpha', 'canGigantamax', 'isShiny', 'nSparkle', 'isShadow', 'isExternal', 'heldItem',
+                        'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation',
                     ]),
                     canEvolve,
                     hasDisabledVariant,
@@ -113,7 +115,7 @@ export const StorageMainItem: React.FC<StorageMainItemProps> = withErrorCatcher(
                 isN={nSparkle}
                 isExternal={isExternal}
                 warning={pkmLegalityMap.some(value => !value.isValid)}
-                level={level}
+                featuredData={<StorageFeaturedData {...mainVariant} />}
                 nbrVariants={variants.length}
                 hasDisabledVariant={hasDisabledVariant}
                 attached={isAttached}
