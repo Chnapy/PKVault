@@ -1,4 +1,4 @@
-import { Button, Card, Divider, Group, OverflowList, Text, Title, Tooltip } from '@mantine/core';
+import { Button, Card, Divider, Group, OverflowList, Text, Title, Tooltip, useMatches } from '@mantine/core';
 import { SaveIcon, ShieldCheckIcon, SortDescIcon } from 'lucide-react';
 import React from 'react';
 import { useTranslate } from '../../translate/i18n';
@@ -17,11 +17,16 @@ export type UIActionsPanelProps = UIActionsDrawerContentProps;
 export const UIActionsPanel: React.FC<UIActionsPanelProps> = ({ data, onDelete, onSave }) => {
     const { panelProps, nodeId, childScopeId, controlIcons } = usePanelControls('actions');
 
+    const padding = useMatches({
+        base: 'xs',
+        xl: 'sm',
+    });
+
     return <WithControlsIcons placement='out' icons={controlIcons('open')} w='100%'>
         <Card
             orientation='horizontal'
             w='100%'
-            p='sm'
+            p={padding}
             pl='md'
             {...panelProps}
         >

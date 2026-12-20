@@ -1,4 +1,4 @@
-import { Container, Grid, Stack } from '@mantine/core';
+import { Container, Grid, Stack, useMatches } from '@mantine/core';
 import { doesFocusableExist, getCurrentFocusKey } from '@noriginmedia/norigin-spatial-navigation-core';
 import React from 'react';
 import { ErrorCatcher } from '../../../error/error-catcher';
@@ -23,6 +23,11 @@ export const UIAppLayout: React.FC<UIAppLayoutProps> = ({ header, bottom, footer
         }
     }, [ header, bottom, footer, children, restoreFocus ]);
 
+    const spacing = useMatches({
+        base: 'sm',
+        xl: 'md',
+    });
+
     return <UIFrame>
         <ErrorCatcher>
             {header}
@@ -30,8 +35,8 @@ export const UIAppLayout: React.FC<UIAppLayoutProps> = ({ header, bottom, footer
             <UISpriteSizeWrapper<typeof Container>
                 component={Container}
                 speciesSize='md'
-                fluid style={{ overflow: 'hidden', flexGrow: 1 }} w='100%' p='md'>
-                <Stack h='100%'>
+                fluid style={{ overflow: 'hidden', flexGrow: 1 }} w='100%' p={spacing}>
+                <Stack h='100%' gap={spacing}>
                     {children}
 
                     <Grid grow mt='auto'>
