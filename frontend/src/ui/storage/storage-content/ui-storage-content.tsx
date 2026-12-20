@@ -40,13 +40,26 @@ export const UIStorageContent: React.FC<UIStorageContentProps> = ({ id, left, ri
         return itemWidth / spriteInitialWidth;
     };
 
-    const speciesSize = useMatches({
+    let speciesSize = useMatches({
         base: 0.5,
         xs: 0.75,
         sm: getViewportSpeciesSize(),
         // md: 0.75,
         lg: speciesSizeRaw,
     });
+
+    // specific logic for SteamDeck
+    // includes height in speciesSize compute
+    // since SteamDeck real height can be reduced to 718px
+    const baseHeight = 768;
+    const scrollHeight = 519;
+    const baseWidth = 1266;
+    if (window.innerWidth > baseWidth && window.innerHeight < baseHeight) {
+        const heightDiff = baseHeight - window.innerHeight;
+        const heightSpeciesSize = (scrollHeight - heightDiff) / scrollHeight;
+        if (heightSpeciesSize < speciesSize)
+            speciesSize = heightSpeciesSize;
+    }
 
     const itemSize: UISpriteSizeWrapperProps[ 'itemSize' ] = storageMode === 'inventory'
         ? speciesSize * 2
