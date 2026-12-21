@@ -46,7 +46,7 @@ export const StorageSaveItem: React.FC<StorageSaveItemProps> = withErrorCatcher(
                     'form', 'gender', 'contextVersion', 'heldItem',
                     'isAlpha', 'canGigantamax', 'isShiny', 'nSparkle', 'isEgg', 'isShadow', 'isStarter', 'isDuplicate', 'party',
                     'canEvolve',
-                    'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation',
+                    'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation', 'ribbons',
                 ]);
             }, [ pkmId ])
         );

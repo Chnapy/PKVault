@@ -60,7 +60,7 @@ export const getGameInfos = (version: GameVersion | null, isEnabled: boolean = t
   }
 
   // pkvault
-  if (!version) {
+  if (version === null) {
     return {
       img: '/logo.svg',
       color: 'primary',

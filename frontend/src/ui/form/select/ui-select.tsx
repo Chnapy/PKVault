@@ -71,10 +71,12 @@ export function UISelect<V extends Primitive>({ name, controlLabel, value, data,
 
     const leftSection = rest.leftSection ?? data.find(d => d.value === value)?.icon;
 
+    const dataByValue = Object.fromEntries(data.map(item => [ String(item.value), item ]));
+
     const finalData = groups
         ? groups.map(group => ({
             ...group,
-            items: data.filter(item => group.items.includes(item.value)),
+            items: group.items.map(value => dataByValue[ String(value) ]!),
         }))
         : data;
 

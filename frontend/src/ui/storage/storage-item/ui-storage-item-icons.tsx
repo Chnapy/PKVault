@@ -41,7 +41,7 @@ export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
         </Box>}
 
         <Stack
-            pos='absolute' bottom={4} right={4} top={4 + 18 + 4}
+            pos='absolute' bottom={4} right={4} top={4 + 18}
             align='flex-end' justify='flex-end' gap={2}
             style={{ overflow: 'hidden' }}
         >

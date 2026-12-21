@@ -26,13 +26,13 @@ export const StorageFiltersViewContent: React.FC = () => {
         leftSection={storageFeaturedDataOptions.find(opt => opt.key === featuredDataKey)?.icon}
         data={storageFeaturedDataOptions.map(opt => ({
             value: opt.key,
-            label: t(`storage.featured-data.${opt.key}`),
+            label: opt.label(t),
             disabled: opt.key === featuredDataKey,
             icon: opt.icon,
         }))}
         groups={[
             {
-                group: t('storage.featured-data.group.basics'),
+                group: t('details.summary.title'),
                 items: [
                     'level',
                     'species',
@@ -40,23 +40,20 @@ export const StorageFiltersViewContent: React.FC = () => {
                 ],
             },
             {
-                group: t('storage.featured-data.group.stats'),
+                group: t('details.stats.title'),
                 items: [
-                    'stats-total',
                     'stats-hp',
                     'stats-atk',
                     'stats-def',
                     'stats-spa',
                     'stats-spd',
                     'stats-spe',
-                    'ev-total',
-                    'ev-hp',
-                    'ev-atk',
-                    'ev-def',
-                    'ev-spa',
-                    'ev-spd',
-                    'ev-spe',
-                    'iv-total',
+                    'stats-total',
+                ],
+            },
+            {
+                group: t('details.stats.ivs.iv'),
+                items: [
                     'iv-hp',
                     'iv-atk',
                     'iv-def',
@@ -64,6 +61,24 @@ export const StorageFiltersViewContent: React.FC = () => {
                     'iv-spd',
                     'iv-spe',
                     'iv-perfect-count',
+                    'iv-total',
+                ],
+            },
+            {
+                group: t('details.stats.evs.ev'),
+                items: [
+                    'ev-hp',
+                    'ev-atk',
+                    'ev-def',
+                    'ev-spa',
+                    'ev-spd',
+                    'ev-spe',
+                    'ev-total',
+                ],
+            },
+            {
+                group: t('details.contest'),
+                items: [
                     'contest-cool',
                     'contest-beauty',
                     'contest-cute',
@@ -73,11 +88,11 @@ export const StorageFiltersViewContent: React.FC = () => {
                 ],
             },
             {
-                group: t('storage.featured-data.group.origin'),
+                group: t('details.origin'),
                 items: [
-                    'ball',
                     'origin-game',
                     'origin-trainer',
+                    'ball',
                 ],
             },
         ]}

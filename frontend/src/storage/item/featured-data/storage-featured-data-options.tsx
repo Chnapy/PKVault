@@ -1,16 +1,19 @@
+import { Group } from '@mantine/core';
 import { useLocalStorage } from '@mantine/hooks';
-import { CatIcon, ChartColumnBigIcon, ChartColumnIcon, ChartNoAxesCombinedIcon, ChartRadarIcon, IdCardIcon, RibbonIcon, SigmaIcon, StarIcon, TrendingUpIcon, VenusAndMarsIcon } from 'lucide-react';
+import type { TFunction } from 'i18next';
+import { HashIcon, IdCardIcon, SigmaIcon, StarIcon, TrendingUpIcon, VenusAndMarsIcon } from 'lucide-react';
 import type React from 'react';
-import type { PkmBaseDTO } from '../../../data/sdk/model';
+import { GameVersion, type PkmBaseDTO } from '../../../data/sdk/model';
 import { useStaticData } from '../../../hooks/use-static-data';
 import { BallImg } from '../../../img/ball-img';
 import { getSpeciesNO } from '../../../pokedex/list/dex-item/util/get-species-no';
 import { baseTheme } from '../../../ui/base-theme';
-import { UIBallIcon } from '../../../ui/icon/ui-ball-icon';
+import { UIBubble } from '../../../ui/bubble/ui-bubble';
 import { UIGender } from '../../../ui/icon/ui-gender';
 import { UIGameImg } from '../../../ui/sprite-img/ui-game-img';
 import { statsConstants } from '../../../ui/storage/storage-details/content/stats/utils/stats-constants';
 import { UIDetailsLevel } from '../../../ui/storage/storage-details/ui-details-level';
+import { Ribbon } from '../../details/ribbon/ribbon';
 import { ValueWithProgress } from './utils/value-with-progress';
 
 export type FeaturedDataKey = typeof storageFeaturedDataOptions[ number ][ 'key' ];
@@ -23,6 +26,7 @@ export type FeaturedDataProps = Pick<
 type Option = {
     key: string;
     Component: React.FC<FeaturedDataProps>;
+    label: (t: TFunction<'ns', undefined>) => string;
     icon?: React.ReactNode;
 };
 
@@ -35,16 +39,19 @@ export const storageFeaturedDataOptions = [
         >
             <UIDetailsLevel level={level} />
         </ValueWithProgress>,
+        label: t => `${t('details.level')}1-100`,
         icon: <TrendingUpIcon />,
     },
     {
         key: 'species',
         Component: ({ species }) => getSpeciesNO(species),
-        icon: <CatIcon />,
+        label: t => t('filters.species'),
+        icon: <HashIcon />,
     },
     {
         key: 'gender',
         Component: ({ gender }) => <UIGender gender={gender} />,
+        label: t => t('filters.genders'),
         icon: <VenusAndMarsIcon />,
     },
     {
@@ -53,6 +60,7 @@ export const storageFeaturedDataOptions = [
             value={stats.reduce((v, acc) => v + acc, 0)}
             maxValue={statsConstants.maxStat * stats.length}
         />,
+        label: t => `${t('details.stats.title')} - ${t('total')}`,
         icon: <SigmaIcon />,
     },
     {
@@ -62,7 +70,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.hp}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.hp')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.hp} />,
     },
     {
         key: 'stats-atk',
@@ -71,7 +80,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.atk}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.atk')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.atk} />,
     },
     {
         key: 'stats-def',
@@ -80,7 +90,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.def}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.def')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.def} />,
     },
     {
         key: 'stats-spa',
@@ -89,7 +100,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.spa}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.spa')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spa} />,
     },
     {
         key: 'stats-spd',
@@ -98,7 +110,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.spd}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.spd')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spd} />,
     },
     {
         key: 'stats-spe',
@@ -107,7 +120,8 @@ export const storageFeaturedDataOptions = [
             color={baseTheme.other.stats.spe}
             maxValue={statsConstants.maxStat}
         />,
-        icon: <ChartColumnBigIcon />,
+        label: t => `${t('details.stats.title')} - ${t('details.stats.spe')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spe} />,
     },
     {
         key: 'ev-total',
@@ -116,6 +130,7 @@ export const storageFeaturedDataOptions = [
             color='blue'
             maxValue={generation > 2 ? statsConstants.maxEvTotal : statsConstants.maxEvTotalGB}
         />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('total')}`,
         icon: <SigmaIcon />,
     },
     {
@@ -129,7 +144,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.hp')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.hp} />,
     },
     {
         key: 'ev-atk',
@@ -142,7 +158,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.atk')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.atk} />,
     },
     {
         key: 'ev-def',
@@ -155,7 +172,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.def')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.def} />,
     },
     {
         key: 'ev-spa',
@@ -168,7 +186,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.spa')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spa} />,
     },
     {
         key: 'ev-spd',
@@ -181,7 +200,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.spd')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spd} />,
     },
     {
         key: 'ev-spe',
@@ -194,7 +214,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxEV}
             />;
         },
-        icon: <ChartNoAxesCombinedIcon />,
+        label: t => `${t('details.stats.evs.ev')} - ${t('details.stats.spe')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spe} />,
     },
     {
         key: 'iv-total',
@@ -209,6 +230,7 @@ export const storageFeaturedDataOptions = [
                 maxValue={maxIv ? maxIv * iVs.length : maxIv}
             />;
         },
+        label: t => `${t('details.stats.ivs.iv')} - ${t('total')}`,
         icon: <SigmaIcon />,
     },
     {
@@ -222,7 +244,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.hp')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.hp} />,
     },
     {
         key: 'iv-atk',
@@ -235,7 +258,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.atk')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.atk} />,
     },
     {
         key: 'iv-def',
@@ -248,7 +272,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.def')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.def} />,
     },
     {
         key: 'iv-spa',
@@ -261,7 +286,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.spa')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spa} />,
     },
     {
         key: 'iv-spd',
@@ -274,7 +300,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.spd')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spd} />,
     },
     {
         key: 'iv-spe',
@@ -287,7 +314,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={staticData.versions[ contextVersion ]?.maxIV}
             />;
         },
-        icon: <ChartColumnIcon />,
+        label: t => `${t('details.stats.ivs.iv')} - ${t('details.stats.spe')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.stats.spe} />,
     },
     {
         key: 'iv-perfect-count',
@@ -305,6 +333,7 @@ export const storageFeaturedDataOptions = [
                 maxValue={iVs.length}
             />;
         },
+        label: t => `${t('details.stats.ivs.iv')} - ${t('storage.featured-data.iv-perfect-count')}`,
         icon: <StarIcon />,
     },
     {
@@ -319,7 +348,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={statsConstants.maxContest}
             />;
         },
-        icon: <ChartRadarIcon />,
+        label: t => `${t('details.contest')} - ${t('details.contest.cool')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.contest.cool} />,
     },
     {
         key: 'contest-beauty',
@@ -333,7 +363,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={statsConstants.maxContest}
             />;
         },
-        icon: <ChartRadarIcon />,
+        label: t => `${t('details.contest')} - ${t('details.contest.beauty')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.contest.beauty} />,
     },
     {
         key: 'contest-cute',
@@ -347,7 +378,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={statsConstants.maxContest}
             />;
         },
-        icon: <ChartRadarIcon />,
+        label: t => `${t('details.contest')} - ${t('details.contest.cute')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.contest.cute} />,
     },
     {
         key: 'contest-smart',
@@ -361,7 +393,8 @@ export const storageFeaturedDataOptions = [
                 maxValue={statsConstants.maxContest}
             />;
         },
-        icon: <ChartRadarIcon />,
+        label: t => `${t('details.contest')} - ${t('details.contest.smart')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.contest.smart} />,
     },
     {
         key: 'contest-tough',
@@ -375,26 +408,41 @@ export const storageFeaturedDataOptions = [
                 maxValue={statsConstants.maxContest}
             />;
         },
-        icon: <ChartRadarIcon />,
+        label: t => `${t('details.contest')} - ${t('details.contest.tough')}`,
+        icon: <UIBubble p='sm' m='sm' bg={baseTheme.other.contest.tough} />,
     },
     {
         key: 'ribbon-count',
-        Component: ({ ribbons }) => ribbons && Object.keys(ribbons).length,
-        icon: <RibbonIcon />,
+        Component: ({ ribbons }) => {
+            const keys = Object.keys(ribbons ?? {});
+            const firstRibbonKey = keys[ 0 ];
+            if (!firstRibbonKey)
+                return null;
+
+            return <Group gap='xs' fz='md' fw='bold'>
+                {keys.length > 1 && keys.length}
+                <Ribbon name={firstRibbonKey} count={ribbons![ firstRibbonKey ]!} h={20} />
+            </Group>;
+        },
+        label: t => t('storage.featured-data.ribbon-count'),
+        icon: <Ribbon name='RibbonEffort' count={1} h={20} mx={-2} />,
     },
     {
         key: 'ball',
         Component: ({ ball }) => <BallImg item={ball} style={{ margin: -6 }} />,
+        label: t => t('details.ball'),
         icon: <BallImg item={4} style={{ margin: -7 }} />,
     },
     {
         key: 'origin-game',
         Component: ({ version }) => <UIGameImg version={version} size={20} style={{ borderRadius: 0 }} />,
-        icon: <UIBallIcon />,
+        label: t => t('details.origin'),
+        icon: <UIGameImg version={GameVersion.Any} size='1lh' style={{ marginInline: -4 }} />,
     },
     {
         key: 'origin-trainer',
         Component: ({ originTrainerName }) => originTrainerName,
+        label: t => t('save.ot'),
         icon: <IdCardIcon />,
     },
 ] as const satisfies Option[];

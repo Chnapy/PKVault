@@ -48,7 +48,7 @@ export const StorageMainItem: React.FC<StorageMainItemProps> = withErrorCatcher(
                     mainVariant: mainVariant && pick(mainVariant, [
                         'id', 'species', 'nickname', 'level', 'boxId', 'boxSlot', 'contextVersion', 'context',
                         'form', 'gender', 'isEgg', 'isAlpha', 'canGigantamax', 'isShiny', 'nSparkle', 'isShadow', 'isExternal', 'heldItem',
-                        'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation',
+                        'stats', 'eVs', 'iVs', 'version', 'ball', 'originTrainerName', 'generation', 'ribbons',
                     ]),
                     canEvolve,
                     hasDisabledVariant,
