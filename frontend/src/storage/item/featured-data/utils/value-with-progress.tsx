@@ -1,4 +1,4 @@
-import { Group, Progress, type DefaultMantineColor } from '@mantine/core';
+import { Group, NumberFormatter, Progress, type DefaultMantineColor } from '@mantine/core';
 import type React from 'react';
 
 export const ValueWithProgress: React.FC<{
@@ -11,7 +11,7 @@ export const ValueWithProgress: React.FC<{
 
     return <Group gap='sm'>
         {children ?? <span>
-            {value}
+            <NumberFormatter value={value} />
         </span>}
         {progressValue !== undefined && <Progress
             color={color}

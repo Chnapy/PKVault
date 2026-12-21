@@ -40,7 +40,11 @@ export const UIStorageItemIcons: React.FC<UIStorageItemIconsProps> = ({
             {heldItem}
         </Box>}
 
-        <Stack pos='absolute' bottom={4} right={4} align='flex-end' gap={2}>
+        <Stack
+            pos='absolute' bottom={4} right={4} top={4 + 18 + 4}
+            align='flex-end' justify='flex-end' gap={2}
+            style={{ overflow: 'hidden' }}
+        >
             {isStarter && <UIIconWrapper variant='filled' color='red'>
                 <HeartIcon />
             </UIIconWrapper>}
