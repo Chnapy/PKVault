@@ -1,6 +1,7 @@
 import { Grid, Progress } from '@mantine/core';
 import React from 'react';
 import { useTranslate } from '../../../../../translate/i18n';
+import { statsConstants } from '../stats/utils/stats-constants';
 
 export type UIDetailsContentMiscProps = {
     isEgg?: boolean;
@@ -23,10 +24,10 @@ export const UIDetailsContentMisc: React.FC<UIDetailsContentMiscProps> = ({
             <Progress
                 value={
                     (isEgg ? eggHatchCount : friendship)
-                    / 255 * 100
+                    / statsConstants.maxFriendship * 100
                 }
                 // color={color}
-                animated={friendship >= 255}
+                animated={friendship >= statsConstants.maxFriendship}
                 style={{ flexGrow: 1 }}
             />
         </Grid.Col>

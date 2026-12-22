@@ -5,6 +5,7 @@ import { useTranslate } from '../../../../../translate/i18n';
 import { switchUtil } from '../../../../../util/switch-util';
 import { baseTheme } from '../../../../base-theme';
 import classes from './ui-details-content-stats.module.css';
+import { statsConstants } from './utils/stats-constants';
 
 export type UIDetailsStatName = keyof typeof baseTheme.other.stats;
 
@@ -33,10 +34,7 @@ export const UIDetailsStatsRow: React.FC<UIDetailsStatsRowProps> = ({ stat, valu
         'spe': t('details.stats.spe'),
     });
 
-    const maxStats = 400;
-    const minStats = 5;
-
-    const maxStatsRatio = minStats + (maxStats - minStats) * (level / 100);
+    const maxStatsRatio = statsConstants.minStat + (statsConstants.maxStat - statsConstants.minStat) * (level / 100);
     const progressValue = value / maxStatsRatio * 100;
 
     return <Table.Tr>

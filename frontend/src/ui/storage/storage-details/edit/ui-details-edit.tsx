@@ -104,7 +104,7 @@ export const UIDetailsEdit: React.FC<UIDetailsEditProps> = ({
             </Stack>
 
             {!hideCheats && <InputWrapper
-                label={t('details.stats.evs')}
+                label={t('details.stats.evs.ev')}
             >
                 <Stack>
                     {([ 'hp', 'atk', 'def', 'spa', 'spd', 'spe' ] satisfies UIDetailsStatName[]).map((stat, i) => {

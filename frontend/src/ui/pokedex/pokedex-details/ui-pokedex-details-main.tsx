@@ -31,7 +31,7 @@ export const UIPokedexDetailsMain: React.FC<UIPokedexDetailsMainProps> = ({
 }) => {
     return <Stack gap='xs' w={280} maw='100%'>
         <Group wrap='nowrap'>
-            <Text component='b' size='lg'>#{getSpeciesNO(species)}</Text>
+            <Text component='b' size='lg'>{getSpeciesNO(species)}</Text>
             <Text size='lg' tt='uppercase'>{speciesName}</Text>
             {isMega && <UIPokedexIcons.Mega />}
             <UIGender gender={gender} size='big' />

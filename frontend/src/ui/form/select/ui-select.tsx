@@ -1,4 +1,4 @@
-import { Group, Select, type ComboboxItem, type Primitive } from '@mantine/core';
+import { Group, Select, type ComboboxItem, type ComboboxItemGroup, type Primitive } from '@mantine/core';
 import { useMergedRef } from '@mantine/hooks';
 import { CheckIcon } from 'lucide-react';
 import type React from 'react';
@@ -16,10 +16,11 @@ type UISelectProps<V extends Primitive> = {
     controlLabel: string;
     value: V;
     data: UISelectItem<V>[];
+    groups?: ComboboxItemGroup<V>[];
     onChange: (value: V | null, option: UISelectItem<V>) => void;
 } & Omit<Select.Props<V>, 'value' | 'data' | 'onChange'>;
 
-export function UISelect<V extends Primitive>({ name, controlLabel, value, data, onChange, ...rest }: UISelectProps<V>) {
+export function UISelect<V extends Primitive>({ name, controlLabel, value, data, groups, onChange, ...rest }: UISelectProps<V>) {
 
     const isGamepad = useControlsCurrentType() === 'gamepad';
 
@@ -70,10 +71,19 @@ export function UISelect<V extends Primitive>({ name, controlLabel, value, data,
 
     const leftSection = rest.leftSection ?? data.find(d => d.value === value)?.icon;
 
+    const dataByValue = Object.fromEntries(data.map(item => [ String(item.value), item ]));
+
+    const finalData = groups
+        ? groups.map(group => ({
+            ...group,
+            items: group.items.map(value => dataByValue[ String(value) ]!),
+        }))
+        : data;
+
     return <Select
         name={name}
         value={value}
-        data={data}
+        data={finalData}
         {...focusProps}
         {...controlProps('change')}
         {...rest}

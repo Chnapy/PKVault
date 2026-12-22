@@ -17,14 +17,16 @@ export const UIGameImg: React.FC<UIGameImgProps> = ({ version, name, size, ...re
         src={gameInfos.img}
         alt={"version-" + version}
         title={name}
+        {...rest}
         className={clsx(
             classes.uiGameImg,
             version !== null && classes.save,
+            rest.className,
         )}
         style={{
             imageRendering: version !== null && typeof size === 'number' && (size % 64) === 0 ? "pixelated" : undefined,
             height: size,
+            ...rest.style,
         }}
-        {...rest}
     />;
 };

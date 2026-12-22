@@ -40,7 +40,7 @@
     "clsx": "^2.1.1",
     "github-slugger": "^2.0.0",
     "i18next": "^26.0.6",
-    "lucide-react": "^1.14.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-error-boundary": "^6.0.0",

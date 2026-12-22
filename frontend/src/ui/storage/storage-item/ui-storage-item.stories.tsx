@@ -5,6 +5,7 @@ import { SelectProvider } from '../../interaction/select/context/select-provider
 import { UISpeciesImg } from '../../sprite-img/species-img/ui-species-img';
 import { UISpriteSizeWrapper } from '../../sprite-img/ui-sprite-size-wrapper';
 import spritesheet0 from "../../stories/assets/spritesheet_species_0.webp";
+import { UIDetailsLevel } from '../storage-details/ui-details-level';
 import { UIStorageItem } from './ui-storage-item';
 import { UIStorageItemIcons } from './ui-storage-item-icons';
 
@@ -51,7 +52,7 @@ export const Primary: Story = {
             party={6}
             isAlpha
             isShiny
-            level={50}
+            featuredData={<UIDetailsLevel level={50} />}
             nbrVariants={2}
             hasDisabledVariant
             isExternal

@@ -103,15 +103,18 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ he
                 placement='in'
                 onClick={() => setOpened(v => !v)}
             >
-                <Group wrap='nowrap'>
+                <Group wrap='nowrap' style={{ flexGrow: 1 }}>
                     <Title order={5} textWrap='nowrap'>{t('filters.title')}</Title>
                     {header}
+                    <Title order={5} textWrap='nowrap' ml='auto'>{t('storage.featured-data.label')}</Title>
                 </Group>
             </UIButton>
         </Card.Section>
 
         {showContent && <Card.Section inheritPadding pt='sm' pb='md'>
-            {children}
+            <Group justify='space-between'>
+                {children}
+            </Group>
         </Card.Section>}
     </Card>;
 };

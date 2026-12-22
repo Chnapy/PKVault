@@ -1,13 +1,13 @@
 import type React from 'react';
 import { useStaticData } from '../../../hooks/use-static-data';
-import { UIRibbon } from '../../../ui/storage/storage-details/content/cosmetic/ui-ribbon';
+import { UIRibbon, type UIRibbonProps } from '../../../ui/storage/storage-details/content/cosmetic/ui-ribbon';
 
-type RibbonProps = {
+type RibbonProps = Omit<UIRibbonProps, 'spriteKey'> & {
     name: string;
     count: number;
 };
 
-export const Ribbon: React.FC<RibbonProps> = ({ name, count }) => {
+export const Ribbon: React.FC<RibbonProps> = ({ name, count, ...rest }) => {
     const staticData = useStaticData();
 
     const ribbon = staticData.ribbons[ name ];
@@ -19,5 +19,6 @@ export const Ribbon: React.FC<RibbonProps> = ({ name, count }) => {
         spriteKey={spriteKey}
         name={ribbon.name}
         count={count}
+        {...rest}
     />;
 };
