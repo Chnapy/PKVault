@@ -99,6 +99,9 @@ export const UIStorageFiltersPanel: React.FC<UIStorageFiltersPanelProps> = ({ he
                 }}
                 styles={{
                     ...stickTopProps.button?.styles,
+                    label: {
+                        flexGrow: 1,
+                    },
                 }}
                 placement='in'
                 onClick={() => setOpened(v => !v)}

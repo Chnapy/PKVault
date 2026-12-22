@@ -2,10 +2,6 @@
     width: 100%;
 }
 
-.ui-button :global(.mantine-Button-label) {
-    min-width: 100%;
-}
-
 .selected {
     outline: 2px solid var(--focus-color-1);
 }
