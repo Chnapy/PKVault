@@ -4,9 +4,13 @@ import type { Gender } from '../../data/sdk/model';
 import { useStaticData } from '../../hooks/use-static-data';
 import { Route } from '../../routes/storage';
 import { UIFilterAbilities } from '../../ui/form/filter-species/ui-filter-ability';
+import { UIFilterAlpha } from '../../ui/form/filter-species/ui-filter-alpha';
 import { UIFilterGenders } from '../../ui/form/filter-species/ui-filter-gender';
+import { UIFilterHiddenAbility } from '../../ui/form/filter-species/ui-filter-hidden-ability';
 import { UIFilterItems } from '../../ui/form/filter-species/ui-filter-item';
+import { UIFilterNatures } from '../../ui/form/filter-species/ui-filter-nature';
 import { UIFilterOriginGame } from '../../ui/form/filter-species/ui-filter-origin-game';
+import { UIFilterRibbons } from '../../ui/form/filter-species/ui-filter-ribbons';
 import { UIFilterShiny } from '../../ui/form/filter-species/ui-filter-shiny';
 import { UIFilterSpecies } from '../../ui/form/filter-species/ui-filter-species';
 import { UIFilterTypes } from '../../ui/form/filter-species/ui-filter-types';
@@ -17,7 +21,11 @@ export const StorageFiltersContent: React.FC = () => {
     const filterSpeciesName = Route.useSearch({ select: (search) => search.filterSpeciesName });
     const filterItemName = Route.useSearch({ select: (search) => search.filterItemName });
     const filterAbilityName = Route.useSearch({ select: (search) => search.filterAbilityName });
+    const filterNatureName = Route.useSearch({ select: (search) => search.filterNatureName });
     const filterShiny = Route.useSearch({ select: (search) => search.filterShiny });
+    const filterAlpha = Route.useSearch({ select: (search) => search.filterAlpha });
+    const filterHasRibbons = Route.useSearch({ select: (search) => search.filterHasRibbons });
+    const filterHiddenAbility = Route.useSearch({ select: (search) => search.filterHiddenAbility });
     const filterGenders = Route.useSearch({ select: (search) => search.filterGenders as Gender[] | undefined });
     const filterTypes = Route.useSearch({ select: (search) => search.filterTypes });
     const filterOriginGames = Route.useSearch({ select: (search) => search.filterOriginGames });
@@ -89,6 +97,24 @@ export const StorageFiltersContent: React.FC = () => {
             size={size}
         />
 
+        <UIFilterNatures
+            staticNatures={staticData.natures}
+            name='filter-nature'
+            value={filterNatureName}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterNatureName: value || undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size={size}
+        />
+
         <UIFilterShiny
             name='filter-shiny'
             value={filterShiny}
@@ -96,6 +122,57 @@ export const StorageFiltersContent: React.FC = () => {
                 navigate({
                     search: {
                         filterShiny: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size={size}
+        />
+
+        <UIFilterAlpha
+            name='filter-alpha'
+            value={filterAlpha}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterAlpha: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size={size}
+        />
+
+        <UIFilterRibbons
+            name='filter-ribbons'
+            value={filterHasRibbons}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterHasRibbons: value.length > 0 ? value : undefined,
+                    },
+                });
+            }}
+            comboboxProps={{
+                position: 'right-start',
+                width: 'auto',
+            }}
+            size={size}
+        />
+
+        <UIFilterHiddenAbility
+            name='filter-hidden-ability'
+            value={filterHiddenAbility}
+            onChange={(value) => {
+                navigate({
+                    search: {
+                        filterHiddenAbility: value.length > 0 ? value : undefined,
                     },
                 });
             }}
