@@ -36,4 +36,5 @@ public enum DataActionType
     UPDATE_EXTERNAL_PKM,
     SET_PKM_VERSION_MAIN,
     MOVE_ITEM,
+    EDIT_PKM_METADATA,
 }

@@ -29,6 +29,7 @@ import { UIDetailsContentSummary } from '../../ui/storage/storage-details/conten
 import { switchUtilRequired } from '../../util/switch-util';
 import { useCurrentStorage } from '../panel/storage-panel-context';
 import { useStorageSelectExpanded } from './hooks/use-storage-select-expanded';
+import { DetailsNotesTags } from './details-notes-tags';
 import { MoveItem } from './move-item/move-item';
 import { Ribbon } from './ribbon/ribbon';
 
@@ -264,6 +265,14 @@ export const DetailsContent: React.FC = withErrorCatcher('default', () => {
                 originMetLevel={pkm.originMetLevel}
                 originMetDate={pkm.originMetDate}
                 fatefulEncounter={pkm.fatefulEncounter}
+            />,
+        },
+        pkm.isEnabled && isVariant(pkm) && !pkm.isExternal && {
+            name: 'notes',
+            label: t('details.notes.title'),
+            content: <DetailsNotesTags
+                key={`${pkm.id}:${pkm.notes ?? ''}:${(pkm.tags ?? []).join('|')}`}
+                pkm={pkm}
             />,
         },
         pkm.isEnabled && {

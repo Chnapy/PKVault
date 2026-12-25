@@ -30,6 +30,7 @@ const searchSchema = z.object({
   filterSpeciesName: z.string().optional(),
   filterItemName: z.string().optional(),
   filterAbilityName: z.string().optional(),
+  filterTagName: z.string().optional(),
   filterShiny: z.array(z.boolean()).optional(),
   filterGenders: z.array(z.number()).optional(),  // Genders
   filterTypes: z.array(z.number()).optional(),

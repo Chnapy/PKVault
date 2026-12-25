@@ -110,6 +110,7 @@ public class Program
         services.AddScoped<MoveItemBankAction>();
         services.AddScoped<MainCreatePkmVariantAction>();
         services.AddScoped<EditPkmVariantAction>();
+        services.AddScoped<EditPkmVariantMetadataAction>();
         services.AddScoped<EditPkmSaveAction>();
         services.AddScoped<SetPkmVariantMainAction>();
         services.AddScoped<DetachPkmSaveAction>();

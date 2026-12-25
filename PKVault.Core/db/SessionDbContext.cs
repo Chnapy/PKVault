@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.ChangeTracking;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Serilog;
 
@@ -105,6 +106,23 @@ public class SessionDbContext(
 
             entity.HasIndex(p => new { p.Species, p.Form, p.Gender });
             entity.HasIndex(p => new { p.Species, p.Form, p.Gender, p.IsShiny });
+
+            entity.Property(p => p.Notes)
+                .HasColumnType("TEXT");
+
+            entity.Property(p => p.Tags)
+                .HasConversion(
+                    v => JsonSerializer.Serialize(v, EntityJsonContext.Default.ListString),
+                    v => string.IsNullOrWhiteSpace(v)
+                        ? new List<string>()
+                        : JsonSerializer.Deserialize(v, EntityJsonContext.Default.ListString) ?? new List<string>()
+                )
+                .HasColumnType("TEXT")
+                .Metadata.SetValueComparer(new ValueComparer<List<string>>(
+                    (c1, c2) => (c1 == null && c2 == null) || (c1 != null && c2 != null && c1.SequenceEqual(c2)),
+                    c => c.Aggregate(0, (a, v) => HashCode.Combine(a, v.GetHashCode())),
+                    c => c.ToList()
+                ));
 
             entity
                 .HasOne(p => p.PkmFile)

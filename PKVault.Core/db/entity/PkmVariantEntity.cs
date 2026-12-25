@@ -22,6 +22,8 @@ public class PkmVariantEntity: IEntity
         Gender = entity.Gender,
         IsShiny = entity.IsShiny,
         IsAlpha = entity.IsAlpha,
+        Notes = entity.Notes,
+        Tags = [.. entity.Tags],
         PkmFile = entity.PkmFile
     };
 
@@ -42,6 +44,9 @@ public class PkmVariantEntity: IEntity
     public required Gender Gender { get; set; }
     public required bool IsShiny { get; set; }
     public required bool IsAlpha { get; set; }
+
+    public string? Notes { get; set; }
+    public List<string> Tags { get; set; } = [];
 
     public virtual required PkmFileEntity? PkmFile { get; set; }
 }
