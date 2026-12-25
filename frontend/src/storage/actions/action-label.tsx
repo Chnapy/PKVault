@@ -265,6 +265,7 @@ export const ActionLabel: React.FC<DataActionPayload> = ({ type, parameters }) =
         [ DataActionType.MOVE_PKM ]: ActionLabelMap.MovePkm,
         [ DataActionType.DETACH_PKM_SAVE ]: ActionLabelMap.DetachPkm,
         [ DataActionType.EDIT_PKM_VERSION ]: ActionLabelMap.EditPkmVariant,
+        [ DataActionType.EDIT_PKM_METADATA ]: ActionLabelMap.EditPkmVariant,
         [ DataActionType.EDIT_PKM_SAVE ]: ActionLabelMap.EditPkmSave,
         [ DataActionType.MOVE_ITEM ]: ActionLabelMap.MoveItem,
         [ DataActionType.SET_PKM_VERSION_MAIN ]: ActionLabelMap.SetPkmVariantMain,

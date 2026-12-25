@@ -9,6 +9,7 @@ export const useStorageFilter = () => {
     const filterSpeciesName = Route.useSearch({ select: (search) => search.filterSpeciesName });
     const filterItemName = Route.useSearch({ select: (search) => search.filterItemName });
     const filterAbilityName = Route.useSearch({ select: (search) => search.filterAbilityName });
+    const filterTagName = Route.useSearch({ select: (search) => search.filterTagName });
     const filterShiny = Route.useSearch({ select: (search) => search.filterShiny });
     const filterGenders = Route.useSearch({ select: (search) => search.filterGenders as Gender[] | undefined });
     const filterTypes = Route.useSearch({ select: (search) => search.filterTypes });
@@ -34,6 +35,13 @@ export const useStorageFilter = () => {
                 return false;
             const name = staticData.abilities[ pkm.ability ]?.name;
             if (!name?.toLowerCase().includes(filterAbilityName.toLowerCase()))
+                return false;
+        }
+
+        if (filterTagName) {
+            const tags = 'tags' in pkm ? pkm.tags : undefined;
+            const query = filterTagName.toLowerCase();
+            if (!tags?.some(tag => tag.toLowerCase().includes(query)))
                 return false;
         }
 
@@ -64,7 +72,7 @@ export const useStorageFilter = () => {
         }
 
         return true;
-    }, [ filterAbilityName, filterGenders, filterItemName, filterOriginGames, filterShiny, filterSpeciesName, filterTypes, staticData ]);
+    }, [ filterAbilityName, filterGenders, filterItemName, filterOriginGames, filterShiny, filterSpeciesName, filterTagName, filterTypes, staticData ]);
 
     const filterItemFn = React.useCallback((value: InventoryItemDTO): boolean => {
         if (filterItemName) {

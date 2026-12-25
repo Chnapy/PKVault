@@ -1601,6 +1601,36 @@
           }
         }
       }
+    },
+    "/api/storage/main/pkm-version/metadata": {
+      "put": {
+        "tags": [
+          "Storage"
+        ],
+        "operationId": "Storage_MainEditPkmVariantMetadata",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EditPkmVariantMetadataActionInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DataDTO"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -2900,7 +2930,8 @@
               "canEdit",
               "canEvolve",
               "canCreateVariant",
-              "compatibleWithVersions"
+              "compatibleWithVersions",
+              "tags"
             ],
             "properties": {
               "isMain": {
@@ -2946,6 +2977,16 @@
                 "type": "array",
                 "items": {
                   "$ref": "#/components/schemas/GameVersion"
+                }
+              },
+              "notes": {
+                "type": "string",
+                "nullable": true
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
                 }
               }
             }
@@ -3871,7 +3912,8 @@
           "DATA_NORMALIZE",
           "UPDATE_EXTERNAL_PKM",
           "SET_PKM_VERSION_MAIN",
-          "MOVE_ITEM"
+          "MOVE_ITEM",
+          "EDIT_PKM_METADATA"
         ],
         "enum": [
           0,
@@ -3894,7 +3936,8 @@
           17,
           18,
           19,
-          20
+          20,
+          21
         ]
       },
       "WarningsDTO": {
@@ -5222,6 +5265,28 @@
           },
           "body": {
             "type": "string"
+          }
+        }
+      },
+      "EditPkmVariantMetadataActionInput": {
+        "required": [
+          "pkmVariantId",
+          "tags"
+        ],
+        "type": "object",
+        "properties": {
+          "pkmVariantId": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string",
+            "nullable": true
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       }

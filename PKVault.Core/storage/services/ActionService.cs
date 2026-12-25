@@ -175,6 +175,17 @@ public class ActionService(
         );
     }
 
+    public async Task<DataUpdateFlags> MainEditPkmVariantMetadata(EditPkmVariantMetadataActionInput input)
+    {
+        using var scope = sp.CreateScope();
+
+        return await AddAction(
+            scope,
+            (scope) => scope.ServiceProvider.GetRequiredService<EditPkmVariantMetadataAction>(),
+            input
+        );
+    }
+
     public async Task<DataUpdateFlags> MainSetPkmVariantMain(string pkmVariantId)
     {
         using var scope = sp.CreateScope();

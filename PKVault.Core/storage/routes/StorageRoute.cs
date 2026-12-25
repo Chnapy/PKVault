@@ -165,6 +165,14 @@ public class StorageController(DataService dataService, StorageQueryService stor
         return await dataService.CreateDataFromUpdateFlags(flags);
     }
 
+    [HttpPut("main/pkm-version/metadata")]
+    public async Task<DataDTO> MainEditPkmVariantMetadata(EditPkmVariantMetadataActionInput input)
+    {
+        var flags = await actionService.MainEditPkmVariantMetadata(input);
+
+        return await dataService.CreateDataFromUpdateFlags(flags);
+    }
+
     [HttpDelete("main/pkm-version")]
     public async Task<DataDTO> MainDeletePkmVariant(DeletePkmVariantActionInput input)
     {

@@ -78,6 +78,7 @@ export const setupTestDataServer = () => {
         isAlpha: false,
         isNoble: false,
         nSparkle: false,
+        tags: [],
         canGigantamax: false,
         ball: -1,
         gender: 0,
