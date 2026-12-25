@@ -30,7 +30,11 @@ const searchSchema = z.object({
   filterSpeciesName: z.string().optional(),
   filterItemName: z.string().optional(),
   filterAbilityName: z.string().optional(),
+  filterNatureName: z.string().optional(),
   filterShiny: z.array(z.boolean()).optional(),
+  filterAlpha: z.array(z.boolean()).optional(),
+  filterHasRibbons: z.array(z.boolean()).optional(),
+  filterHiddenAbility: z.array(z.boolean()).optional(),
   filterGenders: z.array(z.number()).optional(),  // Genders
   filterTypes: z.array(z.number()).optional(),
   filterOriginGames: z.array(z.number()).optional(), // GameVersions
