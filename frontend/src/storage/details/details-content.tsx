@@ -270,10 +270,7 @@ export const DetailsContent: React.FC = withErrorCatcher('default', () => {
         pkm.isEnabled && isVariant(pkm) && !pkm.isExternal && {
             name: 'notes',
             label: t('details.notes.title'),
-            content: <DetailsNotesTags
-                key={`${pkm.id}:${pkm.notes ?? ''}:${(pkm.tags ?? []).join('|')}`}
-                pkm={pkm}
-            />,
+            content: <DetailsNotesTags pkm={pkm} />,
         },
         pkm.isEnabled && {
             name: 'misc',

@@ -1,14 +1,14 @@
 namespace PKVault.Core;
 
-public record EditPkmVariantMetadataActionInput(string pkmVariantId, string? notes, List<string> tags);
+public record EditPkmVariantMetadataActionInput(string pkmVariantId, string notes, List<string> tags);
 
 public class EditPkmVariantMetadataAction(
     IPkmVariantLoader pkmVariantLoader
 ) : DataAction<EditPkmVariantMetadataActionInput>
 {
-    public const int MaxNotesLength = 1000;
-    public const int MaxTagsCount = 20;
-    public const int MaxTagLength = 32;
+    public const int MaxNotesLength = 200;
+    public const int MaxTagsCount = 8;
+    public const int MaxTagLength = 16;
 
     protected override async Task<DataActionPayload> Execute(EditPkmVariantMetadataActionInput input, DataUpdateFlags flags)
     {
@@ -24,17 +24,9 @@ public class EditPkmVariantMetadataAction(
 
         var pkmVariantPKM = await pkmVariantLoader.GetPKM(pkmVariantEntity);
 
-        var slotVariants = (await pkmVariantLoader.GetEntitiesByBox(pkmVariantEntity.BoxId, pkmVariantEntity.BoxSlot)).Values;
-
-        foreach (var variant in slotVariants)
-        {
-            if (variant.IsExternal)
-                continue;
-
-            variant.Notes = normalizedNotes;
-            variant.Tags = [.. normalizedTags];
-            await pkmVariantLoader.UpdateEntity(variant);
-        }
+        pkmVariantEntity.Notes = normalizedNotes;
+        pkmVariantEntity.Tags = [.. normalizedTags];
+        await pkmVariantLoader.UpdateEntity(pkmVariantEntity);
 
         return new(
             type: DataActionType.EDIT_PKM_METADATA,
@@ -42,10 +34,10 @@ public class EditPkmVariantMetadataAction(
         );
     }
 
-    public static string? NormalizeNotes(string? notes)
+    public static string NormalizeNotes(string notes)
     {
         if (string.IsNullOrWhiteSpace(notes))
-            return null;
+            return "";
 
         var trimmed = notes.Trim();
         if (trimmed.Length > MaxNotesLength)

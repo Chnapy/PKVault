@@ -2931,7 +2931,8 @@
               "canEvolve",
               "canCreateVariant",
               "compatibleWithVersions",
-              "tags"
+              "tags",
+              "notes"
             ],
             "properties": {
               "isMain": {
@@ -2980,8 +2981,7 @@
                 }
               },
               "notes": {
-                "type": "string",
-                "nullable": true
+                "type": "string"
               },
               "tags": {
                 "type": "array",
@@ -5271,7 +5271,8 @@
       "EditPkmVariantMetadataActionInput": {
         "required": [
           "pkmVariantId",
-          "tags"
+          "tags",
+          "notes"
         ],
         "type": "object",
         "properties": {
@@ -5279,8 +5280,7 @@
             "type": "string"
           },
           "notes": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "tags": {
             "type": "array",

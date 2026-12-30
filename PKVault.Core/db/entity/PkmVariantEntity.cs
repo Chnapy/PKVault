@@ -45,7 +45,7 @@ public class PkmVariantEntity: IEntity
     public required bool IsShiny { get; set; }
     public required bool IsAlpha { get; set; }
 
-    public string? Notes { get; set; }
+    public string Notes { get; set; } = "";
     public List<string> Tags { get; set; } = [];
 
     public virtual required PkmFileEntity? PkmFile { get; set; }

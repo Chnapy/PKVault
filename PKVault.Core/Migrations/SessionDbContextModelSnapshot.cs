@@ -252,6 +252,7 @@ namespace PKVault.Core.Migrations
                         .HasColumnType("INTEGER");
 
                     b.Property<string>("Notes")
+                        .IsRequired()
                         .HasColumnType("TEXT");
 
                     b.Property<ushort>("Species")

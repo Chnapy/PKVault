@@ -17,7 +17,7 @@ public record PkmVariantDTO(
     bool IsFilePresent,
     string Filepath,
     string FilepathAbsolute,
-    string? Notes,
+    string Notes,
     List<string> Tags
 ) : PkmBaseDTO(
     Id,

@@ -7,8 +7,8 @@ public class EditPkmVariantMetadataActionTests
     [Fact]
     public void NormalizeNotes_TrimsAndHandlesEmpty()
     {
-        Assert.Null(EditPkmVariantMetadataAction.NormalizeNotes(null));
-        Assert.Null(EditPkmVariantMetadataAction.NormalizeNotes("   "));
+        Assert.Equal("", EditPkmVariantMetadataAction.NormalizeNotes(""));
+        Assert.Equal("", EditPkmVariantMetadataAction.NormalizeNotes("   "));
         Assert.Equal("Ribbon master", EditPkmVariantMetadataAction.NormalizeNotes("  Ribbon master  "));
     }
 

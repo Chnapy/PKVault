@@ -14,7 +14,8 @@ namespace PKVault.Core.Migrations
                 name: "Notes",
                 table: "PkmVersions",
                 type: "TEXT",
-                nullable: true);
+                nullable: false,
+                defaultValue: "");
 
             migrationBuilder.AddColumn<string>(
                 name: "Tags",
