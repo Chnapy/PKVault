@@ -238,8 +238,19 @@ public class SavesLoadersService(
                 return null;
             }
 
-            if (!SaveUtil.TryGetSaveFile((byte[])data.Clone(), out var saveRaw))
+            SaveFile? saveRaw;
+            var cfruKind = CfruSaveDetector.Detect(data);
+            if (cfruKind != CfruHackKind.None)
+            {
+                saveRaw = CfruSaveReader.TryCreateReadOnlySaveFile(data, path);
+                if (saveRaw == null)
+                    return null;
+                Log.Information($"Loaded read-only CFRU ROM hack save ({cfruKind}): {path}");
+            }
+            else if (!SaveUtil.TryGetSaveFile((byte[])data.Clone(), out saveRaw))
+            {
                 return null;
+            }
 
             saveRaw.Metadata.SetExtraInfo(path);
             if (saveRaw.Generation <= 3)
