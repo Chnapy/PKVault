@@ -1,49 +1,41 @@
-import { type ComboboxItem } from '@mantine/core';
+import { Group } from '@mantine/core';
+import { CheckIcon } from 'lucide-react';
 import React from "react";
-import { type StaticDataDTONatures } from '../../../data/sdk/model';
+import type { StaticDataDTONatures } from '../../../data/sdk/model';
 import { useTranslate } from '../../../translate/i18n';
-import { useDebouncedInput } from '../hooks/use-debounced-input';
-import { UIAutocomplete, type UIAutocompleteProps } from '../select/ui-autocomplete';
-import { AutocompleteFilterFn } from '../select/utils/autocomplete-filter-fn';
+import { UIMultiSelect, type UIMultiSelectProps } from '../select/ui-multi-select';
 
-export type UIFilterNaturesProps = UIAutocompleteProps & {
-    staticNatures: StaticDataDTONatures;
-};
+export type UIFilterNaturesProps = {
+  staticNatures: StaticDataDTONatures;
+  value?: number[];
+  onChange: (value: number[]) => void;
+} & Omit<UIMultiSelectProps, 'value' | 'onChange' | 'controlLabel' | 'renderOption' | 'renderPill'>;
 
-export const UIFilterNatures: React.FC<UIFilterNaturesProps> = ({ staticNatures, value: searchValue, onChange, ...rest }) => {
-    const { t } = useTranslate();
+export const UIFilterNatures: React.FC<UIFilterNaturesProps> = ({ staticNatures, value, onChange, ...rest }) => {
+  const { t } = useTranslate();
 
-    const allNatures = React.useMemo(() => Object.values(staticNatures)
-        .map(nature => [ nature.id, nature.name ] as const)
-        .filter((v) => !!v[ 1 ]),
-        [ staticNatures ]);
+  const allNatures = Object.values(staticNatures).filter((nature) => !!nature.name);
 
-    const { value, onChange: onChangeDebounced } = useDebouncedInput({
-        value: searchValue ?? '',
-        onChange,
-        delay: 500,
-    });
-
-    const data = value
-        ? allNatures.map(([ id, name ]): ComboboxItem => ({
-            value: id.toString(),
-            label: name,
-        }))
-        : undefined;
-
-    return <UIAutocomplete
-        label={t('details.nature')}
-        value={value}
-        onChange={onChangeDebounced}
-        data={data}
-        filter={AutocompleteFilterFn.filterByLabel}
-        limit={6}
-        selectFirstOptionOnChange
-        clearable
-        {...rest}
-        comboboxProps={{
-            position: 'right-start',
-            ...rest.comboboxProps,
-        }}
-    />;
+  return <UIMultiSelect
+    controlLabel={t('details.nature')}
+    label={t('details.nature')}
+    data={allNatures.map((nature) => ({
+      value: nature.id.toString(),
+      label: nature.name,
+    }))}
+    value={value?.map(String)}
+    onChange={(natures) => onChange(natures.map(Number))}
+    pillsNoWrap
+    renderOption={({ option, checked }) => (
+      <Group wrap='nowrap'>
+        <CheckIcon opacity={checked ? undefined : 0} height='1lh' />
+        {option.label}
+      </Group>
+    )}
+    renderPill={({ value }) => {
+      const nature = +(value ?? '0');
+      return staticNatures[ nature ]?.name ?? value;
+    }}
+    {...rest}
+  />;
 };

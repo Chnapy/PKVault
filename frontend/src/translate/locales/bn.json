@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "সব ভ্যারিয়েন্ট দেখুন",
   "dex.list.empty": "এই ফিল্টারে পোকেডেক্সে কিছু পাওয়া যায়নি",
   "dex.list.title": "জেনারেশন {{generation}}",
+  "filters.alpha": "আলফা",
   "filters.alpha.control": "আলফা পোকেমন ফিল্টার করুন",
   "filters.caught.control": "ধরা পোকেমন ফিল্টার করুন",
   "filters.forms": "ফর্ম",

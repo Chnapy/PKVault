@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "Vedi tutte le varianti",
   "dex.list.empty": "Il Pokédex è vuoto con i filtri indicati",
   "dex.list.title": "Generazione {{generation}}",
+  "filters.alpha": "Alfa",
   "filters.alpha.control": "Filtra per alpha",
   "filters.caught.control": "Filtra per catturati",
   "filters.forms": "Forme",

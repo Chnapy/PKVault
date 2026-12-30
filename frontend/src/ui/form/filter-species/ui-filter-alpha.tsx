@@ -26,7 +26,7 @@ export const UIFilterAlpha: React.FC<UIFilterAlphaProps> = ({ value, onChange, .
 
   return <UIMultiSelect
     controlLabel={t('filters.alpha.control')}
-    label={t('filters.alpha.control')}
+    label={t('filters.alpha')}
     data={data}
     value={value?.map(v => v ? 'true' : '')}
     onChange={(values) => onChange(values.map(Boolean))}

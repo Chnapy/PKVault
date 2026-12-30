@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "Voir toutes les variantes",
   "dex.list.empty": "Pokédex vide avec les filtres présents",
   "dex.list.title": "Génération {{generation}}",
+  "filters.alpha": "Baron",
   "filters.alpha.control": "Filtrer par alpha",
   "filters.caught.control": "Filtrer par attrapés",
   "filters.forms": "Formes",

@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "Detalhes da variante",
   "dex.list.empty": "Nenhum resultado encontrado",
   "dex.list.title": "Geração {{generation}}",
+  "filters.alpha": "Alpha",
   "filters.alpha.control": "Alpha",
   "filters.caught.control": "Capturado",
   "filters.forms": "Formas",

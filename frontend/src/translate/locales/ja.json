@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "すべてのバリアントを表示",
   "dex.list.empty": "指定された条件に一致するポケモンはいません",
   "dex.list.title": "第{{generation}}世代",
+  "filters.alpha": "オヤブン",
   "filters.alpha.control": "オヤブンで絞り込む",
   "filters.caught.control": "捕まえたポケモンで絞り込む",
   "filters.forms": "フォルム",

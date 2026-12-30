@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "查看所有變體",
   "dex.list.empty": "沒有符合目前篩選條件的圖鑑資料",
   "dex.list.title": "第 {{generation}} 世代",
+  "filters.alpha": "頭目",
   "filters.alpha.control": "篩選頭目寶可夢",
   "filters.caught.control": "篩選已捕捉",
   "filters.forms": "型態",

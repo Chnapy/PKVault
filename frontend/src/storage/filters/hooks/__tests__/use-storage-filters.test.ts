@@ -48,8 +48,8 @@ describe('useStorageFilter extra filters', () => {
         }
     });
 
-    it('filters by nature name (case-insensitive)', () => {
-        mockSearch.filterNatureName = 'ada';
+    it('filters by nature IDs', () => {
+        mockSearch.filterNatures = [ 3 ];
         const { result } = renderHook(() => useStorageFilter());
 
         expect(result.current(makePkm({ nature: 3 }))).toBe(true);
@@ -82,7 +82,7 @@ describe('useStorageFilter extra filters', () => {
     });
 
     it('supports combining multiple extra filters', () => {
-        mockSearch.filterNatureName = 'Modest';
+        mockSearch.filterNatures = [ 15 ];
         mockSearch.filterAlpha = [ true ];
         mockSearch.filterHasRibbons = [ true ];
         mockSearch.filterHiddenAbility = [ true ];

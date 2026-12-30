@@ -141,6 +141,7 @@
   "details.variant.controls-label-details": "Alle Varianten anzeigen",
   "dex.list.empty": "Der Pokédex ist mit den gewählten Filtern leer",
   "dex.list.title": "Generation {{generation}}",
+  "filters.alpha": "Elite",
   "filters.alpha.control": "Alphabetisch filtern",
   "filters.caught.control": "Gefangen filtern",
   "filters.forms": "Formen",
