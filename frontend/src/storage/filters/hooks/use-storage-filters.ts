@@ -9,9 +9,13 @@ export const useStorageFilter = () => {
     const filterSpeciesName = Route.useSearch({ select: (search) => search.filterSpeciesName });
     const filterItemName = Route.useSearch({ select: (search) => search.filterItemName });
     const filterAbilityName = Route.useSearch({ select: (search) => search.filterAbilityName });
+    const filterHiddenAbility = Route.useSearch({ select: (search) => search.filterHiddenAbility });
     const filterShiny = Route.useSearch({ select: (search) => search.filterShiny });
+    const filterAlpha = Route.useSearch({ select: (search) => search.filterAlpha });
     const filterGenders = Route.useSearch({ select: (search) => search.filterGenders as Gender[] | undefined });
     const filterTypes = Route.useSearch({ select: (search) => search.filterTypes });
+    const filterNatures = Route.useSearch({ select: (search) => search.filterNatures });
+    const filterHasRibbons = Route.useSearch({ select: (search) => search.filterHasRibbons });
     const filterOriginGames = Route.useSearch({ select: (search) => search.filterOriginGames });
 
     const filterFn = React.useCallback((pkm: PkmVariantDTO | PkmSaveDTO): boolean => {
@@ -37,8 +41,29 @@ export const useStorageFilter = () => {
                 return false;
         }
 
+        if (filterNatures?.length) {
+            if (!filterNatures.includes(pkm.nature))
+                return false;
+        }
+
         if (filterShiny?.length) {
             if (!filterShiny.includes(pkm.isShiny))
+                return false;
+        }
+
+        if (filterAlpha?.length) {
+            if (!filterAlpha.includes(pkm.isAlpha))
+                return false;
+        }
+
+        if (filterHasRibbons?.length) {
+            const hasRibbons = !!pkm.ribbons && Object.keys(pkm.ribbons).length > 0;
+            if (!filterHasRibbons.includes(hasRibbons))
+                return false;
+        }
+
+        if (filterHiddenAbility?.length) {
+            if (!filterHiddenAbility.includes(pkm.isAbilityHidden))
                 return false;
         }
 
@@ -64,7 +89,7 @@ export const useStorageFilter = () => {
         }
 
         return true;
-    }, [ filterAbilityName, filterGenders, filterItemName, filterOriginGames, filterShiny, filterSpeciesName, filterTypes, staticData ]);
+    }, [ filterAbilityName, filterAlpha, filterGenders, filterHasRibbons, filterHiddenAbility, filterItemName, filterNatures, filterOriginGames, filterShiny, filterSpeciesName, filterTypes, staticData ]);
 
     const filterItemFn = React.useCallback((value: InventoryItemDTO): boolean => {
         if (filterItemName) {
