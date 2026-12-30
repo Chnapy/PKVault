@@ -103,7 +103,9 @@ public class PkmVariantLoader : EntityLoader<PkmVariantDTO, PkmVariantEntity>, I
 
             IsFilePresent: isFilePresent,
             Filepath: entity.Filepath,
-            FilepathAbsolute: filepathAbsolute
+            FilepathAbsolute: filepathAbsolute,
+            Notes: entity.Notes,
+            Tags: entity.Tags
         )
         {
             SettingsLanguage = language,

@@ -47,6 +47,10 @@ export const useActionDescription = () => {
                     name: parameters[ 0 ],
                     generation: getEntityContextGenerationName(parameters[ 1 ] as EntityContext, true),
                 }),
+            [ DataActionType.EDIT_PKM_METADATA ]: () =>
+                t('storage.save-actions.type.main-edit-pkm-metadata', {
+                    name: parameters[ 0 ],
+                }),
             [ DataActionType.EDIT_PKM_SAVE ]: () =>
                 t('storage.save-actions.type.save-edit-pkm', {
                     save: typeof parameters[ 0 ] === 'number' ? staticData.versions[ parameters[ 0 ] ?? -1 ]?.name : null,

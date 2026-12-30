@@ -12,6 +12,7 @@ export const StorageFiltersHeader: React.FC = () => {
     const filterSpeciesName = Route.useSearch({ select: (search) => search.filterSpeciesName });
     const filterItemName = Route.useSearch({ select: (search) => search.filterItemName });
     const filterAbilityName = Route.useSearch({ select: (search) => search.filterAbilityName });
+    const filterTagName = Route.useSearch({ select: (search) => search.filterTagName });
     const filterShiny = Route.useSearch({ select: (search) => search.filterShiny });
     const filterGenders = Route.useSearch({ select: (search) => search.filterGenders as Gender[] | undefined });
     const filterTypes = Route.useSearch({ select: (search) => search.filterTypes });
@@ -21,6 +22,7 @@ export const StorageFiltersHeader: React.FC = () => {
         filterSpeciesName,
         filterItemName,
         filterAbilityName,
+        filterTagName ? `#${filterTagName}` : undefined,
         filterShiny?.length
             ? filterShiny.map((shiny, i) => <UIShinyIcon key={i} disabled={!shiny} />)
             : undefined,

@@ -32,6 +32,7 @@ namespace PKVault.Core;
 [JsonSerializable(typeof(DexSyncActionInput))]
 [JsonSerializable(typeof(EditPkmSaveActionInput))]
 [JsonSerializable(typeof(EditPkmVariantActionInput))]
+[JsonSerializable(typeof(EditPkmVariantMetadataActionInput))]
 [JsonSerializable(typeof(EvolvePkmActionInput))]
 [JsonSerializable(typeof(MainCreateBankActionInput))]
 [JsonSerializable(typeof(MainCreateBoxActionInput))]
