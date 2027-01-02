@@ -249,7 +249,19 @@ public class PKMPersonalFixer
 
         if (ctx?.TargetPkm?.GetType() == pkm.GetType())
         {
-            pkm.SetAbilityIndex(GetAbilityIndex(ctx.TargetPkm.AbilityNumber));
+            // condition to avoid useless PID compute
+            if (pkm.Ability != ctx.TargetPkm.Ability
+                || pkm.AbilityNumber != ctx.TargetPkm.AbilityNumber)
+            {
+                pkm.SetAbilityIndex(GetAbilityIndex(ctx.TargetPkm.AbilityNumber));
+
+                // this check is required
+                // even with same ability index+number, ability value can still be different
+                // (tested with G4 Nidoking: PID odd, origin G3-Pal Park)
+                if (pkm.Ability != ctx.TargetPkm.Ability)
+                    pkm.SetAbility(ctx.TargetPkm.Ability);
+            }
+
             return;
         }
 
